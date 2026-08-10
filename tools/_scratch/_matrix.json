@@ -1,0 +1,4391 @@
+{
+ "functions": [
+  {
+   "name": "FlxColor",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "achievementExists",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "addAchievementScore",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "addAnimation",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addAnimationByIndices",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addAnimationByIndicesLoop",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addAnimationByPrefix",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addAnimationBySymbol",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addAnimationBySymbolIndices",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addCameraFollowPoint",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addCameraScroll",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addCharacterToList",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addHScript",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addHaxeLibrary",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addHealth",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addHits",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addInstance",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addLuaScript",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addLuaSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addLuaText",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addMisses",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addOffset",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addScore",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "addToGroup",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "anyGamepadJustPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "anyGamepadPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "anyGamepadReleased",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "callMethod",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "callMethodFromClass",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "callOnHScript",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "callOnLuas",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "callOnScripts",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "callScript",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cameraFade",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cameraFlash",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cameraSetTarget",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cameraShake",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cancelTimer",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cancelTween",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "changeDiscordClientID",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "changeDiscordPresence",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "changeMania",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "changePresence",
+   "versions": {
+    "063": true,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "characterDance",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "characterPlayAnim",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "checkFileExists",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "close",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "closeCustomSubstate",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "closeModSubState",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "createInstance",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "debugPrint",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "deleteFile",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "directoryFileList",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "doTweenAlpha",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "doTweenAngle",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "doTweenColor",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "doTweenX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "doTweenY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "doTweenZoom",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "endSong",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "eraseSaveData",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "exitSong",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "flushSaveData",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "gamepadAnalogX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "gamepadAnalogY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "gamepadJustPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "gamepadPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "gamepadReleased",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getAchievementScore",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "getCameraFollowX",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getCameraFollowY",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getCameraScrollX",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getCameraScrollY",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getCharacterX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getCharacterY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getColorFromHex",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getColorFromName",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getColorFromString",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getDataFromSave",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getFileTranslation",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "getGlobalFromScript",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getGlobals",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getGraphicMidpointX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getGraphicMidpointY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getHaxeVar",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getHealth",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getHits",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getLanguage",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getMania",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getMidpointX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getMidpointY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getMisses",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getModSetting",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getMouseX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getMouseY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getObjectOrder",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPixelColor",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getProperty",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPropertyAdvanced",
+   "versions": {
+    "063": true,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPropertyFromClass",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPropertyFromGroup",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPropertyLuaSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getRandomBool",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getRandomFloat",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getRandomInt",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getRunningScripts",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getScore",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getScreenPositionX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getScreenPositionY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getShaderBool",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getShaderBoolArray",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getShaderFloat",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getShaderFloatArray",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getShaderInt",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getShaderIntArray",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getSongPosition",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getSoundPitch",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getSoundTime",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getSoundVolume",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getStateName",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getSubStateName",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getTextFont",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getTextFromFile",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getTextSize",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getTextString",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getTextWidth",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getTranslationPhrase",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "getVar",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "initLuaShader",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "initSaveData",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "insertToCustomSubstate",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "instanceArg",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "isAchievementUnlocked",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "isRunning",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "keyJustPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "keyPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "keyReleased",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "keyboardJustPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "keyboardPressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "keyboardReleased",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadAnimateAtlas",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadFrames",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadGraphic",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadLanguage",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadMultipleFrames",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadSong",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaSoundExists",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaSpriteAddAnimationByIndices",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaSpriteAddAnimationByPrefix",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaSpriteExists",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaSpriteMakeGraphic",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaSpritePlayAnimation",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaTextExists",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "makeAnimatedLuaSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "makeFlxAnimateSprite",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "makeGraphic",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "makeLuaSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "makeLuaText",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "mouseClicked",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "mousePressed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "mouseReleased",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "musicFadeIn",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "musicFadeOut",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteTweenAlpha",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteTweenAngle",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteTweenDirection",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteTweenX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteTweenY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "objectPlayAnimation",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "objectsOverlap",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "openCustomSubstate",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "openModSubState",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "pauseSound",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "playAnim",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "playMusic",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "playSound",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "precacheImage",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "precacheMusic",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "precacheSound",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "removeFromGroup",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "removeHScript",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "removeLuaScript",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "removeLuaSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "removeLuaText",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "removeSpriteShader",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "removeVar",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "restartSong",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "resumeSound",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "runHaxeCode",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "runHaxeFunction",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "runTimer",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "saveFile",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "scaleLuaSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "scaleObject",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "screenCenter",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setAchievementScore",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "setBlendMode",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setCameraFollowPoint",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setCameraScroll",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setCharacterX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setCharacterY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setDataFromSave",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setGlobalFromScript",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setGraphicSize",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setHaxeVar",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setHealth",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setHealthBarColors",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setHits",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setLuaSpriteCamera",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setLuaSpriteScrollFactor",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setMania",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setMisses",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setModWindowIcon",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setNoteCharAnim",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setNoteColor",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setNoteTexture",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setObjectCamera",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setObjectOrder",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setOnHScript",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setOnLuas",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setOnScripts",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setProperty",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setPropertyAdvanced",
+   "versions": {
+    "063": true,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setPropertyFromClass",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setPropertyFromGroup",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setPropertyLuaSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setRatingFC",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setRatingName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setRatingPercent",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setScore",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setScrollFactor",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setShaderBool",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setShaderBoolArray",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setShaderFloat",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setShaderFloatArray",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setShaderInt",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setShaderIntArray",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setShaderSampler2D",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setSoundPitch",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setSoundTime",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setSoundVolume",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setSpriteShader",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextAlignment",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextAutoSize",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextBorder",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextColor",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextFont",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextHeight",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextItalic",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextSize",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextString",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTextWidth",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setTimeBarColors",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setVar",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "soundFadeCancel",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "soundFadeIn",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "soundFadeOut",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "startCountdown",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "startDialogue",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "startTween",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "startVideo",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "stopSound",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "stringEndsWith",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "stringSplit",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "stringStartsWith",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "stringTrim",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "switchToModState",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "switchToState",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "triggerEvent",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "unlockAchievement",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "updateHitbox",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "updateHitboxFromGroup",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "updateScoreText",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  }
+ ],
+ "variables": [
+  {
+   "name": "Achievements",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "Alphabet",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "Character",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "ClientPrefs",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "Conductor",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "Countdown",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "CustomSubstate",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "ErrorHandledRuntimeShader",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "File",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FileSystem",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxAnimate",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxCamera",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxColor",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxEase",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxG",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxMath",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxRuntimeShader",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxSprite",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxText",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxTimer",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "FlxTween",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "Function_Continue",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "Function_Stop",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "Function_StopAll",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "Function_StopHScript",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "Function_StopLua",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "Note",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "Paths",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "PlayState",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "PsychCamera",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "ShaderFilter",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "StringTools",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "Type",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "add",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": false,
+    "seiun": false
+   }
+  },
+  {
+   "name": "addBehindBF",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": false,
+    "seiun": false
+   }
+  },
+  {
+   "name": "addBehindDad",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": false,
+    "seiun": false
+   }
+  },
+  {
+   "name": "addBehindGF",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": false,
+    "seiun": false
+   }
+  },
+  {
+   "name": "addHaxeLibrary",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "altAnim",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "anyGamepadJustPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "anyGamepadPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "anyGamepadReleased",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "botPlay",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "boyfriendName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "bpm",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "buildTarget",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cameraX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cameraY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "cameraZoomOnBeat",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "chartPath",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "combo",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "compatEngine",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "compatibility_mode",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "controls",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "createCallback",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "createGlobalCallback",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "crochet",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "curBeat",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "curBpm",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "curDecBeat",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "curDecStep",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "curSection",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "curStage",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "curStep",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "currentModDirectory",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "customSubstate",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "customSubstateName",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "dadName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "deaths",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "debugPrint",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "defaultBoyfriendX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultBoyfriendY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultGirlfriendX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultGirlfriendY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultOpponentStrumX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultOpponentStrumY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultOpponentX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultOpponentY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultPlayerStrumX",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "defaultPlayerStrumY",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "difficulty",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "difficultyName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "difficultyNameTranslation",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "difficultyPath",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "downscroll",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "flashingLights",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "framerate",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "game",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "gamepadAnalogX",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "gamepadAnalogY",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "gamepadJustPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "gamepadPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "gamepadReleased",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "getModSetting",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "getVar",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "gfName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "gfSection",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "ghostTapping",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "guitarHeroSustains",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "hasVocals",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "healthBarAlpha",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "healthGainMult",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "healthLossMult",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "hideHud",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "hits",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "hscriptVersion",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "inChartEditor",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "inGameOver",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "insert",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": false,
+    "seiun": false
+   }
+  },
+  {
+   "name": "instakillOnMiss",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "isStoryMode",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "keyJustPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "keyPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "keyReleased",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "keyboardJustPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "keyboardPressed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "keyboardReleased",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "language",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadedSongName",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadedSongPath",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "lowQuality",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaDebugMode",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaDeprecatedWarnings",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luaVersion",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "luattf",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "middlescroll",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "misses",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "modFolder",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "mustHitSection",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noResetButton",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteOffset",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteSkin",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteSkinPostfix",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "parentLua",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "playbackRate",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "practice",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "rating",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "ratingFC",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "ratingName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "remove",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": false,
+    "seiun": false
+   }
+  },
+  {
+   "name": "removeVar",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "score",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "scoreZoom",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "screenHeight",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "screenWidth",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "scriptName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "scrollSpeed",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "seenCutscene",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setVar",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "shadersEnabled",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "songLength",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "songName",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "songPath",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "splashAlpha",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "splashSkin",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "splashSkinPostfix",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "startedCountdown",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "stepCrochet",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "this",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "timeBarType",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "totalNotesHit",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "totalPlayed",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "version",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "week",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "weekRaw",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  }
+ ],
+ "callbacks": [
+  {
+   "name": "eventEarlyTrigger",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "goodNoteHit",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "goodNoteHitPre",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "noteMiss",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "noteMissPress",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onBeatHit",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onChangeMania",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onChangeManiaStart",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCountdownStarted",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCountdownTick",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCreatePost",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCustomSubstateCreate",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCustomSubstateCreatePost",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCustomSubstateDestroy",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCustomSubstateUpdate",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onCustomSubstateUpdatePost",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onDestroy",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onEndSong",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onEvent",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onEventPushed",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "onGameOver",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onGameOverConfirm",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onGameOverStart",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onGhostTap",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onKeyPress",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onKeyPressPre",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "onKeyRelease",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onKeyReleasePre",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "onMoveCamera",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onNextDialogue",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onPause",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onRecalculateRating",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onResume",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onSectionHit",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onSkipDialogue",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onSongStart",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onSoundFinished",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onSpawnNote",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onStartCountdown",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onStepHit",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onTimerCompleted",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "onTweenCompleted",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onUpdate",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onUpdatePost",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onUpdateScore",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "opponentNoteHit",
+   "versions": {
+    "063": true,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "opponentNoteHitPre",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  },
+  {
+   "name": "preKeyPress",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "preUpdateScore",
+   "versions": {
+    "063": false,
+    "073": true,
+    "104": true,
+    "seiun": false
+   }
+  }
+ ]
+}

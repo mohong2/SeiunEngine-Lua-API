@@ -1,0 +1,22 @@
+
+const fs = require('fs');
+const vm = require('vm');
+const sandbox = { console, localStorage: { getItem: () => null, setItem: () => {} } };
+sandbox.window = sandbox;
+sandbox.window.addEventListener = () => {};
+sandbox.location = { hash: '#cat=camera' };
+const els = {};
+const el = (id) => els[id] || (els[id] = { id, value: '', innerHTML: '', textContent: '', addEventListener(){}, scrollTop: 0 });
+els.langSel = el('langSel'); els.langSel.value = 'en';
+els.verSel = el('verSel'); els.verSel.value = 'all';
+sandbox.document = { getElementById: el, title: '' };
+vm.createContext(sandbox);
+const load = (p) => fs.readFileSync(p, 'utf8');
+vm.runInContext(load('data/api.js'), sandbox);
+vm.runInContext(load('data/i18n.js'), sandbox);
+vm.runInContext(load('js/app.js'), sandbox);
+const content = els.content.innerHTML;
+console.log('content length:', content.length);
+if (!content.includes('setCameraScroll')) throw new Error('missing setCameraScroll');
+if (!content.includes('verbadge')) throw new Error('missing badges');
+console.log('SMOKE OK');

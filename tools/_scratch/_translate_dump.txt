@@ -1,0 +1,353 @@
+===== PARAMS =====
+0	(Optional) - If enabled, clears the text object from memory once removed, do not disable unless you know what you're doing.
+1	- "bf", "dad" or "gf".
+2	- 1 = Normal parallax.
+3	- A table with the properties to change and its target values at the end of the tween.
+4	- Absolute folder path.
+5	- Achievement internal name.
+6	- Animation frames, can be formatted either as a string separated by commas or as a table.
+7	- Animation name in Adobe Animate/Aseprite.
+8	- Animation name.
+9	- Blend mode name, leave empty for using the default blend mode.
+10	- Border thickness.
+11	- Buttons: "left", "down", "up", "right", "ui_left", "ui_down", "ui_up", "ui_right", "accept", "back", "pause", "reset", "volume_mute", "volume_up_down", "debug_1", "debug_2".
+12	- Can be "bf", "gf", or "dad" ("opponent" alternatively).
+13	- Can be "game", "hud" or "other".
+14	- Can be: "left", "middle" or "right". Defaults to "left"
+15	- Can be: "left", "right", "center", "justify". Defaults to "left".
+16	- Character .JSON name.
+17	- Character type: "bf", "dad" or "gf".
+18	- Class name.
+19	- Class variable based on the source folder structure.
+20	- Click here for the full list of buttons.
+21	- Color hexadecimal string or color name for the left side of the bar.
+22	- Color hexadecimal string or color name for the right side of the bar.
+23	- Color hexadecimal string or color name.
+24	- Controller ID, by detection order.
+25	- Data to save.
+26	- Dialogue file .JSON name.
+27	- Event Name.
+28	- Field/Property to get from the Save Data loaded.
+29	- File name path
+30	- File name path, don't include the extension!
+31	- File name path.
+32	- Function name to call.
+33	- Function to run.
+34	- Graphic height in pixels. Defaults to 256.
+35	- Graphic width in pixels. Defaults to 256.
+36	- Group variable.
+37	- HScript path.
+38	- How much time the shake lasts for (in seconds).
+39	- How much to add.
+40	- Identifier used for the Lua/HScript callbacks.
+41	- If false, won't flash if there's still a previous flash active.
+42	- Image path, don't include the extension!
+43	- Image to display, don't include the extension!
+44	- In settings.json, this is the "save" key in your Custom Setting.
+45	- Index of a member of the group you put in the previous argument.
+46	- Left or Right analog? Default is Left (true).
+47	- Lua FlxAnimate Sprite nametag.
+48	- Lua Object tag to add.
+49	- Lua Script path.
+50	- Lua Script/HScript path.
+51	- Lua Sound nametag, use "null" for the Music from "playMusic".
+52	- Lua Sound nametag.
+53	- Lua Sprite nametag to save.
+54	- Lua Sprite nametag.
+55	- Lua Text nametag to save.
+56	- Lua Text nametag.
+57	- Minimal number to randomize.
+58	- Music path inside "music/" folder, don't include the extension!
+59	- Name of the function you want to run.
+60	- New font size.
+61	- New health, 0 will kill you, 2 is full health.
+62	- New height, set to 0 to make it automatic.
+63	- New hits.
+64	- New misses.
+65	- New position in the Scene/group.
+66	- New score.
+67	- New width, set to 0 to make it automatic.
+68	- Offset X.
+69	- Offset Y.
+70	- Optimization, in case you constantly change the score, set to false.
+71	- Original asset path for English (Default) language.
+72	- Pauses and resumes sound while changing pitch, might be needed to update the Pitch properly unless the sound is already paused.
+73	- Pitch to set it to.
+74	- Pixel X of the Graphic.
+75	- Pixel Y of the Graphic.
+76	- Property of the selected member of the group.
+77	- Ranges from 0 to 100. Defaults to 50%
+78	- Same as "keyJustPressed".
+79	- Save Data Name, make it unique to avoid overwriting!
+80	- Save Data Name.
+81	- Scale ratio X.
+82	- Scale ratio Y.
+83	- Self explanatory.
+84	- Sets Rating FC string.
+85	- Sets Rating name.
+86	- Sets Rating percent (normally ranges from 0 to 1).
+87	- Shader .vert/.frag name, don't include the extension!
+88	- Shake intensity.
+89	- Sound path inside "sounds/" folder, don't include the extension!
+90	- Sprite variable name or Lua Sprite nametag.
+91	- Spritemap .PNG file path.
+92	- String being checked.
+93	- String delimiter.
+94	- String to check if the previous value ends with it.
+95	- String to check if the previous value starts with it.
+96	- Strum Note ID (0-3 = Opponent, 4-7 = Player).
+97	- Symbol name in Adobe Animate (Folder should be included in this!).
+98	- Table with spritesheet list, don't include the extension in the file names!
+99	- Target value at the end of the tween, in degrees.
+100	- Target value at the end of the tween, ranges from 0 to 1.
+101	- Target value at the end of the tween.
+102	- Text font path.
+103	- Text instance variable/Lua Text nametag.
+104	- Text to display.
+105	- Text to set.
+106	- Time to set it to, in milliseconds.
+107	- Timer tag for the "onTimerCompleted" function.
+108	- Timer's Lua name tag.
+109	- Title of the Rich Presence.
+110	- Translation key name.
+111	- Tween duration.
+112	- Tween initial volume.
+113	- Tween tag for the "onTweenCompleted" function, it should be unique or it will overwrite the previous one with the same name.
+114	- Tween target volume.
+115	- Tween's tag.
+116	- Uniform variable name.
+117	- Value to add to the score.
+118	- Value to save to variable.
+119	- Value to set it to.
+120	- Value to set the score to.
+121	- Value to set.
+122	- Variable name of the FlxTypedGroup/FlxSpriteGroup/Array. 				index (Optional) - Position in the group, ignored if "tag" is not null, defaults to -1.
+123	- Variable name of the FlxTypedGroup/FlxSpriteGroup/Array. 				tag - Variable name of the instance or Lua Object nametag.
+124	- Variable name of the instance or Lua Object nametag of the first object.
+125	- Variable name of the instance or Lua Object nametag of the second object.
+126	- Variable name of the instance or Lua Object nametag.
+127	- Variable name of the instance.
+128	- Variable name to get.
+129	- Variable name to save the created instance to.
+130	- Variable name to save.
+131	- Variable or Property.
+132	- Video .MP4 file located inside "videos/" folder, don't include the extension!
+133	- Volume to set it to, ranges from 0 to 1.
+134	- Width in pixels.
+
+===== EXAMPLE NOTES =====
+0	
+1	) - Chooses a random number between -1.5 and 1.5 that aren't 0.
+2	) - Chooses a random number between 1 and 8 that aren't 3 or 4.
+3	) - Simple HScript code to make the Player get red.
+4	, {myValue = 1.5}) - Brings "myValue" to the Haxe Code and use it to change Player's Scale Y.
+5	- "Test" doesn't ends with "Z", returns false.
+6	- "Test" doesn't start with "A", returns false.
+7	- "Test" ends with "st", returns true.
+8	- "Test" starts with "Te", returns true.
+9	- 75% chance of being true.
+10	- Add +1 to the score of "my_achievement_name" and save only if it unlocks the achievement.
+11	- Add offsets (X: 50, Y: 38) to "idle" animation.
+12	- Adds "idle" using string indices.
+13	- Adds "idle" using table indices.
+14	- Adds +1 to the score of "my_achievement_name" and save, even if doesn't unlock the achievement.
+15	- Adds Lua Object "mySprite" to the bottom of UI Group.
+16	- Adds Lua Object "mySprite" to the top of UI Group.
+17	- Adds a Lua Sprite with the tag "mySprite" at the top of everything.
+18	- Adds an animation named "idle", symbol is named "Test Anim Idle" on Animate, running at 24 FPS and loop disabled.
+19	- Adds an animation named "spin", symbol is named "Test Spin" on Animate, running at 30 FPS and loop enabled.
+20	- Adds an instance with the tag "testIcon" at the top of everything.
+21	- Adds to the scene a Lua Text created with makeLuaText('myText', 'This is a Test').
+22	- Calls "Hey!" event.
+23	- Camera Follow point is set to 150 units to the left and 150 units down.
+24	- Camera Follow point moves 600 units to the left and 200 units up.
+25	- Camera Scroll moves 200 units to the right and 100 units up.
+26	- Camera Scroll position is set to X: 0 and Y: 0.
+27	- Can return "1.0", for example.
+28	- Can return a table of "{0, 0}", for example.
+29	- Cancels the timer created with runTimer('myTimer', 5.0).
+30	- Cancels the tween created with the Tween tag "myTween".
+31	- Change Player's icon to "bf-old".
+32	- Change RPC to "Waiting...", with no subtitles or anything.
+33	- Changes Blend Mode to "ADD".
+34	- Changes Player's Idle offsets to X -200, Y 100.
+35	- Changes the Lua Text's text to "Goodbye World!".
+36	- Checks for "mods/My-Mod/data/myFile.json".
+37	- Checks for Left click.
+38	- Checks for Right click.
+39	- Checks if two Lua Sprites are colliding against each other's hitboxes.
+40	- Chooses a random number between -45 and 45.
+41	- Chooses a random number between 1 and 5.
+42	- Clear all notes.
+43	- Counts down 3 seconds (3000ms)
+44	- Create a Lua Sprite with tag "mySprite" displaying assets/shared/images/logoBumpin, using its .PNG and .XML files.
+45	- Create a Lua Sprite with tag "mySprite" displaying image assets/shared/images/funkay.png.
+46	- Create a Lua Sprite with tag "mySprite" displaying image mods/My-Mod/images/myStage/myImage.png.
+47	- Create a Lua Sprite with tag "mySprite" displaying mods/My-Mod/images/aseprite-test, using its .PNG and .JSON files.
+48	- Create a simple text displaying "This is a Test".
+49	- Creates a GF Health Icon.
+50	- Creates a shortcut to Player's Left Note.
+51	- Creates a timer that lasts 1 second and calls onTimerCompleted('myTimer', 1, 0) when completed.
+52	- Creates a timer that lasts a half second and repeats thrice.
+53	- Creates an Atlas sprite with no Animate Atlas loaded, which can be loaded later on with "loadAnimateAtlas".
+54	- Deletes file "mods/My-Mod/data/textFile.txt".
+55	- Disable auto-size.
+56	- Erases "my_mod_savedata.sol".
+57	- Fade in to white in 0.35 seconds.
+58	- Fade out to white in 0.35 seconds.
+59	- Fades "mySound" Lua Sound in 0.5 seconds.
+60	- Fades background music in 0.5 seconds.
+61	- Flashbangs you, lasts for 0.5 seconds, color #FFFFFF (White).
+62	- Flashes red, lasts for 0.25 seconds.
+63	- For HScript.
+64	- For Lua Scripts.
+65	- Force set Player character to "pico-playable".
+66	- Forces "mySprite" to play the "idle" animation.
+67	- Hides Player's Up note.
+68	- If your game is in Portuguese, it should return "images/pt-BR/mainmenu/menu_story_mode".
+69	- Imports "StringTools" class.
+70	- Imports "flixel.math.FlxMath" class.
+71	- Imports "mods/My-Mod/images/myImage.png" to the Sampler2D variable.
+72	- Initializes "my_mod_savedata.sol".
+73	- Insert Lua Sprite with tag "mySprite" at the bottom.
+74	- Insert Lua Sprite with tag "mySprite" at the top.
+75	- Loads "dialogue.json" inside the chart folder, will prefer "dialogue_pt-BR.json" if you're playing on Portuguese (Brazil).
+76	- Loads 3 spritesheets in a single Lua Sprite named "mySprite".
+77	- Loads BF's Health Icon sprite on a Lua Sprite as a 150x150 grid.
+78	- Loads assets/shared/images/logoBumpin to the Lua Sprite with tag "mySprite", using its .PNG and .XML files.
+79	- Loads font from "mods/My-Mod/fonts/comicSans.ttf" into "myText" Lua Text.
+80	- Loads mods/My-Mod/images/aseprite-test, using its .PNG and .JSON files.
+81	- Loads the Atlas folder mods/My-Mod/images/characters/atlasTest.
+82	- Lowers opacity of the Opponent's Up note.
+83	- Lowers opacity of the Player's Right note.
+84	- Lua equivalent of unspawnNotes[0].extraData.get('testVar').
+85	- Lua equivalent of unspawnNotes[0].extraData.set('testVar', true).
+86	- Make the text really big.
+87	- Make the text really small.
+88	- Make the text's max height be 50 pixels.
+89	- Make the text's max width be 150 pixels.
+90	- Makes Player Icon a layer behind everything else.
+91	- Makes a Lua Text centered.
+92	- Makes left side red and right side lime.
+93	- Makes notes come sideways from the Opponent's Up note.
+94	- Makes notes come sideways from the Player's Right note.
+95	- Makes text gray.
+96	- Makes text red.
+97	- Mouse X on Game Camera.
+98	- Mouse X on HUD Camera.
+99	- Moves Object named "mySprite" to HUD Camera.
+100	- Moves the Opponent's Up note.
+101	- Moves the Player's Right note.
+102	- Normally returns "singLEFT".
+103	- Object gets stretched 1.5x larger horizontally and 2x larger vertically.
+104	- Object position on Game Camera.
+105	- Object position on HUD Camera.
+106	- Object will be 300 pixels wide and 300 pixels tall.
+107	- Object will be 500 pixels wide, height will be scaled keeping its size constraint.
+108	- Object will look like it's immobile/never gets displaced.
+109	- Objects gets centered on both axis.
+110	- Objects gets only centered horizontally.
+111	- Objects gets only centered vertically.
+112	- Opens a substate.
+113	- Opens my Ko-Fi page in browser, give me money.
+114	- Pauses game and open a substate.
+115	- Plays "assets/shared/music/breakfast.ogg".
+116	- Plays "assets/shared/sounds/confirmMenu.ogg".
+117	- Plays "mods/My-Mod/sounds/custom_sound.ogg" and save it to "mySound" tag.
+118	- Plays the video mods/My-Mod/videos/test_video.mp4.
+119	- Precaches "gf-pixel" as a GF Character.
+120	- Precaches "mods/My-Mod/images/myImage.png".
+121	- Precaches "mods/My-Mod/music/myMusic.ogg".
+122	- Precaches "mods/My-Mod/sounds/mySound.ogg".
+123	- Precaches "pico-playable" as a Player Character.
+124	- Precaches "tankman" as an Opponent Character.
+125	- Preloads "mods/My-Mod/shaders/pixelate.frag".
+126	- Pressed Arrow Left in any gamepad.
+127	- Pressed Arrow Left in controller #1.
+128	- Pressed Enter in your keyboard.
+129	- Pressed F5 in your keyboard.
+130	- Pressed Menu Up button, this is a different keybind from Up Note despite the default keys being the same.
+131	- Pressed Up Note button.
+132	- Pressed X in any gamepad.
+133	- Pressed X in in controller #2.
+134	- Removes Object named "mySprite" from the UI Group.
+135	- Removes Shader from the Lua Sprite with tag "mySprite".
+136	- Removes a Lua Text created with makeLuaText('myText', 'This is a Test').
+137	- Removes the Lua Sprite with the tag "mySprite".
+138	- Removes the object at the bottom of the UI Group.
+139	- Returns "Hello World!", notice how the space between words did not get removed.
+140	- Returns "score" from "my_mod_savedata.sol", in case it's missing, it will use 0.
+141	- Returns "true" or "false" about if the Player's Animation is null.
+142	- Returns Left Analog X of controller #1.
+143	- Returns Red color through hexadecimal in ARGB format, notice how it starts with "#".
+144	- Returns Right X Analog of controller #2.
+145	- Returns blue color.
+146	- Returns gray color.
+147	- Returns red color.
+148	- Returns the Text string from a Lua Text named "myText".
+149	- Returns the keys from "testkey", which is a table value with Gamepad and Keyboard inputs, check this snippet for using it properly.
+150	- Returns the object layer of the Player's Character Group.
+151	- Returns the object layer of the Score Text in its group.
+152	- Returns the value from "testbool" setting, which is a boolean, returning either true or false.
+153	- Returns the value from "testnumber" setting, which is an integer, returning a number.
+154	- Returns the value of an uniform variable named "iVar" from a Lua Sprite named "mySprite".
+155	- Returns the value saved from using "setVar".
+156	- Same as above but with absolute path.
+157	- Same as above, but plays "Breakfast" as background music.
+158	- Same as above, but using color names.
+159	- Same as above, but without absolute path.
+160	- Saves "10.5" into a variable named "storedValue".
+161	- Saves "Hello World!" into a text file in "mods/My-Mod/data/textFile.txt".
+162	- Saves "my_mod_savedata.sol".
+163	- Saves "score" to "my_mod_savedata.sol".
+164	- Separates the string through commas, returns the following table: {'A', 'B', 'C', 'D', 'E'}
+165	- Set Discord Client ID to Mind Games Mod's.
+166	- Set Discord Client ID to Psych Engine's default.
+167	- Sets Lua Sprite with tag "mySprite" to use "mods/My-Mod/shaders/pixelate.frag" shader.
+168	- Sets a Fast/Optimized thin red outline to the text.
+169	- Sets a thick black outline to the text.
+170	- Sets camera follow point to Opponent.
+171	- Sets graphic of the Lua Sprite named "mySprite" to assets/shared/images/funkay.png.
+172	- Sets the Player's Character Group to be a layer behind Girlfriend.
+173	- Sets the value of an uniform variable named "iVar" from a Lua Sprite named "mySprite" to "true".
+174	- Sets the value of an uniform variable named "iVar" from a Lua Sprite named "mySprite" to an Array of "[true, false, true]".
+175	- Shakes Game Camera for 0.35 seconds, intensity 0.025.
+176	- Shows "Hello World!" at the top left corner of the screen.
+177	- Shows a red text at the top left corner of the screen.
+178	- Starts a tween for Player's Scale.
+179	- Starts a tween on "mySprite" Lua Sprite to make it blue.
+180	- Starts a tween on "mySprite" Lua Sprite to make it red.
+181	- Starts a tween on Angle of "mySprite" Lua Sprite to set it to 90°.
+182	- Starts a tween on the Alpha of "mySprite" Lua Sprite.
+183	- Starts a tween on the Position of "mySprite" Lua Sprite, calls function myTween('mySpriteTween', 'mySprite') on complete.
+184	- Starts a tween on the X Position of "mySprite" Lua Sprite.
+185	- Starts a tween on the Y Position of "mySprite" Lua Sprite.
+186	- Stops HScript at mods/scripts/test.hx.
+187	- Stops the Lua script at mods/scripts/test.lua.
+188	- Stuns player.
+189	- The same as above, but it disables GPU Caching, this is necessary for specific shaders or it might display as a black box.
+190	- This will add a global called "myCounter" with value "10".This can be accessed in lua through if myCounter == 10 then, for example.
+191	- This will call customFunction(0, 999) in the script at mods/scripts/test.lua.
+192	- This will call customFunction(1) on all Lua Scripts/HScript.
+193	- This will initialize the script at mods/scripts/disabled/test.hx.
+194	- This will initialize the script at mods/scripts/disabled/test.lua.
+195	- This will load the following Animate Atlas files consecutively: mods/My-Mod/images/characters/spritemap1.png,  mods/My-Mod/images/characters/spritemap1.json, mods/My-Mod/images/characters/Animation.json.
+196	- This will load translation phrase "test_phrase", if missing, it will use "This is a Test".
+197	- This will load translation phrase "this_is_a_test", and replace "{1}", "{2}"... with the values inside the table in its order.
+198	- This will load translation phrase "this_is_a_test".
+199	- Toggle on Italic in a Lua Text.
+200	- Turns Lua Sprite with tag "mySprite" into a 1000x200 green square.
+201	- Turns Lua Sprite with tag "mySprite" into a 500x500 red square.
+202	- Unlocks "my_achievement_name".
+203	- Will Return the current score of "Roadkill Enthusiast".
+204	- Will call function myFunction(1, 999) in the Haxe Code.
+205	- Will force Right sing animation to be "singLEFT".
+206	- Will return the Player character's name from the Chart, which is a string.
+207	- Will return the current Downscroll option value, either "true" or "false".
+208	- Will return the current animation name of the Player's Down Note.
+209	- Will set the current score of "my_achievement_name" to 25 and save, even if doesn't unlock the achievement.
+210	- Will set the current score of "my_achievement_name" to 3 and save only if it unlocks the achievement
+211	- Will spawn a Note splash in the first note on screen.
+212	- Will try to load "mods/My-Mod/data/textFile.txt".
+213	- Without absolute path, it could end up detecting any of both.
+214	Creates a text displaying "Hello World!" with a defined width, X and Y.

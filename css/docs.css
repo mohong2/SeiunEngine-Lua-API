@@ -1,0 +1,49 @@
+/* SeiunEngine docs: topbar, version badges, search, sidebar tweaks */
+.topbar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 46px;
+	z-index: 50;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 0 14px;
+	background: var(--bg, #111);
+	border-bottom: 1px solid var(--border, #333);
+	box-sizing: border-box;
+}
+.topbar input, .topbar select {
+	background: var(--cardbg, #1d1d1d);
+	color: var(--text, #ddd);
+	border: 1px solid var(--border, #444);
+	border-radius: 4px;
+	padding: 6px 8px;
+	font-size: 13px;
+}
+#searchBox { flex: 1; min-width: 120px; }
+.sidebar { top: 46px !important; }
+.headerbox { margin-top: 46px; }
+.infobox { margin-top: 10px; }
+.verbadges { margin-left: 10px; vertical-align: middle; }
+.verbadge {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: bold;
+	padding: 1px 6px;
+	margin-right: 4px;
+	border-radius: 8px;
+}
+.verbadge.on  { background: #1f7a33; color: #dff5e4; }
+.verbadge.off { background: #3a3a3a; color: #888; text-decoration: line-through; }
+.entrynote { color: #c9a227; }
+.count { color: var(--muted, #999); }
+.sidebartitle { padding: 12px 14px 6px; margin: 0; font-size: 14px; }
+.sidebarsection { padding: 12px 14px 4px; margin: 0; font-size: 12px; color: var(--muted, #999); text-transform: uppercase; }
+.sidebaritem { display: block; padding: 5px 14px; color: var(--text, #ccc); text-decoration: none; }
+.sidebaritem:hover { background: var(--cardbg, #222); color: var(--accent, #fff); }
+/* light theme */
+html[data-theme="light"] .topbar { background: #f4f4f4; border-bottom-color: #ccc; }
+html[data-theme="light"] .verbadge.on { background: #d6f0dc; color: #14521f; }
+html[data-theme="light"] .verbadge.off { background: #e3e3e3; color: #999; }

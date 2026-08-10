@@ -1,0 +1,4815 @@
+{
+ "getAchievementScore": {
+  "id": "getAchievementScore",
+  "name": "getAchievementScore",
+  "category": "achievements",
+  "signature": "getAchievementScore(name:String):Float",
+  "description": "Returns the score for Achievements with counters (like \"Roadkill Enthusiast\"). Returns -1 and throws an error if the Achievement couldn't be found.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Achievement internal name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getAchievementScore('roadkill_enthusiast')",
+    "note": "- Will Return the current score of \"Roadkill Enthusiast\"."
+   }
+  ]
+ },
+ "setAchievementScore": {
+  "id": "setAchievementScore",
+  "name": "setAchievementScore",
+  "category": "achievements",
+  "signature": "setAchievementScore(name:String, ?value:Float = 0, ?saveIfNotUnlocked:Bool = true):Float",
+  "description": "Sets the score for Achievements with counters (like \"Roadkill Enthusiast\") and returns its new value. Returns -1 and throws an error if the Achievement couldn't be found.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Achievement internal name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set the score to."
+   },
+   {
+    "name": "saveIfNotUnlocked",
+    "desc": "- Optimization, in case you constantly change the score, set to false."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setAchievementScore('my_achievement_name', 25)",
+    "note": "- Will set the current score of \"my_achievement_name\" to 25 and save, even if doesn't unlock the achievement."
+   },
+   {
+    "code": "setAchievementScore('my_achievement_name', 3, false)",
+    "note": "- Will set the current score of \"my_achievement_name\" to 3 and save only if it unlocks the achievement"
+   }
+  ]
+ },
+ "addAchievementScore": {
+  "id": "addAchievementScore",
+  "name": "addAchievementScore",
+  "category": "achievements",
+  "signature": "addAchievementScore(name:String, ?value:Float = 1, ?saveIfNotUnlocked:Bool = true):Float",
+  "description": "Adds score for Achievements with counters (like \"Roadkill Enthusiast\") and returns its new value. Returns -1 and throws an error if the Achievement couldn't be found.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Achievement internal name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to add to the score."
+   },
+   {
+    "name": "saveIfNotUnlocked",
+    "desc": "- Optimization, in case you constantly change the score, set to false."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addAchievementScore('my_achievement_name')",
+    "note": "- Adds +1 to the score of \"my_achievement_name\" and save, even if doesn't unlock the achievement."
+   },
+   {
+    "code": "addAchievementScore('my_achievement_name', 1, false)",
+    "note": "- Add +1 to the score of \"my_achievement_name\" and save only if it unlocks the achievement."
+   }
+  ]
+ },
+ "unlockAchievement": {
+  "id": "unlockAchievement",
+  "name": "unlockAchievement",
+  "category": "achievements",
+  "signature": "unlockAchievement(name:String):String",
+  "description": "Unlocks a named achievement and returns its name, returns null if already unlocked. Throws an error if achievement doesn't exist and returns null.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Achievement internal name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "unlockAchievement('my_achievement_name')",
+    "note": "- Unlocks \"my_achievement_name\"."
+   }
+  ]
+ },
+ "isAchievementUnlocked": {
+  "id": "isAchievementUnlocked",
+  "name": "isAchievementUnlocked",
+  "category": "achievements",
+  "signature": "isAchievementUnlocked(name:String):Dynamic",
+  "description": "Checks if achievement is unlocked and returns true/false for it. Returns null and throws an error if achievement doesn't exist.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Achievement internal name."
+   }
+  ],
+  "examples": []
+ },
+ "achievementExists": {
+  "id": "achievementExists",
+  "name": "achievementExists",
+  "category": "achievements",
+  "signature": "achievementExists(name:String):Bool",
+  "description": "",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Achievement internal name."
+   }
+  ],
+  "examples": []
+ },
+ "setCameraScroll": {
+  "id": "setCameraScroll",
+  "name": "setCameraScroll",
+  "category": "camera",
+  "signature": "setCameraScroll(x:Float, y:Float):Void",
+  "description": "Set the Game Camera's current scroll position.",
+  "params": [],
+  "examples": [
+   {
+    "code": "setCameraScroll(0.0, 0.0)",
+    "note": "- Camera Scroll position is set to X: 0 and Y: 0."
+   }
+  ]
+ },
+ "setCameraFollowPoint": {
+  "id": "setCameraFollowPoint",
+  "name": "setCameraFollowPoint",
+  "category": "camera",
+  "signature": "setCameraFollowPoint(x:Float, y:Float):Void",
+  "description": "Set the Game Camera's follow point position.",
+  "params": [],
+  "examples": [
+   {
+    "code": "setCameraFollowPoint(-150.0, 150.0)",
+    "note": "- Camera Follow point is set to 150 units to the left and 150 units down."
+   }
+  ]
+ },
+ "addCameraScroll": {
+  "id": "addCameraScroll",
+  "name": "addCameraScroll",
+  "category": "camera",
+  "signature": "addCameraScroll(?x:Float = 0, ?y:Float = 0):Void",
+  "description": "Adds X/Y to the Game Camera's current scroll position. All values are optional and defaults to zero.",
+  "params": [],
+  "examples": [
+   {
+    "code": "addCameraScroll(200.0, -100.0)",
+    "note": "- Camera Scroll moves 200 units to the right and 100 units up."
+   }
+  ]
+ },
+ "addCameraFollowPoint": {
+  "id": "addCameraFollowPoint",
+  "name": "addCameraFollowPoint",
+  "category": "camera",
+  "signature": "addCameraFollowPoint(?x:Float = 0, ?y:Float = 0):Void",
+  "description": "Adds X/Y to the Game Camera's follow point position. All values are optional and defaults to zero.",
+  "params": [],
+  "examples": [
+   {
+    "code": "addCameraFollowPoint(-600.0, -200.0)",
+    "note": "- Camera Follow point moves 600 units to the left and 200 units up."
+   }
+  ]
+ },
+ "getCameraScrollX": {
+  "id": "getCameraScrollX",
+  "name": "getCameraScrollX",
+  "category": "camera",
+  "signature": "Usage: getCameraScrollX()",
+  "description": "Returns Game Camera's current scroll X, float value.",
+  "params": [],
+  "examples": []
+ },
+ "getCameraScrollY": {
+  "id": "getCameraScrollY",
+  "name": "getCameraScrollY",
+  "category": "camera",
+  "signature": "Usage: getCameraScrollY()",
+  "description": "Returns Game Camera's current scroll Y, float value.",
+  "params": [],
+  "examples": []
+ },
+ "getCameraFollowX": {
+  "id": "getCameraFollowX",
+  "name": "getCameraFollowX",
+  "category": "camera",
+  "signature": "Usage: getCameraFollowX()",
+  "description": "Returns Game Camera's follow point X, float value.",
+  "params": [],
+  "examples": []
+ },
+ "getCameraFollowY": {
+  "id": "getCameraFollowY",
+  "name": "getCameraFollowY",
+  "category": "camera",
+  "signature": "Usage: getCameraFollowY()",
+  "description": "Returns Game Camera's follow point Y, float value.",
+  "params": [],
+  "examples": []
+ },
+ "cameraSetTarget": {
+  "id": "cameraSetTarget",
+  "name": "cameraSetTarget",
+  "category": "camera",
+  "signature": "cameraSetTarget(character:String):Void",
+  "description": "Changes the Follow Point to target a character.",
+  "params": [
+   {
+    "name": "character",
+    "desc": "- Can be \"bf\", \"gf\", or \"dad\" (\"opponent\" alternatively)."
+   }
+  ],
+  "examples": [
+   {
+    "code": "cameraSetTarget('opponent')",
+    "note": "- Sets camera follow point to Opponent."
+   }
+  ]
+ },
+ "cameraShake": {
+  "id": "cameraShake",
+  "name": "cameraShake",
+  "category": "camera",
+  "signature": "cameraShake(camera:String, intensity:Float, duration:Float):Void",
+  "description": "Shakes an identified camera.",
+  "params": [
+   {
+    "name": "camera",
+    "desc": "- Can be \"game\", \"hud\" or \"other\"."
+   },
+   {
+    "name": "intensity",
+    "desc": "- Shake intensity."
+   },
+   {
+    "name": "duration",
+    "desc": "- How much time the shake lasts for (in seconds)."
+   }
+  ],
+  "examples": [
+   {
+    "code": "cameraShake('game', 0.025, 0.35)",
+    "note": "- Shakes Game Camera for 0.35 seconds, intensity 0.025."
+   }
+  ]
+ },
+ "cameraFlash": {
+  "id": "cameraFlash",
+  "name": "cameraFlash",
+  "category": "camera",
+  "signature": "cameraFlash(camera:String, color:String, duration:Float, forceReset:Bool):Void",
+  "description": "Flashes an identified camera.",
+  "params": [
+   {
+    "name": "camera",
+    "desc": "- Can be \"game\", \"hud\" or \"other\"."
+   },
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   },
+   {
+    "name": "duration",
+    "desc": "- How much time the shake lasts for (in seconds)."
+   },
+   {
+    "name": "forceReset",
+    "desc": "- If false, won't flash if there's still a previous flash active."
+   }
+  ],
+  "examples": [
+   {
+    "code": "cameraFlash('game', 'FFFFFF', 0.5, true)",
+    "note": "- Flashbangs you, lasts for 0.5 seconds, color #FFFFFF (White)."
+   },
+   {
+    "code": "cameraFlash('game', 'red', 0.25, true)",
+    "note": "- Flashes red, lasts for 0.25 seconds."
+   }
+  ]
+ },
+ "cameraFade": {
+  "id": "cameraFlash",
+  "name": "cameraFade",
+  "category": "camera",
+  "signature": "cameraFade(camera:String, color:String, duration:Float, forceReset:Bool, ?fadeOut:Bool = false):Void",
+  "description": "Flashes an identified camera.",
+  "params": [
+   {
+    "name": "camera",
+    "desc": "- Can be \"game\", \"hud\" or \"other\"."
+   },
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   },
+   {
+    "name": "duration",
+    "desc": "- How much time the shake lasts for (in seconds)."
+   },
+   {
+    "name": "forceReset",
+    "desc": "- If false, won't flash if there's still a previous flash active."
+   }
+  ],
+  "examples": [
+   {
+    "code": "cameraFade('game', 'FFFFFF', 0.35, true)",
+    "note": "- Fade in to white in 0.35 seconds."
+   },
+   {
+    "code": "cameraFade('game', 'FFFFFF', 0.35, true, true)",
+    "note": "- Fade out to white in 0.35 seconds."
+   }
+  ]
+ },
+ "characterDance": {
+  "id": "characterDance",
+  "name": "characterDance",
+  "category": "character",
+  "signature": "characterDance(character:String):Void",
+  "description": "Makes a character play their idle animation if possible. This is different from \"playAnim\" because it cycles through \"danceLeft\" and \"danceRight\" automatically for characters.",
+  "params": [
+   {
+    "name": "character",
+    "desc": "- \"bf\", \"dad\" or \"gf\"."
+   }
+  ],
+  "examples": []
+ },
+ "getCharacterX": {
+  "id": "getCharacterX",
+  "name": "getCharacterX",
+  "category": "character",
+  "signature": "getCharacterX(character:String):Float",
+  "description": "Returns a Character Group's X, this will affect all character positions, even if you use \"Change Character\" event.",
+  "params": [
+   {
+    "name": "character",
+    "desc": "- \"bf\", \"dad\" or \"gf\"."
+   }
+  ],
+  "examples": []
+ },
+ "getCharacterY": {
+  "id": "getCharacterY",
+  "name": "getCharacterY",
+  "category": "character",
+  "signature": "getCharacterY(character:String):Float",
+  "description": "Returns a Character Group's Y, this will affect all character positions, even if you use \"Change Character\" event.",
+  "params": [
+   {
+    "name": "character",
+    "desc": "- \"bf\", \"dad\" or \"gf\"."
+   }
+  ],
+  "examples": []
+ },
+ "setCharacterX": {
+  "id": "setCharacterX",
+  "name": "setCharacterX",
+  "category": "character",
+  "signature": "setCharacterX(character:String, value:Float):Void",
+  "description": "Sets a Character Group's X, this will affect all character positions, even if you use \"Change Character\" event.",
+  "params": [
+   {
+    "name": "character",
+    "desc": "- \"bf\", \"dad\" or \"gf\"."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set it to."
+   }
+  ],
+  "examples": []
+ },
+ "setCharacterY": {
+  "id": "setCharacterY",
+  "name": "setCharacterY",
+  "category": "character",
+  "signature": "setCharacterY(character:String, value:Float):Void",
+  "description": "Sets a Character Group's Y, this will affect all character positions, even if you use \"Change Character\" event.",
+  "params": [
+   {
+    "name": "character",
+    "desc": "- \"bf\", \"dad\" or \"gf\"."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set it to."
+   }
+  ],
+  "examples": []
+ },
+ "changeDiscordPresence": {
+  "id": "changeDiscordPresence",
+  "name": "changeDiscordPresence",
+  "category": "discord",
+  "signature": "changeDiscordPresence(details:String = 'In the Menus', ?state:String, ?smallImageKey:String, ?hasStartTimestamp:Bool, ?endTimestamp:Float, ?largeImageKey:String):Void",
+  "description": "Change Discord Rich Presence current details, allows you to also set up a timestamp for a timer.",
+  "params": [
+   {
+    "name": "details",
+    "desc": "- Title of the Rich Presence."
+   }
+  ],
+  "examples": [
+   {
+    "code": "changeDiscordPresence('Waiting...')",
+    "note": "- Change RPC to \"Waiting...\", with no subtitles or anything."
+   },
+   {
+    "code": "changeDiscordPresence('Counting Down...', 'Three. Two. One. GO!', 'gf', true, 3000)",
+    "note": "- Counts down 3 seconds (3000ms)"
+   }
+  ]
+ },
+ "changeDiscordClientID": {
+  "id": "changeDiscordClientID",
+  "name": "changeDiscordClientID",
+  "category": "discord",
+  "signature": "changeDiscordClientID(?newID:String):Void",
+  "description": "Changes Discord Rich Presence's Application ID, necessary to change the \"Psych Engine\" Logo from the RPC.",
+  "params": [],
+  "examples": [
+   {
+    "code": "changeDiscordClientID()",
+    "note": "- Set Discord Client ID to Psych Engine's default."
+   },
+   {
+    "code": "changeDiscordClientID('843895042442657792')",
+    "note": "- Set Discord Client ID to Mind Games Mod's."
+   }
+  ]
+ },
+ "getTextFromFile": {
+  "id": "getTextFromFile",
+  "name": "getTextFromFile",
+  "category": "file",
+  "signature": "getTextFromFile(path:String, ?ignoreModFolders:Bool = false):String",
+  "description": "Loads a File as text and returns its content. If the file couldn't be found, it will return null.",
+  "params": [
+   {
+    "name": "file",
+    "desc": "- File name path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getTextFromFile('data/textFile.txt')",
+    "note": "- Will try to load \"mods/My-Mod/data/textFile.txt\"."
+   }
+  ]
+ },
+ "saveFile": {
+  "id": "saveFile",
+  "name": "saveFile",
+  "category": "file",
+  "signature": "saveFile(file:String, content:String, ?absolute:Bool = false):Bool",
+  "description": "Returns true if the file was saved successfully.",
+  "params": [
+   {
+    "name": "file",
+    "desc": "- File name path"
+   },
+   {
+    "name": "content",
+    "desc": "- Data to save."
+   }
+  ],
+  "examples": [
+   {
+    "code": "saveFile('data/textFile.txt', 'Hello World!')",
+    "note": "- Saves \"Hello World!\" into a text file in \"mods/My-Mod/data/textFile.txt\"."
+   },
+   {
+    "code": "saveFile('mods/My-Mod/data/textFile.txt', 'Hello World!', true)",
+    "note": "- Same as above but with absolute path."
+   }
+  ]
+ },
+ "deleteFile": {
+  "id": "deleteFile",
+  "name": "deleteFile",
+  "category": "file",
+  "signature": "deleteFile(file:String, ?ignoreModFolders:Bool = false, ?absolute:Bool = false):Bool",
+  "description": "Returns true if the file existed and was deleted successfully.",
+  "params": [
+   {
+    "name": "file",
+    "desc": "- File name path"
+   }
+  ],
+  "examples": [
+   {
+    "code": "deleteFile('data/textFile.txt')",
+    "note": "- Deletes file \"mods/My-Mod/data/textFile.txt\"."
+   },
+   {
+    "code": "deleteFile('mods/My-Mod/data/textFile.txt', _, true)",
+    "note": "- Same as above but with absolute path."
+   }
+  ]
+ },
+ "directoryFileList": {
+  "id": "directoryFileList",
+  "name": "directoryFileList",
+  "category": "file",
+  "signature": "directoryFileList(folder:String):Array<String>",
+  "description": "Returns a table with the name of all files inside a mentioned path.",
+  "params": [
+   {
+    "name": "folder",
+    "desc": "- Absolute folder path."
+   }
+  ],
+  "examples": []
+ },
+ "checkFileExists": {
+  "id": "checkFileExists",
+  "name": "checkFileExists",
+  "category": "file",
+  "signature": "checkFileExists(file:String, ?absolute:Bool = false):Bool",
+  "description": "Returns true if the file input exists.",
+  "params": [
+   {
+    "name": "file",
+    "desc": "- File name path"
+   }
+  ],
+  "examples": [
+   {
+    "code": "checkFileExists('data/myFile.json')",
+    "note": "- Checks for \"mods/My-Mod/data/myFile.json\"."
+   },
+   {
+    "code": "checkFileExists('mods/My-Mod/data/myFile.json', true)",
+    "note": "- Same as above but with absolute path."
+   }
+  ]
+ },
+ "makeFlxAnimateSprite": {
+  "id": "makeFlxAnimateSprite",
+  "name": "makeFlxAnimateSprite",
+  "category": "flxanimate",
+  "signature": "makeFlxAnimateSprite(tag:String, ?x:Float = 0, ?y:Float = 0, ?loadFolder:String = null):Void",
+  "description": "Creates a Lua FlxAnimate Sprite.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua FlxAnimate Sprite nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "makeFlxAnimateSprite('mySprite')",
+    "note": "- Creates an Atlas sprite with no Animate Atlas loaded, which can be loaded later on with \"loadAnimateAtlas\"."
+   },
+   {
+    "code": "makeFlxAnimateSprite('mySprite', 500, 300, 'characters/atlasTest')",
+    "note": "- Loads the Atlas folder mods/My-Mod/images/characters/atlasTest."
+   }
+  ]
+ },
+ "loadAnimateAtlas": {
+  "id": "loadAnimateAtlas",
+  "name": "loadAnimateAtlas",
+  "category": "flxanimate",
+  "signature": "loadAnimateAtlas(tag:String, folderOrImg:String, ?spriteJson:String = null, ?animationJson:String = null):Void",
+  "description": "Creates a Lua FlxAnimate Sprite.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua FlxAnimate Sprite nametag."
+   },
+   {
+    "name": "folderOrImg",
+    "desc": "- Spritemap .PNG file path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "loadAnimateAtlas('mySprite', 'characters/atlasTest')",
+    "note": "- Loads the Atlas folder mods/My-Mod/images/characters/atlasTest."
+   },
+   {
+    "code": "loadAnimateAtlas('mySprite', 'characters/atlasTest/spritemap1', 'characters/atlasTest/spritemap1', 'characters/atlasTest/Animation')",
+    "note": "- This will load the following Animate Atlas files consecutively: mods/My-Mod/images/characters/spritemap1.png,  mods/My-Mod/images/characters/spritemap1.json, mods/My-Mod/images/characters/Animation.json."
+   }
+  ]
+ },
+ "addAnimationBySymbol": {
+  "id": "addAnimationBySymbol",
+  "name": "addAnimationBySymbol",
+  "category": "flxanimate",
+  "signature": "addAnimationBySymbol(tag:String, name:String, symbol:String, ?framerate:Float = 24, ?loop:Bool = false, ?matX:Float = 0, ?matY:Float = 0):Void",
+  "description": "Adds an animation from a symbol.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua FlxAnimate Sprite nametag."
+   },
+   {
+    "name": "name",
+    "desc": "- Animation name."
+   },
+   {
+    "name": "symbol",
+    "desc": "- Symbol name in Adobe Animate (Folder should be included in this!)."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addAnimationBySymbol('mySprite', 'idle', 'Test Anim Idle')",
+    "note": "- Adds an animation named \"idle\", symbol is named \"Test Anim Idle\" on Animate, running at 24 FPS and loop disabled."
+   },
+   {
+    "code": "addAnimationBySymbol('mySprite', 'spin', 'Test Spin', 30, true)",
+    "note": "- Adds an animation named \"spin\", symbol is named \"Test Spin\" on Animate, running at 30 FPS and loop enabled."
+   }
+  ]
+ },
+ "addAnimationBySymbolIndices": {
+  "id": "addAnimationBySymbolIndices",
+  "name": "addAnimationBySymbolIndices",
+  "category": "flxanimate",
+  "signature": "addAnimationBySymbolIndices(tag:String, name:String, symbol:String, ?indices:Dynamic = null, ?framerate:Float = 24, ?loop:Bool = false, ?matX:Float = 0, ?matY:Float = 0):Void",
+  "description": "Adds an animation from a symbol.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua FlxAnimate Sprite nametag."
+   },
+   {
+    "name": "name",
+    "desc": "- Animation name."
+   },
+   {
+    "name": "symbol",
+    "desc": "- Symbol name in Adobe Animate (Folder should be included in this!)."
+   },
+   {
+    "name": "indices",
+    "desc": "- Animation frames, can be formatted either as a string separated by commas or as a table."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addAnimationBySymbolIndices('mySprite', 'idle', 'Test Anim Idle', '0, 1, 2, 3, 4, 5, 6, 7')",
+    "note": "- Adds \"idle\" using string indices."
+   },
+   {
+    "code": "addAnimationBySymbolIndices('mySprite', 'idle', 'Test Anim Idle', {0, 1, 2, 3, 4, 5, 6, 7})",
+    "note": "- Adds \"idle\" using table indices."
+   }
+  ]
+ },
+ "mouseClicked": {
+  "id": "mouseClicked",
+  "name": "mouseClicked",
+  "category": "input",
+  "signature": "mouseClicked(button:String = 'left'):Bool",
+  "description": "Returns whether the Mouse button just got clicked in this frame.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Can be: \"left\", \"middle\" or \"right\". Defaults to \"left\""
+   }
+  ],
+  "examples": [
+   {
+    "code": "mouseClicked()",
+    "note": "- Checks for Left click."
+   },
+   {
+    "code": "mouseClicked('right')",
+    "note": "- Checks for Right click."
+   }
+  ]
+ },
+ "mousePressed": {
+  "id": "mousePressed",
+  "name": "mousePressed",
+  "category": "input",
+  "signature": "mousePressed(button:String = 'left'):Bool",
+  "description": "Returns whether the Mouse button is being held currently.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Can be: \"left\", \"middle\" or \"right\". Defaults to \"left\""
+   }
+  ],
+  "examples": []
+ },
+ "mouseReleased": {
+  "id": "mouseReleased",
+  "name": "mouseReleased",
+  "category": "input",
+  "signature": "mouseReleased(button:String = 'left'):Bool",
+  "description": "Returns whether the Mouse button was just released in this frame.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Can be: \"left\", \"middle\" or \"right\". Defaults to \"left\""
+   }
+  ],
+  "examples": []
+ },
+ "getMouseX": {
+  "id": "getMouseX",
+  "name": "getMouseX",
+  "category": "input",
+  "signature": "getMouseX(camera:String = 'game'):Float",
+  "description": "Returns Mouse's Screen X from a Camera.",
+  "params": [
+   {
+    "name": "camera",
+    "desc": "- Can be \"game\", \"hud\" or \"other\"."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getMouseX()",
+    "note": "- Mouse X on Game Camera."
+   },
+   {
+    "code": "getMouseX('hud')",
+    "note": "- Mouse X on HUD Camera."
+   }
+  ]
+ },
+ "getMouseY": {
+  "id": "getMouseY",
+  "name": "getMouseY",
+  "category": "input",
+  "signature": "getMouseY(camera:String = 'game'):Float",
+  "description": "Returns Mouse's Screen Y from a Camera.",
+  "params": [
+   {
+    "name": "camera",
+    "desc": "- Can be \"game\", \"hud\" or \"other\"."
+   }
+  ],
+  "examples": []
+ },
+ "keyJustPressed": {
+  "id": "keyJustPressed",
+  "name": "keyJustPressed",
+  "category": "input",
+  "signature": "keyJustPressed(button:String):Bool",
+  "description": "Returns whether a keybind button just got pressed on a controller or keyboard.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Buttons: \"left\", \"down\", \"up\", \"right\", \"ui_left\", \"ui_down\", \"ui_up\", \"ui_right\", \"accept\", \"back\", \"pause\", \"reset\", \"volume_mute\", \"volume_up_down\", \"debug_1\", \"debug_2\"."
+   }
+  ],
+  "examples": [
+   {
+    "code": "keyJustPressed('up')",
+    "note": "- Pressed Up Note button."
+   },
+   {
+    "code": "keyJustPressed('ui_up')",
+    "note": "- Pressed Menu Up button, this is a different keybind from Up Note despite the default keys being the same."
+   }
+  ]
+ },
+ "keyPressed": {
+  "id": "keyJustPressed",
+  "name": "keyPressed",
+  "category": "input",
+  "signature": "keyPressed(button:String):Bool",
+  "description": "Returns whether a keybind button is being held on a controller or keyboard.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Same as \"keyJustPressed\"."
+   }
+  ],
+  "examples": []
+ },
+ "keyReleased": {
+  "id": "keyReleased",
+  "name": "keyReleased",
+  "category": "input",
+  "signature": "keyReleased(button:String):Bool",
+  "description": "Returns whether a keybind button was just released on a controller or keyboard.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Same as \"keyJustPressed\"."
+   }
+  ],
+  "examples": []
+ },
+ "keyboardJustPressed": {
+  "id": "keyboardJustPressed",
+  "name": "keyboardJustPressed",
+  "category": "input",
+  "signature": "keyboardJustPressed(button:String):Bool",
+  "description": "Returns whether a specific keyboard button just got pressed.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": [
+   {
+    "code": "keyboardJustPressed('ENTER')",
+    "note": "- Pressed Enter in your keyboard."
+   },
+   {
+    "code": "keyboardJustPressed('F5')",
+    "note": "- Pressed F5 in your keyboard."
+   }
+  ]
+ },
+ "keyboardPressed": {
+  "id": "keyboardPressed",
+  "name": "keyboardPressed",
+  "category": "input",
+  "signature": "keyboardPressed(button:String):Bool",
+  "description": "Returns whether a specific keyboard button is being pressed.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": []
+ },
+ "keyboardReleased": {
+  "id": "keyboardReleased",
+  "name": "keyboardReleased",
+  "category": "input",
+  "signature": "keyboardReleased(button:String):Bool",
+  "description": "Returns whether a specific keyboard button was just released.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": []
+ },
+ "anyGamepadJustPressed": {
+  "id": "anyGamepadJustPressed",
+  "name": "anyGamepadJustPressed",
+  "category": "input",
+  "signature": "anyGamepadJustPressed(button:String):Bool",
+  "description": "Returns whether a specific gamepad button just got pressed in any controllers.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": [
+   {
+    "code": "anyGamepadJustPressed('DPAD_LEFT')",
+    "note": "- Pressed Arrow Left in any gamepad."
+   },
+   {
+    "code": "anyGamepadJustPressed('X')",
+    "note": "- Pressed X in any gamepad."
+   }
+  ]
+ },
+ "anyGamepadPressed": {
+  "id": "anyGamepadPressed",
+  "name": "anyGamepadPressed",
+  "category": "input",
+  "signature": "anyGamepadPressed(button:String):Bool",
+  "description": "Returns whether a specific gamepad button is being pressed in any controllers.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": []
+ },
+ "anyGamepadReleased": {
+  "id": "anyGamepadReleased",
+  "name": "anyGamepadReleased",
+  "category": "input",
+  "signature": "anyGamepadReleased(button:String):Bool",
+  "description": "Returns whether a specific gamepad button was just released in any controllers.",
+  "params": [
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": []
+ },
+ "gamepadJustPressed": {
+  "id": "gamepadJustPressed",
+  "name": "gamepadJustPressed",
+  "category": "input",
+  "signature": "gamepadJustPressed(id:Int, button:String):Bool",
+  "description": "Returns whether a specific gamepad button just got pressed in a specific controller.",
+  "params": [
+   {
+    "name": "id",
+    "desc": "- Controller ID, by detection order."
+   },
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": [
+   {
+    "code": "gamepadJustPressed(0, 'DPAD_LEFT')",
+    "note": "- Pressed Arrow Left in controller #1."
+   },
+   {
+    "code": "gamepadJustPressed(1, 'X')",
+    "note": "- Pressed X in in controller #2."
+   }
+  ]
+ },
+ "gamepadPressed": {
+  "id": "gamepadPressed",
+  "name": "gamepadPressed",
+  "category": "input",
+  "signature": "gamepadPressed(id:Int, button:String):Bool",
+  "description": "Returns whether a specific gamepad button is being pressed in a specific controller.",
+  "params": [
+   {
+    "name": "id",
+    "desc": "- Controller ID, by detection order."
+   },
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": []
+ },
+ "gamepadReleased": {
+  "id": "gamepadReleased",
+  "name": "gamepadReleased",
+  "category": "input",
+  "signature": "gamepadReleased(id:Int, button:String):Bool",
+  "description": "Returns whether a specific gamepad button was just released in a specific controller.",
+  "params": [
+   {
+    "name": "id",
+    "desc": "- Controller ID, by detection order."
+   },
+   {
+    "name": "button",
+    "desc": "- Click here for the full list of buttons."
+   }
+  ],
+  "examples": []
+ },
+ "gamepadAnalogX": {
+  "id": "gamepadAnalogX",
+  "name": "gamepadAnalogX",
+  "category": "input",
+  "signature": "gamepadAnalogX(id:Int, ?leftStick:Bool = true):Float",
+  "description": "Returns the Analog X value in a specific controller, ranges from -1 to 1.",
+  "params": [
+   {
+    "name": "id",
+    "desc": "- Controller ID, by detection order."
+   },
+   {
+    "name": "button",
+    "desc": "- Left or Right analog? Default is Left (true)."
+   }
+  ],
+  "examples": [
+   {
+    "code": "gamepadAnalogX(0)",
+    "note": "- Returns Left Analog X of controller #1."
+   },
+   {
+    "code": "gamepadAnalogX(1, false)",
+    "note": "- Returns Right X Analog of controller #2."
+   }
+  ]
+ },
+ "gamepadAnalogY": {
+  "id": "gamepadAnalogY",
+  "name": "gamepadAnalogY",
+  "category": "input",
+  "signature": "gamepadAnalogY(id:Int, ?leftStick:Bool = true):Float",
+  "description": "Returns the Analog Y value in a specific controller, ranges from -1 to 1.",
+  "params": [
+   {
+    "name": "id",
+    "desc": "- Controller ID, by detection order."
+   },
+   {
+    "name": "button",
+    "desc": "- Left or Right analog? Default is Left (true)."
+   }
+  ],
+  "examples": []
+ },
+ "startCountdown": {
+  "id": "startCountdown",
+  "name": "startCountdown",
+  "category": "playstate",
+  "signature": "Usage: startCountdown()",
+  "description": "Starts the countdown, should be used after finishing your Pre-Song Cutscene.",
+  "params": [],
+  "examples": []
+ },
+ "endSong": {
+  "id": "endSong",
+  "name": "endSong",
+  "category": "playstate",
+  "signature": "Usage: endSong()",
+  "description": "Ends the song, can be cancelled through the Lua/HScript callback \"onEndSong\" to make cutscenes.",
+  "params": [],
+  "examples": []
+ },
+ "getSongPosition": {
+  "id": "getSongPosition",
+  "name": "getSongPosition",
+  "category": "playstate",
+  "signature": "Usage: getSongPosition()",
+  "description": "Returns the current song position, in milliseconds.",
+  "params": [],
+  "examples": []
+ },
+ "restartSong": {
+  "id": "restartSong",
+  "name": "restartSong",
+  "category": "playstate",
+  "signature": "restartSong(?skipTransition:Bool = false):Void",
+  "description": "Restarts the Song, pretty self explanatory.",
+  "params": [],
+  "examples": []
+ },
+ "exitSong": {
+  "id": "exitSong",
+  "name": "exitSong",
+  "category": "playstate",
+  "signature": "exitSong(?skipTransition:Bool = false):Void",
+  "description": "Quits the Song and goes back to Freeplay/Story Mode based on where you started.",
+  "params": [],
+  "examples": []
+ },
+ "loadSong": {
+  "id": "loadSong",
+  "name": "loadSong",
+  "category": "playstate",
+  "signature": "loadSong(?name:String = null, ?difficultyNum:Int = -1):Void",
+  "description": "Loads the chart for a song.",
+  "params": [],
+  "examples": []
+ },
+ "triggerEvent": {
+  "id": "triggerEvent",
+  "name": "triggerEvent",
+  "category": "playstate",
+  "signature": "triggerEvent(name:String, ?value1:String = '', ?value2:String = ''):Bool",
+  "description": "Calls an event and uses two arguments for it, exactly like the Chart Editor does. Should always return \"true\".",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Event Name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "triggerEvent('Hey!', 'BF', 0.6)",
+    "note": "- Calls \"Hey!\" event."
+   }
+  ]
+ },
+ "setHealthBarColors": {
+  "id": "setHealthBarColors",
+  "name": "setHealthBarColors",
+  "category": "playstate",
+  "signature": "setHealthBarColors(left:String, right:String):Void",
+  "description": "Changes Health Bar colors.",
+  "params": [
+   {
+    "name": "left",
+    "desc": "- Color hexadecimal string or color name for the left side of the bar."
+   },
+   {
+    "name": "right",
+    "desc": "- Color hexadecimal string or color name for the right side of the bar."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setHealthBarColors('FF0000', '00FF00')",
+    "note": "- Makes left side red and right side lime."
+   },
+   {
+    "code": "setHealthBarColors('red', 'lime')",
+    "note": "- Same as above, but using color names."
+   }
+  ]
+ },
+ "setTimeBarColors": {
+  "id": "setTimeBarColors",
+  "name": "setTimeBarColors",
+  "category": "playstate",
+  "signature": "setTimeBarColors(left:String, right:String):Void",
+  "description": "Changes Time Bar colors.",
+  "params": [
+   {
+    "name": "left",
+    "desc": "- Color hexadecimal string or color name for the left side of the bar."
+   },
+   {
+    "name": "right",
+    "desc": "- Color hexadecimal string or color name for the right side of the bar."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTimeBarColors('FF0000', '00FF00')",
+    "note": "- Makes left side red and right side lime."
+   },
+   {
+    "code": "setTimeBarColors('red', 'lime')",
+    "note": "- Same as above, but using color names."
+   }
+  ]
+ },
+ "startDialogue": {
+  "id": "startDialogue",
+  "name": "startDialogue",
+  "category": "playstate",
+  "signature": "startDialogue(dialogueFile:String, ?music:String):Void",
+  "description": "Loads a Dialogue .JSON inside the Chart folder, handles translation loading automatically.",
+  "params": [
+   {
+    "name": "dialogueFile",
+    "desc": "- Dialogue file .JSON name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "startDialogue('dialogue')",
+    "note": "- Loads \"dialogue.json\" inside the chart folder, will prefer \"dialogue_pt-BR.json\" if you're playing on Portuguese (Brazil)."
+   },
+   {
+    "code": "startDialogue('dialogue', 'breakfast')",
+    "note": "- Same as above, but plays \"Breakfast\" as background music."
+   }
+  ]
+ },
+ "startVideo": {
+  "id": "startVideo",
+  "name": "startVideo",
+  "category": "playstate",
+  "signature": "startVideo(videoFile:String, ?canSkip:Bool = true, ?forMidSong:Bool = false, ?shouldLoop:Bool = false, ?playOnLoad:Bool = true):Void",
+  "description": "Plays a Video Cutscene.",
+  "params": [
+   {
+    "name": "videoFile",
+    "desc": "- Video .MP4 file located inside \"videos/\" folder, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "startVideo('test_video')",
+    "note": "- Plays the video mods/My-Mod/videos/test_video.mp4."
+   }
+  ]
+ },
+ "precacheImage": {
+  "id": "precacheImage",
+  "name": "precacheImage",
+  "category": "precache",
+  "signature": "precacheImage(file:String, ?allowGPU:Bool = true):Void",
+  "description": "Precaches a file in \"images/\" folder.",
+  "params": [
+   {
+    "name": "file",
+    "desc": "- File name path, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "precacheImage('myImage')",
+    "note": "- Precaches \"mods/My-Mod/images/myImage.png\"."
+   },
+   {
+    "code": "precacheImage('myImage', false)",
+    "note": "- The same as above, but it disables GPU Caching, this is necessary for specific shaders or it might display as a black box."
+   }
+  ]
+ },
+ "precacheSound": {
+  "id": "precacheSound",
+  "name": "precacheSound",
+  "category": "precache",
+  "signature": "precacheSound(file:String):Void",
+  "description": "Precaches a file in \"sounds/\" folder.",
+  "params": [
+   {
+    "name": "file",
+    "desc": "- File name path, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "precacheMusic('mySound')",
+    "note": "- Precaches \"mods/My-Mod/sounds/mySound.ogg\"."
+   }
+  ]
+ },
+ "precacheMusic": {
+  "id": "precacheMusic",
+  "name": "precacheMusic",
+  "category": "precache",
+  "signature": "precacheMusic(file:String):Void",
+  "description": "Precaches a file in \"music/\" folder.",
+  "params": [
+   {
+    "name": "file",
+    "desc": "- File name path, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "precacheMusic('myMusic')",
+    "note": "- Precaches \"mods/My-Mod/music/myMusic.ogg\"."
+   }
+  ]
+ },
+ "addCharacterToList": {
+  "id": "addCharacterToList",
+  "name": "addCharacterToList",
+  "category": "precache",
+  "signature": "addCharacterToList(name:String, type:String):Void",
+  "description": "Precaches a character, best used in conjunction with \"triggerEvent\" of \"Change Character\" to allow you to change characters through a Lua Script for custom mechanics.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Character .JSON name."
+   },
+   {
+    "name": "type",
+    "desc": "- Character type: \"bf\", \"dad\" or \"gf\"."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addCharacterToList('pico-playable', 'bf')",
+    "note": "- Precaches \"pico-playable\" as a Player Character."
+   },
+   {
+    "code": "addCharacterToList('tankman', 'dad')",
+    "note": "- Precaches \"tankman\" as an Opponent Character."
+   },
+   {
+    "code": "addCharacterToList('gf-pixel', 'gf')",
+    "note": "- Precaches \"gf-pixel\" as a GF Character."
+   }
+  ]
+ },
+ "getProperty": {
+  "id": "getProperty",
+  "name": "getProperty",
+  "category": "reflection",
+  "signature": "getProperty(variable:String, ?allowMaps:Bool = false):Dynamic",
+  "description": "Returns the value of a property or variable inside PlayState, a variable saved through \"setVar\" or a Lua Sprite/Text.",
+  "params": [
+   {
+    "name": "variable",
+    "desc": "- Variable or Property."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getProperty('dad.scale.x')",
+    "note": "- Can return \"1.0\", for example."
+   },
+   {
+    "code": "getProperty('singAnimations[0]')",
+    "note": "- Normally returns \"singLEFT\"."
+   },
+   {
+    "code": "getProperty('boyfriend.animOffsets.idle', true)",
+    "note": "- Can return a table of \"{0, 0}\", for example."
+   }
+  ]
+ },
+ "getPropertyFromGroup": {
+  "id": "getPropertyFromGroup",
+  "name": "getPropertyFromGroup",
+  "category": "reflection",
+  "signature": "getPropertyFromGroup(variable:String, index:Int, property:Dynamic, ?allowMaps:Bool = false):Dynamic",
+  "description": "Returns the value of a property of a member inside a FlxTypedGroup/FlxSpriteGroup.",
+  "params": [
+   {
+    "name": "variable",
+    "desc": "- Group variable."
+   },
+   {
+    "name": "index",
+    "desc": "- Index of a member of the group you put in the previous argument."
+   },
+   {
+    "name": "property",
+    "desc": "- Property of the selected member of the group."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getPropertyFromGroup('playerStrums', 1, 'animation.curAnim.name')",
+    "note": "- Will return the current animation name of the Player's Down Note."
+   },
+   {
+    "code": "getPropertyFromGroup('unspawnNotes', 0, 'extraData.testVar', true)",
+    "note": "- Lua equivalent of unspawnNotes[0].extraData.get('testVar')."
+   }
+  ]
+ },
+ "getPropertyFromClass": {
+  "id": "getPropertyFromClass",
+  "name": "getPropertyFromClass",
+  "category": "reflection",
+  "signature": "getPropertyFromClass(classVar:String, variable:String, ?allowMaps:Bool = false):Dynamic",
+  "description": "Returns the value of a property inside a class.",
+  "params": [
+   {
+    "name": "classVar",
+    "desc": "- Class variable based on the source folder structure."
+   },
+   {
+    "name": "variable",
+    "desc": "- Variable or Property."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getPropertyFromClass('backend.ClientPrefs', 'data.downScroll')",
+    "note": "- Will return the current Downscroll option value, either \"true\" or \"false\"."
+   },
+   {
+    "code": "getPropertyFromClass('states.PlayState', 'SONG.player1')",
+    "note": "- Will return the Player character's name from the Chart, which is a string."
+   }
+  ]
+ },
+ "setProperty": {
+  "id": "setProperty",
+  "name": "setProperty",
+  "category": "reflection",
+  "signature": "setProperty(variable:String, value:Dynamic, ?allowMaps:Bool = false, ?allowInstances:Bool = false):Dynamic",
+  "description": "Sets the value of a property or variable inside PlayState, a variable saved through \"setVar\" or a Lua Sprite/Text.Returns \"value\".",
+  "params": [
+   {
+    "name": "variable",
+    "desc": "- Variable or Property."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setProperty('boyfriend.stunned', true)",
+    "note": "- Stuns player."
+   },
+   {
+    "code": "setProperty('singAnimations[3]', 'singLEFT')",
+    "note": "- Will force Right sing animation to be \"singLEFT\"."
+   },
+   {
+    "code": "setProperty('boyfriend.animOffsets.idle', {-200, 100}, true)",
+    "note": "- Changes Player's Idle offsets to X -200, Y 100."
+   }
+  ]
+ },
+ "setPropertyFromGroup": {
+  "id": "setPropertyFromGroup",
+  "name": "setPropertyFromGroup",
+  "category": "reflection",
+  "signature": "setPropertyFromGroup(variable:String, index:Int, property:Dynamic, value:Dynamic, ?allowMaps:Bool = false, ?allowInstances:Bool = false):Dynamic",
+  "description": "Sets the value of a property of a member inside a FlxTypedGroup/FlxSpriteGroup. Returns \"value\".",
+  "params": [
+   {
+    "name": "variable",
+    "desc": "- Group variable."
+   },
+   {
+    "name": "index",
+    "desc": "- Index of a member of the group you put in the previous argument."
+   },
+   {
+    "name": "property",
+    "desc": "- Property of the selected member of the group."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setPropertyFromGroup('playerStrums', 2, 'visible', false)",
+    "note": "- Hides Player's Up note."
+   },
+   {
+    "code": "setPropertyFromGroup('unspawnNotes', 0, 'extraData.testVar', true, true)",
+    "note": "- Lua equivalent of unspawnNotes[0].extraData.set('testVar', true)."
+   }
+  ]
+ },
+ "setPropertyFromClass": {
+  "id": "setPropertyFromClass",
+  "name": "setPropertyFromClass",
+  "category": "reflection",
+  "signature": "setPropertyFromClass(classVar:String, variable:String, value:Dynamic, ?allowMaps:Bool = false, ?allowInstances:Bool = false):Dynamic",
+  "description": "Sets the value of a property inside a class. Returns \"value\".",
+  "params": [
+   {
+    "name": "classVar",
+    "desc": "- Class variable based on the source folder structure."
+   },
+   {
+    "name": "variable",
+    "desc": "- Variable or Property."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setPropertyFromClass('states.PlayState', 'SONG.player1', 'pico-playable')",
+    "note": "- Force set Player character to \"pico-playable\"."
+   }
+  ]
+ },
+ "callMethod": {
+  "id": "callMethod",
+  "name": "callMethod",
+  "category": "reflection",
+  "signature": "callMethod(funcToRun:String, ?args:Array<Dynamic> = null):Dynamic",
+  "description": "Calls a function and returns its value.",
+  "params": [
+   {
+    "name": "funcToRun",
+    "desc": "- Name of the function you want to run."
+   }
+  ],
+  "examples": [
+   {
+    "code": "callMethod('KillNotes')",
+    "note": "- Clear all notes."
+   },
+   {
+    "code": "callMethod('boyfriend.isAnimationNull')",
+    "note": "- Returns \"true\" or \"false\" about if the Player's Animation is null."
+   },
+   {
+    "code": "callMethod('iconP1.changeIcon', {'bf-old'})",
+    "note": "- Change Player's icon to \"bf-old\"."
+   }
+  ]
+ },
+ "callMethodFromClass": {
+  "id": "callMethodFromClass",
+  "name": "callMethodFromClass",
+  "category": "reflection",
+  "signature": "callMethodFromClass(classVar:String, funcToRun:String, ?args:Array<Dynamic> = null):Dynamic",
+  "description": "Calls a function inside a Class and returns its value.",
+  "params": [
+   {
+    "name": "classVar",
+    "desc": "- Class variable based on the source folder structure."
+   },
+   {
+    "name": "funcToRun",
+    "desc": "- Name of the function you want to run."
+   }
+  ],
+  "examples": [
+   {
+    "code": "callMethodFromClass('backend.CoolUtil', 'browserLoad', {'https://ko-fi.com/shadowmario'})",
+    "note": "- Opens my Ko-Fi page in browser, give me money."
+   }
+  ]
+ },
+ "instanceArg": {
+  "id": "instanceArg",
+  "name": "instanceArg",
+  "category": "reflection",
+  "signature": "instanceArg(instanceName:String, ?classVar:String = null):String",
+  "description": "Meant to be used with \"callMethod\", \"callMethodFromClass\", \"createInstance\", \"setProperty\", \"setPropertyFromGroup\", \"setPropertyFromClass\" and \"setVar\". Formats a String in a specific way to tell the previously mentioned functions that the string is meant to be an instance.",
+  "params": [
+   {
+    "name": "instanceName",
+    "desc": "- Self explanatory."
+   }
+  ],
+  "examples": [
+   {
+    "code": "callMethod('spawnNoteSplashOnNote', {instanceArg('notes.members[0]')})",
+    "note": "- Will spawn a Note splash in the first note on screen."
+   },
+   {
+    "code": "setVar('leftStrum', instanceArg('playerStrums.members[0]'))",
+    "note": "- Creates a shortcut to Player's Left Note."
+   }
+  ]
+ },
+ "createInstance": {
+  "id": "createInstance",
+  "name": "createInstance",
+  "category": "reflection",
+  "signature": "createInstance(variableToSave:String, classVar:String, ?args:Array<Dynamic> = null):Bool",
+  "description": "Creates an instance of a Class and saves it to a lua variable nametag that allows you to use setProperty and other functions on it. Returns \"true\" or \"false\" for if it was created successfully.",
+  "params": [
+   {
+    "name": "variableToSave",
+    "desc": "- Variable name to save the created instance to."
+   },
+   {
+    "name": "classVar",
+    "desc": "- Class variable based on the source folder structure."
+   }
+  ],
+  "examples": [
+   {
+    "code": "createInstance('testIcon', 'objects.HealthIcon', {'gf'})",
+    "note": "- Creates a GF Health Icon."
+   }
+  ]
+ },
+ "addInstance": {
+  "id": "addInstance",
+  "name": "addInstance",
+  "category": "reflection",
+  "signature": "addInstance(objectName:String, ?inFront:Bool = false):Void",
+  "description": "Adds the instance to the scene. objectName - Variable name of the instance. inFront (Optional) - If true, the instance is added at the top of everything in its camera, if false, it will be added behind all characters. Examples: addInstance('testIcon', true) - Adds an instance with the tag \"testIcon\" at the top of everything. Note: As of 1.0, this function is redundant as it does nearly the same thing as \"addLuaSprite\"",
+  "params": [
+   {
+    "name": "objectName",
+    "desc": "- Variable name of the instance."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addInstance('testIcon', true)",
+    "note": "- Adds an instance with the tag \"testIcon\" at the top of everything."
+   }
+  ]
+ },
+ "getObjectOrder": {
+  "id": "getObjectOrder",
+  "name": "getObjectOrder",
+  "category": "reflection",
+  "signature": "getObjectOrder(tag:String, ?group:String = null):Int",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getObjectOrder('boyfriendGroup')",
+    "note": "- Returns the object layer of the Player's Character Group."
+   },
+   {
+    "code": "getObjectOrder('scoreTxt', 'uiGroup')",
+    "note": "- Returns the object layer of the Score Text in its group."
+   }
+  ]
+ },
+ "setObjectOrder": {
+  "id": "setObjectOrder",
+  "name": "setObjectOrder",
+  "category": "reflection",
+  "signature": "setObjectOrder(tag:String, position:Int, ?group:String = null):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   },
+   {
+    "name": "position",
+    "desc": "- New position in the Scene/group."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setObjectOrder('boyfriendGroup', getObjectOrder('gfGroup'))",
+    "note": "- Sets the Player's Character Group to be a layer behind Girlfriend."
+   },
+   {
+    "code": "setObjectOrder('iconP1', 0, 'uiGroup')",
+    "note": "- Makes Player Icon a layer behind everything else."
+   }
+  ]
+ },
+ "addToGroup": {
+  "id": "addToGroup",
+  "name": "addToGroup",
+  "category": "reflection",
+  "signature": "addToGroup(group:String, tag:String, ?index:Int = -1):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "group",
+    "desc": "- Variable name of the FlxTypedGroup/FlxSpriteGroup/Array.\n\t\t\t\ttag - Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addToGroup('uiGroup', 'mySprite')",
+    "note": "- Adds Lua Object \"mySprite\" to the top of UI Group."
+   },
+   {
+    "code": "addToGroup('uiGroup', 'mySprite', 0)",
+    "note": "- Adds Lua Object \"mySprite\" to the bottom of UI Group."
+   }
+  ]
+ },
+ "removeFromGroup": {
+  "id": "removeFromGroup",
+  "name": "removeFromGroup",
+  "category": "reflection",
+  "signature": "removeFromGroup(group:String, ?index:Int = -1, ?tag:String = null, ?destroy:Bool = true):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "group",
+    "desc": "- Variable name of the FlxTypedGroup/FlxSpriteGroup/Array.\n\t\t\t\tindex (Optional) - Position in the group, ignored if \"tag\" is not null, defaults to -1."
+   }
+  ],
+  "examples": [
+   {
+    "code": "removeFromGroup('groupName', _, 'mySprite')",
+    "note": "- Removes Object named \"mySprite\" from the UI Group."
+   },
+   {
+    "code": "removeFromGroup('groupName', 0)",
+    "note": "- Removes the object at the bottom of the UI Group."
+   }
+  ]
+ },
+ "setObjectCamera": {
+  "id": "setObjectCamera",
+  "name": "setObjectCamera",
+  "category": "reflection",
+  "signature": "setObjectCamera(tag:String, ?camera:String = 'game'):Bool",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setObjectCamera('mySprite', 'hud')",
+    "note": "- Moves Object named \"mySprite\" to HUD Camera."
+   }
+  ]
+ },
+ "setScrollFactor": {
+  "id": "setScrollFactor",
+  "name": "setScrollFactor",
+  "category": "reflection",
+  "signature": "setScrollFactor(tag:String, scrollX:Float, scrollY:Float):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   },
+   {
+    "name": "scrollX",
+    "desc": "- 1 = Normal parallax."
+   },
+   {
+    "name": "scrollY",
+    "desc": "- 1 = Normal parallax."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setScrollFactor('mySprite', 0, 0)",
+    "note": "- Object will look like it's immobile/never gets displaced."
+   }
+  ]
+ },
+ "screenCenter": {
+  "id": "screenCenter",
+  "name": "screenCenter",
+  "category": "reflection",
+  "signature": "screenCenter(tag:String, ?axis:String = 'xy'):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "screenCenter('mySprite', 'x')",
+    "note": "- Objects gets only centered horizontally."
+   },
+   {
+    "code": "screenCenter('mySprite', 'y')",
+    "note": "- Objects gets only centered vertically."
+   },
+   {
+    "code": "screenCenter('mySprite', 'xy')",
+    "note": "- Objects gets centered on both axis."
+   }
+  ]
+ },
+ "scaleObject": {
+  "id": "scaleObject",
+  "name": "scaleObject",
+  "category": "reflection",
+  "signature": "scaleObject(tag:String, x:Float, y:Float, ?updateHitbox:Bool = true):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   },
+   {
+    "name": "x",
+    "desc": "- Scale ratio X."
+   },
+   {
+    "name": "y",
+    "desc": "- Scale ratio Y."
+   }
+  ],
+  "examples": [
+   {
+    "code": "scaleObject('mySprite', 1.5, 2)",
+    "note": "- Object gets stretched 1.5x larger horizontally and 2x larger vertically."
+   }
+  ]
+ },
+ "setGraphicSize": {
+  "id": "setGraphicSize",
+  "name": "setGraphicSize",
+  "category": "reflection",
+  "signature": "setGraphicSize(tag:String, x:Float, ?y:Float = 0, ?updateHitbox:Bool = true):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   },
+   {
+    "name": "x",
+    "desc": "- Width in pixels."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setGraphicSize('mySprite', 300, 300)",
+    "note": "- Object will be 300 pixels wide and 300 pixels tall."
+   },
+   {
+    "code": "setGraphicSize('mySprite', 500)",
+    "note": "- Object will be 500 pixels wide, height will be scaled keeping its size constraint."
+   }
+  ]
+ },
+ "updateHitbox": {
+  "id": "updateHitbox",
+  "name": "updateHitbox",
+  "category": "reflection",
+  "signature": "updateHitbox(tag:String):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": []
+ },
+ "setBlendMode": {
+  "id": "setBlendMode",
+  "name": "setBlendMode",
+  "category": "reflection",
+  "signature": "setBlendMode(tag:String, ?blend:String = ''):Bool",
+  "description": "Changes the Blend Mode of an object, similarly to Photoshop and other image editors. Returns whether the operation was successful. tag - Variable name of the instance or Lua Object nametag. blend - Blend mode name, leave empty for using the default blend mode. Examples: setBlendMode('mySprite', 'add') - Changes Blend Mode to \"ADD\". Note: Some blend modes like \"OVERLAY\" just seem to not work at all, this is not my fault!",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   },
+   {
+    "name": "blend",
+    "desc": "- Blend mode name, leave empty for using the default blend mode."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setBlendMode('mySprite', 'add')",
+    "note": "- Changes Blend Mode to \"ADD\"."
+   }
+  ]
+ },
+ "getMidpointX": {
+  "id": "getMidpointX",
+  "name": "getMidpointX",
+  "category": "reflection",
+  "signature": "getMidpointX(tag:String):Float",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": []
+ },
+ "getMidpointY": {
+  "id": "getMidpointY",
+  "name": "getMidpointY",
+  "category": "reflection",
+  "signature": "getMidpointY(tag:String):Float",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": []
+ },
+ "getGraphicMidpointX": {
+  "id": "getGraphicMidpointX",
+  "name": "getGraphicMidpointX",
+  "category": "reflection",
+  "signature": "getGraphicMidpointX(tag:String):Float",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": []
+ },
+ "getGraphicMidpointY": {
+  "id": "getGraphicMidpointY",
+  "name": "getGraphicMidpointY",
+  "category": "reflection",
+  "signature": "getGraphicMidpointY(tag:String):Float",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": []
+ },
+ "getScreenPositionX": {
+  "id": "getScreenPositionX",
+  "name": "getScreenPositionX",
+  "category": "reflection",
+  "signature": "getScreenPositionX(tag:String, ?camera:String = 'game'):Float",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getScreenPositionX('mySprite')",
+    "note": "- Object position on Game Camera."
+   },
+   {
+    "code": "getScreenPositionX('mySprite', 'hud')",
+    "note": "- Object position on HUD Camera."
+   }
+  ]
+ },
+ "getScreenPositionY": {
+  "id": "getScreenPositionY",
+  "name": "getScreenPositionY",
+  "category": "reflection",
+  "signature": "getScreenPositionY(tag:String, ?camera:String = 'game'):Float",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getScreenPositionY('mySprite')",
+    "note": "- Object position on Game Camera."
+   },
+   {
+    "code": "getScreenPositionY('mySprite', 'hud')",
+    "note": "- Object position on HUD Camera."
+   }
+  ]
+ },
+ "getPixelColor": {
+  "id": "getPixelColor",
+  "name": "getPixelColor",
+  "category": "reflection",
+  "signature": "getPixelColor(tag:String, x:Int, y:Int):Int",
+  "description": "Gets the color of a pixel in a Sprite's Graphic. Returns the color's integer value, if invalid, it returns black. tag - Variable name of the instance or Lua Object nametag. x - Pixel X of the Graphic. y - Pixel Y of the Graphic. Note: Sprites will require to have their GPU Caching turned off for it to work.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Variable name of the instance or Lua Object nametag."
+   },
+   {
+    "name": "x",
+    "desc": "- Pixel X of the Graphic."
+   },
+   {
+    "name": "y",
+    "desc": "- Pixel Y of the Graphic."
+   }
+  ],
+  "examples": []
+ },
+ "objectsOverlap": {
+  "id": "objectsOverlap",
+  "name": "objectsOverlap",
+  "category": "reflection",
+  "signature": "objectsOverlap(obj1:String, obj2:String):Bool",
+  "description": "",
+  "params": [
+   {
+    "name": "obj1",
+    "desc": "- Variable name of the instance or Lua Object nametag of the first object."
+   },
+   {
+    "name": "obj2",
+    "desc": "- Variable name of the instance or Lua Object nametag of the second object."
+   }
+  ],
+  "examples": [
+   {
+    "code": "objectsOverlap('mySprite1', 'mySprite2')",
+    "note": "- Checks if two Lua Sprites are colliding against each other's hitboxes."
+   }
+  ]
+ },
+ "initSaveData": {
+  "id": "initSaveData",
+  "name": "initSaveData",
+  "category": "savedata",
+  "signature": "initSaveData(save:String, ?folder:String = 'psychenginemods'):Void",
+  "description": "Initializes a Save Data.",
+  "params": [
+   {
+    "name": "save",
+    "desc": "- Save Data Name, make it unique to avoid overwriting!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "initSaveData('my_mod_savedata')",
+    "note": "- Initializes \"my_mod_savedata.sol\"."
+   }
+  ]
+ },
+ "flushSaveData": {
+  "id": "flushSaveData",
+  "name": "flushSaveData",
+  "category": "savedata",
+  "signature": "flushSaveData(save:String):Void",
+  "description": "Flushes (Saves) the Save Data, recommended to call this on \"function onDestroy\" in your Lua Script to avoid any changes from being lost.",
+  "params": [
+   {
+    "name": "save",
+    "desc": "- Save Data Name, make it unique to avoid overwriting!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "flushSaveData('my_mod_savedata')",
+    "note": "- Saves \"my_mod_savedata.sol\"."
+   }
+  ]
+ },
+ "eraseSaveData": {
+  "id": "flushSaveData",
+  "name": "eraseSaveData",
+  "category": "savedata",
+  "signature": "eraseSaveData(save:String):Void",
+  "description": "Erases the save file specified.",
+  "params": [
+   {
+    "name": "save",
+    "desc": "- Save Data Name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "eraseSaveData('my_mod_savedata')",
+    "note": "- Erases \"my_mod_savedata.sol\"."
+   }
+  ]
+ },
+ "getDataFromSave": {
+  "id": "getDataFromSave",
+  "name": "getDataFromSave",
+  "category": "savedata",
+  "signature": "getDataFromSave(save:String, field:String, ?defaultValue:Dynamic = null):Dynamic",
+  "description": "Returns a field data from the Save file specified.",
+  "params": [
+   {
+    "name": "save",
+    "desc": "- Save Data Name."
+   },
+   {
+    "name": "field",
+    "desc": "- Field/Property to get from the Save Data loaded."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getDataFromSave('my_mod_savedata', 'score', 0)",
+    "note": "- Returns \"score\" from \"my_mod_savedata.sol\", in case it's missing, it will use 0."
+   }
+  ]
+ },
+ "setDataFromSave": {
+  "id": "setDataFromSave",
+  "name": "setDataFromSave",
+  "category": "savedata",
+  "signature": "setDataFromSave(save:String, field:String, defaultValue:Dynamic):Void",
+  "description": "Sets a field data to the Save file specified.",
+  "params": [
+   {
+    "name": "save",
+    "desc": "- Save Data Name."
+   },
+   {
+    "name": "field",
+    "desc": "- Field/Property to get from the Save Data loaded."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setDataFromSave('my_mod_savedata', 'score', 1000)",
+    "note": "- Saves \"score\" to \"my_mod_savedata.sol\"."
+   }
+  ]
+ },
+ "addScore": {
+  "id": "addScore",
+  "name": "addScore",
+  "category": "score",
+  "signature": "addScore(value:Int):Void",
+  "description": "Adds to the Score.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- How much to add."
+   }
+  ],
+  "examples": []
+ },
+ "setScore": {
+  "id": "setScore",
+  "name": "setScore",
+  "category": "score",
+  "signature": "setScore(value:Int):Void",
+  "description": "Sets the Score.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- New score."
+   }
+  ],
+  "examples": []
+ },
+ "addMisses": {
+  "id": "addMisses",
+  "name": "addMisses",
+  "category": "score",
+  "signature": "addMisses(value:Int):Void",
+  "description": "Adds to the Misses.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- How much to add."
+   }
+  ],
+  "examples": []
+ },
+ "setMisses": {
+  "id": "setMisses",
+  "name": "setMisses",
+  "category": "score",
+  "signature": "setMisses(value:Int):Void",
+  "description": "Sets the Misses.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- New misses."
+   }
+  ],
+  "examples": []
+ },
+ "addHits": {
+  "id": "addHits",
+  "name": "addHits",
+  "category": "score",
+  "signature": "addHits(value:Int):Void",
+  "description": "Adds to the Hits.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- How much to add."
+   }
+  ],
+  "examples": []
+ },
+ "setHits": {
+  "id": "setHits",
+  "name": "setHits",
+  "category": "score",
+  "signature": "setHits(value:Int):Void",
+  "description": "Sets the Hits.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- New hits."
+   }
+  ],
+  "examples": []
+ },
+ "getHealth": {
+  "id": "getScore",
+  "name": "getHealth",
+  "category": "score",
+  "signature": "Usage: getHealth()",
+  "description": "",
+  "params": [],
+  "examples": []
+ },
+ "addHealth": {
+  "id": "addHealth",
+  "name": "addHealth",
+  "category": "score",
+  "signature": "addHealth(value:Float):Void",
+  "description": "Adds health.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- How much to add."
+   }
+  ],
+  "examples": []
+ },
+ "setHealth": {
+  "id": "setHealth",
+  "name": "setHealth",
+  "category": "score",
+  "signature": "setHealth(?value:Float = 1):Void",
+  "description": "Sets health.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- New health, 0 will kill you, 2 is full health."
+   }
+  ],
+  "examples": []
+ },
+ "setRatingPercent": {
+  "id": "setRatingPercent",
+  "name": "setRatingPercent",
+  "category": "score",
+  "signature": "setRatingPercent(value:Float):Void",
+  "description": "Changes Rating Percentage.",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- Sets Rating percent (normally ranges from 0 to 1)."
+   }
+  ],
+  "examples": []
+ },
+ "setRatingName": {
+  "id": "setRatingName",
+  "name": "setRatingName",
+  "category": "score",
+  "signature": "setRatingName(value:String):Void",
+  "description": "Changes Rating Name (Good, Meh, Shit, etc.)",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- Sets Rating name."
+   }
+  ],
+  "examples": []
+ },
+ "setRatingFC": {
+  "id": "setRatingFC",
+  "name": "setRatingFC",
+  "category": "score",
+  "signature": "setRatingFC(value:String):Void",
+  "description": "Changes Rating FC (Clear, SDCB, FC, GFC, SFC).",
+  "params": [
+   {
+    "name": "value",
+    "desc": "- Sets Rating FC string."
+   }
+  ],
+  "examples": []
+ },
+ "updateScoreText": {
+  "id": "updateScoreText",
+  "name": "updateScoreText",
+  "category": "score",
+  "signature": "Usage: updateScoreText()",
+  "description": "Updates displayed score text.",
+  "params": [],
+  "examples": []
+ },
+ "getRunningScripts": {
+  "id": "getRunningScripts",
+  "name": "getRunningScripts",
+  "category": "script",
+  "signature": "Usage: getRunningScripts()",
+  "description": "Returns a table with the path of all Lua Scripts running.",
+  "params": [],
+  "examples": []
+ },
+ "callScript": {
+  "id": "callScript",
+  "name": "callScript",
+  "category": "script",
+  "signature": "callScript(luaFile:String, funcName:String, ?args:Array<Dynamic> = null):Dynamic",
+  "description": "Calls a function only in a specific Lua Script. Returns the value returned by the function called (Could be literally anything depending on context).",
+  "params": [
+   {
+    "name": "luaFile",
+    "desc": "- Lua Script path."
+   },
+   {
+    "name": "funcName",
+    "desc": "- Function name to call."
+   }
+  ],
+  "examples": [
+   {
+    "code": "callScript('mods/scripts/test.lua', 'customFunction', {0, 999})",
+    "note": "- This will call customFunction(0, 999) in the script at mods/scripts/test.lua."
+   },
+   {
+    "code": "callScript('scripts/test', 'customFunction', {0, 999})",
+    "note": "- Same as above, but without absolute path."
+   }
+  ]
+ },
+ "addLuaScript": {
+  "id": "addLuaScript",
+  "name": "addLuaScript",
+  "category": "script",
+  "signature": "addLuaScript(luaFile:String, ?ignoreAlreadyRunning:Bool = false):Void",
+  "description": "Initializes a specific Lua Script found at the path.",
+  "params": [
+   {
+    "name": "luaFile",
+    "desc": "- Lua Script path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "callScript('mods/scripts/disabled/test.lua')",
+    "note": "- This will initialize the script at mods/scripts/disabled/test.lua."
+   },
+   {
+    "code": "callScript('scripts/disabled/test')",
+    "note": "- Same as above, but without absolute path."
+   }
+  ]
+ },
+ "addHScript": {
+  "id": "addHScript",
+  "name": "addHScript",
+  "category": "script",
+  "signature": "addHScript(scriptFile:String, ?ignoreAlreadyRunning:Bool = false):Void",
+  "description": "Initializes a specific HScript found at the path.",
+  "params": [
+   {
+    "name": "scriptFile",
+    "desc": "- HScript path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "callScript('mods/scripts/disabled/test.hx')",
+    "note": "- This will initialize the script at mods/scripts/disabled/test.hx."
+   },
+   {
+    "code": "callScript('scripts/disabled/test')",
+    "note": "- Same as above, but without absolute path."
+   }
+  ]
+ },
+ "removeLuaScript": {
+  "id": "removeLuaScript",
+  "name": "removeLuaScript",
+  "category": "script",
+  "signature": "removeLuaScript(luaFile:String):Bool",
+  "description": "Stops a specific Lua Script running. Returns true if the Script was found and was running.",
+  "params": [
+   {
+    "name": "luaFile",
+    "desc": "- Lua Script path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "removeLuaScript('mods/scripts/test.lua')",
+    "note": "- Stops the Lua script at mods/scripts/test.lua."
+   },
+   {
+    "code": "removeLuaScript('scripts/test')",
+    "note": "- Same as above, but without absolute path."
+   }
+  ]
+ },
+ "removeHScript": {
+  "id": "removeHScript",
+  "name": "removeHScript",
+  "category": "script",
+  "signature": "removeHScript(scriptFile:String):Bool",
+  "description": "Stops a specific HScript running. Returns true if the Script was found and was running.",
+  "params": [
+   {
+    "name": "scriptFile",
+    "desc": "- HScript path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "removeHScript('mods/scripts/test.hx')",
+    "note": "- Stops HScript at mods/scripts/test.hx."
+   },
+   {
+    "code": "removeHScript('scripts/test')",
+    "note": "- Same as above, but without absolute path."
+   }
+  ]
+ },
+ "isRunning": {
+  "id": "isRunning",
+  "name": "isRunning",
+  "category": "script",
+  "signature": "isRunning(scriptFile:String):Bool",
+  "description": "Checks if a specific Lua Script/HScript is running.",
+  "params": [
+   {
+    "name": "scriptFile",
+    "desc": "- Lua Script/HScript path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "isRunning('mods/scripts/test.lua')",
+    "note": "- For Lua Scripts."
+   },
+   {
+    "code": "isRunning('mods/scripts/test.hx')",
+    "note": "- For HScript."
+   },
+   {
+    "code": "isRunning('scripts/test')",
+    "note": "- Without absolute path, it could end up detecting any of both."
+   }
+  ]
+ },
+ "setVar": {
+  "id": "setVar",
+  "name": "setVar",
+  "category": "script",
+  "signature": "setVar(varName:String, value:Dynamic):Dynamic",
+  "description": "Stores a variable, allowing all Lua Scripts and HScript to access it through \"getVar\". Returns the value that was inserted.",
+  "params": [
+   {
+    "name": "varName",
+    "desc": "- Variable name to save."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to save to variable."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setVar('storedValue', 10.5)",
+    "note": "- Saves \"10.5\" into a variable named \"storedValue\"."
+   }
+  ]
+ },
+ "getVar": {
+  "id": "getVar",
+  "name": "getVar",
+  "category": "script",
+  "signature": "getVar(varName:String):Dynamic",
+  "description": "Returns the named stored variable.",
+  "params": [
+   {
+    "name": "varName",
+    "desc": "- Variable name to get."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getVar('storedValue')",
+    "note": "- Returns the value saved from using \"setVar\"."
+   }
+  ]
+ },
+ "setOnScripts": {
+  "id": "setOnScripts",
+  "name": "setOnScripts",
+  "category": "script",
+  "signature": "setOnScripts(varName:String, value:Dynamic, ?ignoreSelf:Bool = false, ?exclusions:Array<String> = null):Void",
+  "description": "Saves/Overwrites a global variable to all Lua Script/HScript running currently. This differs from \"setVar\" because you won't need a function like \"getVar\" to get the variable and it will not have its value shared between scripts.",
+  "params": [
+   {
+    "name": "varName",
+    "desc": "- Variable name to save."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to save to variable."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setOnScripts('myCounter', 10)",
+    "note": "- This will add a global called \"myCounter\" with value \"10\".This can be accessed in lua through if myCounter == 10 then, for example."
+   }
+  ]
+ },
+ "setOnLuas": {
+  "id": "setOnLuas",
+  "name": "setOnLuas",
+  "category": "script",
+  "signature": "setOnLuas(varName:String, value:Dynamic, ?ignoreSelf:Bool = false, ?exclusions:Array<String> = null):Void",
+  "description": "Structurally identical to \"setOnScripts\", but it does not insert the variable into HScripts running.",
+  "params": [],
+  "examples": []
+ },
+ "setOnHScript": {
+  "id": "setOnHScript",
+  "name": "setOnHScript",
+  "category": "script",
+  "signature": "setOnHScript(varName:String, value:Dynamic, ?ignoreSelf:Bool = false, ?exclusions:Array<String> = null):Void",
+  "description": "Structurally identical to \"setOnScripts\", but it does not insert the variable into Lua Scripts running.",
+  "params": [],
+  "examples": []
+ },
+ "callOnScripts": {
+  "id": "callOnScripts",
+  "name": "callOnScripts",
+  "category": "script",
+  "signature": "callOnScripts(funcName:String, ?args:Array<Dynamic> = null, ?ignoreStops:Bool = false, ?ignoreSelf:Bool = true, ?excludeScripts:Array<String> = null, ?excludeValues:Array<Dynamic> = null):Dynamic",
+  "description": "Calls a function in all Lua Scripts and HScript running. Returns the value returned in the function, unless you add this value to \"excludeValues\".",
+  "params": [
+   {
+    "name": "funcName",
+    "desc": "- Function name to call."
+   }
+  ],
+  "examples": [
+   {
+    "code": "callOnScripts('customFunction', {1})",
+    "note": "- This will call customFunction(1) on all Lua Scripts/HScript."
+   }
+  ]
+ },
+ "callOnLuas": {
+  "id": "callOnLuas",
+  "name": "callOnLuas",
+  "category": "script",
+  "signature": "callOnLuas(funcName:String, ?args:Array<Dynamic> = null, ?ignoreStops:Bool = false, ?ignoreSelf:Bool = true, ?excludeScripts:Array<String> = null, ?excludeValues:Array<Dynamic> = null):Dynamic",
+  "description": "Structurally identical to \"callOnScripts\", but it does not call the function in HScripts.",
+  "params": [],
+  "examples": []
+ },
+ "callOnHScript": {
+  "id": "callOnHScript",
+  "name": "callOnHScript",
+  "category": "script",
+  "signature": "callOnHScript(funcName:String, ?args:Array<Dynamic> = null, ?ignoreStops:Bool = false, ?ignoreSelf:Bool = true, ?excludeScripts:Array<String> = null, ?excludeValues:Array<Dynamic> = null):Dynamic",
+  "description": "Structurally identical to \"callOnScripts\", but it does not call the function in Lua Scripts.",
+  "params": [],
+  "examples": []
+ },
+ "runHaxeCode": {
+  "id": "runHaxeCode",
+  "name": "runHaxeCode",
+  "category": "script",
+  "signature": "runHaxeCode(codeToRun:String, ?varsToBring:Any = null, ?funcToRun:String = null, ?funcArgs:Array<Dynamic> = null):Dynamic",
+  "description": "Runs HScript code inside a Lua Script by initializing a HScript Interpreter for the Lua Script.",
+  "params": [
+   {
+    "name": "codeToRun",
+    "desc": "- Variable name to save."
+   }
+  ],
+  "examples": [
+   {
+    "code": "runHaxeCode('game.boyfriend.color = FlxColor.RED;'",
+    "note": ") - Simple HScript code to make the Player get red."
+   },
+   {
+    "code": "runHaxeCode('game.boyfriend.scale.y = myValue;'",
+    "note": ", {myValue = 1.5}) - Brings \"myValue\" to the Haxe Code and use it to change Player's Scale Y."
+   }
+  ]
+ },
+ "runHaxeFunction": {
+  "id": "runHaxeFunction",
+  "name": "runHaxeFunction",
+  "category": "script",
+  "signature": "runHaxeFunction(funcToRun:String = null, ?funcArgs:Array<Dynamic> = null):Dynamic",
+  "description": "Calls a function inside a code ran previously with \"runHaxeCode\".",
+  "params": [
+   {
+    "name": "funcToRun",
+    "desc": "- Function to run."
+   }
+  ],
+  "examples": [
+   {
+    "code": "runHaxeFunction('myFunction', {1, 999})",
+    "note": "- Will call function myFunction(1, 999) in the Haxe Code."
+   }
+  ]
+ },
+ "addHaxeLibrary": {
+  "id": "addHaxeLibrary",
+  "name": "addHaxeLibrary",
+  "category": "script",
+  "signature": "addHaxeLibrary(libName:String, ?libPackage:String = ''):Void",
+  "description": "Imports a Haxe class to the HScript interpreter.",
+  "params": [
+   {
+    "name": "libName",
+    "desc": "- Class name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addHaxeLibrary('StringTools')",
+    "note": "- Imports \"StringTools\" class."
+   },
+   {
+    "code": "addHaxeLibrary('FlxMath', 'flixel.math')",
+    "note": "- Imports \"flixel.math.FlxMath\" class."
+   }
+  ]
+ },
+ "close": {
+  "id": "close",
+  "name": "close",
+  "category": "script",
+  "signature": "close():Bool",
+  "description": "Stops this script.",
+  "params": [],
+  "examples": []
+ },
+ "initLuaShader": {
+  "id": "initLuaShader",
+  "name": "initLuaShader",
+  "category": "shaders",
+  "signature": "initLuaShader(name:String):Bool",
+  "description": "Preloads a Shader .vert/.frag inside \"shaders/\" folder, might be good for intensive shaders but it's generally not needed. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Shader .vert/.frag name, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "initLuaShader('pixelate')",
+    "note": "- Preloads \"mods/My-Mod/shaders/pixelate.frag\"."
+   }
+  ]
+ },
+ "setSpriteShader": {
+  "id": "setSpriteShader",
+  "name": "setSpriteShader",
+  "category": "shaders",
+  "signature": "setSpriteShader(tag:String, shaderName:String):Bool",
+  "description": "Sets a Sprite's Shader to a .frag/.vert file inside \"shaders/\" folder. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "shaderName",
+    "desc": "- Shader .vert/.frag name, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "setSpriteShader('mySprite', 'pixelate')",
+    "note": "- Sets Lua Sprite with tag \"mySprite\" to use \"mods/My-Mod/shaders/pixelate.frag\" shader."
+   }
+  ]
+ },
+ "removeSpriteShader": {
+  "id": "removeSpriteShader",
+  "name": "removeSpriteShader",
+  "category": "shaders",
+  "signature": "removeSpriteShader(tag:String):Bool",
+  "description": "Sets a Sprite's Shader to a .frag/.vert file inside \"shaders/\" folder. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "removeSpriteShader('mySprite')",
+    "note": "- Removes Shader from the Lua Sprite with tag \"mySprite\"."
+   }
+  ]
+ },
+ "getShaderBool": {
+  "id": "getShaderBool",
+  "name": "getShaderBool",
+  "category": "shaders",
+  "signature": "getShaderBool(tag:String, prop:String):Bool",
+  "description": "Returns an \"uniform bool\" shader variable's value.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getShaderBool('mySprite', 'iVar')",
+    "note": "- Returns the value of an uniform variable named \"iVar\" from a Lua Sprite named \"mySprite\"."
+   }
+  ]
+ },
+ "getShaderBoolArray": {
+  "id": "getShaderBoolArray",
+  "name": "getShaderBoolArray",
+  "category": "shaders",
+  "signature": "getShaderBoolArray(tag:String, prop:String):Array<Bool>",
+  "description": "Returns an \"uniform bool\" shader variable's array values.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   }
+  ],
+  "examples": []
+ },
+ "getShaderInt": {
+  "id": "getShaderInt",
+  "name": "getShaderInt",
+  "category": "shaders",
+  "signature": "getShaderInt(tag:String, prop:String):Int",
+  "description": "Returns an \"uniform int\" shader variable's value.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   }
+  ],
+  "examples": []
+ },
+ "getShaderIntArray": {
+  "id": "getShaderIntArray",
+  "name": "getShaderIntArray",
+  "category": "shaders",
+  "signature": "getShaderIntArray(tag:String, prop:String):Array<Int>",
+  "description": "Returns an \"uniform int\" shader variable's array values.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   }
+  ],
+  "examples": []
+ },
+ "getShaderFloat": {
+  "id": "getShaderFloat",
+  "name": "getShaderFloat",
+  "category": "shaders",
+  "signature": "getShaderFloat(tag:String, prop:String):Float",
+  "description": "Returns an \"uniform float\" shader variable's value.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   }
+  ],
+  "examples": []
+ },
+ "getShaderFloatArray": {
+  "id": "getShaderFloatArray",
+  "name": "getShaderFloatArray",
+  "category": "shaders",
+  "signature": "getShaderFloatArray(tag:String, prop:String):Array<Float>",
+  "description": "Returns an \"uniform float\", \"uniform vec2\", \"uniform vec3\" or \"uniform vec4\" shader variable's array values.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   }
+  ],
+  "examples": []
+ },
+ "setShaderBool": {
+  "id": "setShaderBool",
+  "name": "setShaderBool",
+  "category": "shaders",
+  "signature": "setShaderBool(tag:String, prop:String, value:Bool):Bool",
+  "description": "Sets an \"uniform bool\" shader variable's value. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setShaderBool('mySprite', 'iVar', true)",
+    "note": "- Sets the value of an uniform variable named \"iVar\" from a Lua Sprite named \"mySprite\" to \"true\"."
+   }
+  ]
+ },
+ "setShaderBoolArray": {
+  "id": "setShaderBoolArray",
+  "name": "setShaderBoolArray",
+  "category": "shaders",
+  "signature": "setShaderBoolArray(tag:String, prop:String, value:Array<Bool>):Bool",
+  "description": "Sets an \"uniform bool\" shader variable's array values. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setShaderBoolArray('mySprite', 'iVar', {true, false, true})",
+    "note": "- Sets the value of an uniform variable named \"iVar\" from a Lua Sprite named \"mySprite\" to an Array of \"[true, false, true]\"."
+   }
+  ]
+ },
+ "setShaderInt": {
+  "id": "setShaderInt",
+  "name": "setShaderInt",
+  "category": "shaders",
+  "signature": "setShaderInt(tag:String, prop:String, value:Int):Bool",
+  "description": "Sets an \"uniform int\" shader variable's value. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": []
+ },
+ "setShaderIntArray": {
+  "id": "setShaderIntArray",
+  "name": "setShaderIntArray",
+  "category": "shaders",
+  "signature": "setShaderIntArray(tag:String, prop:String, value:Array<Int>):Bool",
+  "description": "Sets an \"uniform int\" shader variable's array values. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": []
+ },
+ "setShaderFloat": {
+  "id": "setShaderFloat",
+  "name": "setShaderFloat",
+  "category": "shaders",
+  "signature": "setShaderFloat(tag:String, prop:String, value:Float):Bool",
+  "description": "Sets an \"uniform float\" shader variable's value. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": []
+ },
+ "setShaderFloatArray": {
+  "id": "setShaderFloatArray",
+  "name": "setShaderFloatArray",
+  "category": "shaders",
+  "signature": "setShaderFloatArray(tag:String, prop:String, value:Array<Float>):Bool",
+  "description": "Sets an \"uniform float\", \"uniform vec2\", \"uniform vec3\" or \"uniform vec4\" shader variable's array values. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set."
+   }
+  ],
+  "examples": []
+ },
+ "setShaderSampler2D": {
+  "id": "setShaderSampler2D",
+  "name": "setShaderSampler2D",
+  "category": "shaders",
+  "signature": "setShaderSampler2D(tag:String, prop:String, bitmapPath:Float):Bool",
+  "description": "Imports a Bitmap to an \"uniform sampler2D\" shader variable. Returns \"true\" if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "prop",
+    "desc": "- Uniform variable name."
+   },
+   {
+    "name": "bitmapPath",
+    "desc": "- Image path, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "setShaderBool('mySprite', 'iVar', 'myImage')",
+    "note": "- Imports \"mods/My-Mod/images/myImage.png\" to the Sampler2D variable."
+   }
+  ]
+ },
+ "playSound": {
+  "id": "playSound",
+  "name": "playSound",
+  "category": "sound",
+  "signature": "playSound(sound:String, ?volume:Float = 1, ?tag:String = null, ?loop:Bool = false):String",
+  "description": "Plays a sound, set a Tag to be able to use any functions on it. Calls function \"onSoundFinished(tag)\" when it finishes if \"tag\" isn't null. Returns the Sound's formatted Tag if tag isn't null, otherwise returns null.",
+  "params": [
+   {
+    "name": "sound",
+    "desc": "- Sound path inside \"sounds/\" folder, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "playSound('confirmMenu', 0.4)",
+    "note": "- Plays \"assets/shared/sounds/confirmMenu.ogg\"."
+   },
+   {
+    "code": "playSound('custom_sound', 0.4, 'mySound')",
+    "note": "- Plays \"mods/My-Mod/sounds/custom_sound.ogg\" and save it to \"mySound\" tag."
+   }
+  ]
+ },
+ "playMusic": {
+  "id": "playMusic",
+  "name": "playMusic",
+  "category": "sound",
+  "signature": "playMusic(music:String, ?volume:Float = 1, ?loop:Bool = false):Void",
+  "description": "Plays a music, used for Pre/Post Song cutscenes.",
+  "params": [
+   {
+    "name": "music",
+    "desc": "- Music path inside \"music/\" folder, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "playMusic('breakfast')",
+    "note": "- Plays \"assets/shared/music/breakfast.ogg\"."
+   }
+  ]
+ },
+ "soundFadeIn": {
+  "id": "soundFadeIn",
+  "name": "soundFadeIn",
+  "category": "sound",
+  "signature": "soundFadeIn(tag:String, duration:Float, ?fromValue:Float = 0, ?toValue:Float = 1):Void",
+  "description": "Tweens the volume from a Lua Sound with a specific tag doing a Fade In.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   },
+   {
+    "name": "fromValue",
+    "desc": "- Tween initial volume."
+   },
+   {
+    "name": "toValue",
+    "desc": "- Tween target volume."
+   }
+  ],
+  "examples": [
+   {
+    "code": "soundFadeIn('mySound', 0.5)",
+    "note": "- Fades \"mySound\" Lua Sound in 0.5 seconds."
+   },
+   {
+    "code": "soundFadeIn(_, 0.5)",
+    "note": "- Fades background music in 0.5 seconds."
+   }
+  ]
+ },
+ "soundFadeOut": {
+  "id": "soundFadeOut",
+  "name": "soundFadeOut",
+  "category": "sound",
+  "signature": "soundFadeOut(tag:String, duration:Float, ?toValue:Float = 0):Void",
+  "description": "Tweens the volume from a Lua Sound with a specific tag doing a Fade Out.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   },
+   {
+    "name": "toValue",
+    "desc": "- Tween target volume."
+   }
+  ],
+  "examples": []
+ },
+ "soundFadeCancel": {
+  "id": "soundFadeCancel",
+  "name": "soundFadeCancel",
+  "category": "sound",
+  "signature": "soundFadeCancel(tag:String):Void",
+  "description": "Stops the Fade In/Out of a Lua Sound with a specific tag.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   }
+  ],
+  "examples": []
+ },
+ "stopSound": {
+  "id": "stopSound",
+  "name": "stopSound",
+  "category": "sound",
+  "signature": "stopSound(tag:String):Void",
+  "description": "Interrupts and clears a Lua Sound with a specific tag.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   }
+  ],
+  "examples": []
+ },
+ "pauseSound": {
+  "id": "pauseSound",
+  "name": "pauseSound",
+  "category": "sound",
+  "signature": "pauseSound(tag:String):Void",
+  "description": "Pauses a Lua Sound with a specific tag.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   }
+  ],
+  "examples": []
+ },
+ "resumeSound": {
+  "id": "resumeSound",
+  "name": "resumeSound",
+  "category": "sound",
+  "signature": "resumeSound(tag:String):Void",
+  "description": "Resumes a Lua Sound with a specific tag.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   }
+  ],
+  "examples": []
+ },
+ "luaSoundExists": {
+  "id": "luaSoundExists",
+  "name": "luaSoundExists",
+  "category": "sound",
+  "signature": "luaSoundExists(tag:String):Bool",
+  "description": "Returns whether a Lua Sound with a specific tag exists.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag."
+   }
+  ],
+  "examples": []
+ },
+ "getSoundVolume": {
+  "id": "getSoundVolume",
+  "name": "getSoundVolume",
+  "category": "sound",
+  "signature": "getSoundVolume(tag:String):Float",
+  "description": "Returns a Lua Sound's volume, if missing, it returns 0.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   }
+  ],
+  "examples": []
+ },
+ "setSoundVolume": {
+  "id": "setSoundVolume",
+  "name": "setSoundVolume",
+  "category": "sound",
+  "signature": "setSoundVolume(tag:String, value:Float):Void",
+  "description": "Sets a Lua Sound's volume.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   },
+   {
+    "name": "value",
+    "desc": "- Volume to set it to, ranges from 0 to 1."
+   }
+  ],
+  "examples": []
+ },
+ "getSoundTime": {
+  "id": "getSoundTime",
+  "name": "getSoundTime",
+  "category": "sound",
+  "signature": "getSoundTime(tag:String):Float",
+  "description": "Returns a Lua Sound's time position, if missing, it returns 0.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   }
+  ],
+  "examples": []
+ },
+ "setSoundTime": {
+  "id": "setSoundTime",
+  "name": "setSoundTime",
+  "category": "sound",
+  "signature": "setSoundTime(tag:String, value:Float):Void",
+  "description": "Sets a Lua Sound's time position.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   },
+   {
+    "name": "value",
+    "desc": "- Time to set it to, in milliseconds."
+   }
+  ],
+  "examples": []
+ },
+ "getSoundPitch": {
+  "id": "getSoundPitch",
+  "name": "getSoundPitch",
+  "category": "sound",
+  "signature": "getSoundPitch(tag:String):Float",
+  "description": "Returns a Lua Sound's pitch shift, if missing, it returns 1.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   }
+  ],
+  "examples": []
+ },
+ "setSoundPitch": {
+  "id": "setSoundPitch",
+  "name": "setSoundPitch",
+  "category": "sound",
+  "signature": "setSoundPitch(tag:String, value:Float, ?doPause:Bool = false):Void",
+  "description": "Sets a Lua Sound's pitch shift.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sound nametag, use \"null\" for the Music from \"playMusic\"."
+   },
+   {
+    "name": "value",
+    "desc": "- Pitch to set it to."
+   },
+   {
+    "name": "doPause (Optional)",
+    "desc": "- Pauses and resumes sound while changing pitch, might be needed to update the Pitch properly unless the sound is already paused."
+   }
+  ],
+  "examples": []
+ },
+ "makeLuaSprite": {
+  "id": "makeLuaSprite",
+  "name": "makeLuaSprite",
+  "category": "spritesheet",
+  "signature": "makeLuaSprite(tag:String, ?image:String = null, ?x:Float = 0, ?y:Float = 0):Void",
+  "description": "Creates a Lua Sprite with a specific image and store it as the name input in \"tag\".",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sprite nametag to save."
+   }
+  ],
+  "examples": [
+   {
+    "code": "makeLuaSprite('mySprite', 'funkay')",
+    "note": "- Create a Lua Sprite with tag \"mySprite\" displaying image assets/shared/images/funkay.png."
+   },
+   {
+    "code": "makeLuaSprite('mySprite', 'myStage/myImage')",
+    "note": "- Create a Lua Sprite with tag \"mySprite\" displaying image mods/My-Mod/images/myStage/myImage.png."
+   }
+  ]
+ },
+ "makeAnimatedLuaSprite": {
+  "id": "makeAnimatedLuaSprite",
+  "name": "makeAnimatedLuaSprite",
+  "category": "spritesheet",
+  "signature": "makeAnimatedLuaSprite(tag:String, ?image:String = null, ?x:Float = 0, ?y:Float = 0, ?spriteType:String = 'auto'):Void Creates an animated Lua Sprite with a specific image and .XML/.JSON/.TXT, then store it as the name input in \"tag\".",
+  "description": "Creates an animated Lua Sprite with a specific image and .XML/.JSON/.TXT, then store it as the name input in \"tag\".",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sprite nametag to save."
+   }
+  ],
+  "examples": [
+   {
+    "code": "makeAnimatedLuaSprite('mySprite', 'logoBumpin')",
+    "note": "- Create a Lua Sprite with tag \"mySprite\" displaying assets/shared/images/logoBumpin, using its .PNG and .XML files."
+   },
+   {
+    "code": "makeAnimatedLuaSprite('mySprite', 'aseprite-test', 0, 0, 'aseprite')",
+    "note": "- Create a Lua Sprite with tag \"mySprite\" displaying mods/My-Mod/images/aseprite-test, using its .PNG and .JSON files."
+   }
+  ]
+ },
+ "makeGraphic": {
+  "id": "makeGraphic",
+  "name": "makeGraphic",
+  "category": "spritesheet",
+  "signature": "makeGraphic(tag:String, ?width:Int = 256, ?height:Int = 256, ?color:String = 'FFFFFF'):Void",
+  "description": "Generates a solid color square as graphic for a Lua Sprite.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "width",
+    "desc": "- Graphic width in pixels. Defaults to 256."
+   },
+   {
+    "name": "height",
+    "desc": "- Graphic height in pixels. Defaults to 256."
+   }
+  ],
+  "examples": [
+   {
+    "code": "makeGraphic('mySprite', 500, 500, 'FF0000')",
+    "note": "- Turns Lua Sprite with tag \"mySprite\" into a 500x500 red square."
+   },
+   {
+    "code": "makeGraphic('mySprite', 1000, 200, 'green')",
+    "note": "- Turns Lua Sprite with tag \"mySprite\" into a 1000x200 green square."
+   }
+  ]
+ },
+ "loadGraphic": {
+  "id": "loadGraphic",
+  "name": "loadGraphic",
+  "category": "spritesheet",
+  "signature": "loadGraphic(tag:String, image:String = null, ?gridX:Int = 0, ?gridY:Int = 0):Void",
+  "description": "Loads an image to a Lua Sprite, this image can be divided into frames in a consistently sized grid that doesn't require a .XML/.JSON/.TXT, which can be used as animation through \"addAnimation\".",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "image",
+    "desc": "- Image to display, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "loadGraphic('mySprite', 'funkay')",
+    "note": "- Sets graphic of the Lua Sprite named \"mySprite\" to assets/shared/images/funkay.png."
+   },
+   {
+    "code": "loadGraphic('mySprite', 'icons/icon-bf', 150, 150)",
+    "note": "- Loads BF's Health Icon sprite on a Lua Sprite as a 150x150 grid."
+   }
+  ]
+ },
+ "loadFrames": {
+  "id": "loadFrames",
+  "name": "loadFrames",
+  "category": "spritesheet",
+  "signature": "loadFrames(tag:String, image:String, ?spriteType:String = 'auto'):Void Loads a specific image and .XML/.JSON/.TXT to a Lua Sprite.",
+  "description": "Loads a specific image and .XML/.JSON/.TXT to a Lua Sprite.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "image",
+    "desc": "- Image to display, don't include the extension!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "loadFrames('mySprite', 'logoBumpin')",
+    "note": "- Loads assets/shared/images/logoBumpin to the Lua Sprite with tag \"mySprite\", using its .PNG and .XML files."
+   },
+   {
+    "code": "loadFrames('mySprite', 'aseprite-test', 'aseprite')",
+    "note": "- Loads mods/My-Mod/images/aseprite-test, using its .PNG and .JSON files."
+   }
+  ]
+ },
+ "loadMultipleFrames": {
+  "id": "loadMultipleFrames",
+  "name": "loadMultipleFrames",
+  "category": "spritesheet",
+  "signature": "loadMultipleFrames(tag:String, images:Array<String>):Void Loads multiple spritesheets to a Lua Sprite.",
+  "description": "Loads multiple spritesheets to a Lua Sprite.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "images",
+    "desc": "- Table with spritesheet list, don't include the extension in the file names!"
+   }
+  ],
+  "examples": [
+   {
+    "code": "loadMultipleFrames('mySprite', {'spritesheet1', 'spritesheet2', 'spritesheet3'})",
+    "note": "- Loads 3 spritesheets in a single Lua Sprite named \"mySprite\"."
+   }
+  ]
+ },
+ "addAnimationByPrefix": {
+  "id": "addAnimationByPrefix",
+  "name": "addAnimationByPrefix",
+  "category": "spritesheet",
+  "signature": "addAnimationByPrefix(tag:String, name:String, prefix:String, ?framerate:Float = 24, ?loop:Bool = true):Bool",
+  "description": "Adds an animation from a symbol. Returns true if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "name",
+    "desc": "- Animation name."
+   },
+   {
+    "name": "prefix",
+    "desc": "- Animation name in Adobe Animate/Aseprite."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addAnimationByPrefix('mySprite', 'idle', 'Test Anim Idle')",
+    "note": "- Adds an animation named \"idle\", symbol is named \"Test Anim Idle\" on Animate, running at 24 FPS and loop disabled."
+   },
+   {
+    "code": "addAnimationByPrefix('mySprite', 'spin', 'Test Spin', 30, true)",
+    "note": "- Adds an animation named \"spin\", symbol is named \"Test Spin\" on Animate, running at 30 FPS and loop enabled."
+   }
+  ]
+ },
+ "addAnimationByIndices": {
+  "id": "addAnimationByIndices",
+  "name": "addAnimationByIndices",
+  "category": "spritesheet",
+  "signature": "addAnimationByIndices(tag:String, name:String, prefix:String, indices:Dynamic = null, ?framerate:Float = 24, ?loop:Bool = false):Bool",
+  "description": "Adds an animation from a symbol, playing only the specified frames. Returns true if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "name",
+    "desc": "- Animation name."
+   },
+   {
+    "name": "prefix",
+    "desc": "- Animation name in Adobe Animate/Aseprite."
+   },
+   {
+    "name": "indices",
+    "desc": "- Animation frames, can be formatted either as a string separated by commas or as a table."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addAnimationByIndices('mySprite', 'idle', 'Test Anim Idle', '0, 1, 2, 3, 4, 5, 6, 7')",
+    "note": "- Adds \"idle\" using string indices."
+   },
+   {
+    "code": "addAnimationByIndices('mySprite', 'idle', 'Test Anim Idle', {0, 1, 2, 3, 4, 5, 6, 7})",
+    "note": "- Adds \"idle\" using table indices."
+   }
+  ]
+ },
+ "addAnimation": {
+  "id": "addAnimation",
+  "name": "addAnimation",
+  "category": "spritesheet",
+  "signature": "addAnimation(tag:String, name:String, frames:Dynamic = null, ?framerate:Float = 24, ?loop:Bool = true):Bool",
+  "description": "Adds an animation from a grid done with \"loadGraphic\", playing only the specified frames. Returns true if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "name",
+    "desc": "- Animation name."
+   },
+   {
+    "name": "frames",
+    "desc": "- Animation frames, can be formatted either as a string separated by commas or as a table."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addAnimation('mySprite', 'idle', '0, 1, 2')",
+    "note": "- Adds \"idle\" using string indices."
+   },
+   {
+    "code": "addAnimation('mySprite', 'idle', {0, 1, 2})",
+    "note": "- Adds \"idle\" using table indices."
+   }
+  ]
+ },
+ "addOffset": {
+  "id": "addOffset",
+  "name": "addOffset",
+  "category": "spritesheet",
+  "signature": "addOffset(tag:String, name:String, x:Float, y:Float):Bool",
+  "description": "Adds an offset for the animation, offsets change automatically when you use \"playAnim\". Returns true if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "name",
+    "desc": "- Animation name."
+   },
+   {
+    "name": "x",
+    "desc": "- Offset X."
+   },
+   {
+    "name": "y",
+    "desc": "- Offset Y."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addOffset('mySprite', 'idle', 50, 38)",
+    "note": "- Add offsets (X: 50, Y: 38) to \"idle\" animation."
+   }
+  ]
+ },
+ "playAnim": {
+  "id": "playAnim",
+  "name": "playAnim",
+  "category": "spritesheet",
+  "signature": "playAnim(tag:String, name:String, ?forced:Bool = false, ?reverse:Bool = false, ?startFrame:Int = 0):Bool",
+  "description": "Plays animation on a Sprite and updates offsets set with \"addOffset\". Returns true if the operation was successful.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "name",
+    "desc": "- Animation name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "playAnim('mySprite', 'idle', true)",
+    "note": "- Forces \"mySprite\" to play the \"idle\" animation."
+   }
+  ]
+ },
+ "addLuaSprite": {
+  "id": "addLuaSprite",
+  "name": "addLuaSprite",
+  "category": "spritesheet",
+  "signature": "addLuaSprite(tag:String, ?inFront:Bool = false):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sprite nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addLuaSprite('mySprite', true)",
+    "note": "- Adds a Lua Sprite with the tag \"mySprite\" at the top of everything."
+   }
+  ]
+ },
+ "removeLuaSprite": {
+  "id": "removeLuaSprite",
+  "name": "removeLuaSprite",
+  "category": "spritesheet",
+  "signature": "removeLuaSprite(tag:String, ?destroy:Bool = true, ?group:String = null):Void",
+  "description": "",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sprite nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "removeLuaSprite('mySprite')",
+    "note": "- Removes the Lua Sprite with the tag \"mySprite\"."
+   }
+  ]
+ },
+ "luaSpriteExists": {
+  "id": "luaSpriteExists",
+  "name": "luaSpriteExists",
+  "category": "spritesheet",
+  "signature": "luaSpriteExists(tag:String):Bool",
+  "description": "Returns whether a Lua Sprite with a specific tag exists.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Sprite nametag."
+   }
+  ],
+  "examples": []
+ },
+ "openCustomSubstate": {
+  "id": "openCustomSubstate",
+  "name": "openCustomSubstate",
+  "category": "substate",
+  "signature": "openCustomSubstate(name:String, ?pauseGame:Bool = false):Void",
+  "description": "Opens an empty custom substate.",
+  "params": [
+   {
+    "name": "name",
+    "desc": "- Identifier used for the Lua/HScript callbacks."
+   }
+  ],
+  "examples": [
+   {
+    "code": "openCustomSubstate('custom_substate')",
+    "note": "- Opens a substate."
+   },
+   {
+    "code": "openCustomSubstate('custom_pause_menu', true)",
+    "note": "- Pauses game and open a substate."
+   }
+  ]
+ },
+ "closeCustomSubstate": {
+  "id": "getFileTranslation",
+  "name": "closeCustomSubstate",
+  "category": "substate",
+  "signature": "Usage: closeCustomSubstate()",
+  "description": "Closes the custom substate.",
+  "params": [],
+  "examples": []
+ },
+ "insertToCustomSubstate": {
+  "id": "insertToCustomSubstate",
+  "name": "insertToCustomSubstate",
+  "category": "substate",
+  "signature": "insertToCustomSubstate(tag:String, ?pos:Int = -1):Void",
+  "description": "Inserts a Lua Sprite into the currently active Custom Substate.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Object tag to add."
+   }
+  ],
+  "examples": [
+   {
+    "code": "insertToCustomSubstate('mySprite')",
+    "note": "- Insert Lua Sprite with tag \"mySprite\" at the top."
+   },
+   {
+    "code": "insertToCustomSubstate('mySprite', 0)",
+    "note": "- Insert Lua Sprite with tag \"mySprite\" at the bottom."
+   }
+  ]
+ },
+ "makeLuaText": {
+  "id": "makeLuaText",
+  "name": "makeLuaText",
+  "category": "text",
+  "signature": "makeLuaText(tag:String, ?text:String = '', ?width:Int = 0, ?x:Float = 0, ?y:Float = 0):Void",
+  "description": "Creates a Lua Text and store it as the name input in \"tag\".",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Text nametag to save."
+   }
+  ],
+  "examples": [
+   {
+    "code": "makeLuaText('myText', 'This is a Test')",
+    "note": "- Create a simple text displaying \"This is a Test\"."
+   },
+   {
+    "code": "makeLuaText('myText', 'Hello World!', 300, 400, 320)",
+    "note": "Creates a text displaying \"Hello World!\" with a defined width, X and Y."
+   }
+  ]
+ },
+ "addLuaText": {
+  "id": "addLuaText",
+  "name": "addLuaText",
+  "category": "text",
+  "signature": "addLuaText(tag:String):Void",
+  "description": "Adds a previously created Lua Text to the top of the scene.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Text nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "addLuaText('myText')",
+    "note": "- Adds to the scene a Lua Text created with makeLuaText('myText', 'This is a Test')."
+   }
+  ]
+ },
+ "removeLuaText": {
+  "id": "removeLuaText",
+  "name": "removeLuaText",
+  "category": "text",
+  "signature": "removeLuaText(tag:String, ?destroy:Bool = true):Void",
+  "description": "Removes a previously added Lua Text.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Text nametag."
+   },
+   {
+    "name": "destroy",
+    "desc": "(Optional) - If enabled, clears the text object from memory once removed, do not disable unless you know what you're doing."
+   }
+  ],
+  "examples": [
+   {
+    "code": "removeLuaText('myText')",
+    "note": "- Removes a Lua Text created with makeLuaText('myText', 'This is a Test')."
+   }
+  ]
+ },
+ "setTextString": {
+  "id": "setTextString",
+  "name": "setTextString",
+  "category": "text",
+  "signature": "setTextString(tag:String, text:String):Bool",
+  "description": "Changes a Text's string. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "text",
+    "desc": "- Text to set."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextString('myText', 'Goodbye World!')",
+    "note": "- Changes the Lua Text's text to \"Goodbye World!\"."
+   }
+  ]
+ },
+ "setTextSize": {
+  "id": "setTextSize",
+  "name": "setTextSize",
+  "category": "text",
+  "signature": "setTextSize(tag:String, size:Int):Bool",
+  "description": "Changes a Text's Font size. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "size",
+    "desc": "- New font size."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextSize('myText', 32)",
+    "note": "- Make the text really big."
+   },
+   {
+    "code": "setTextSize('myText', 4)",
+    "note": "- Make the text really small."
+   }
+  ]
+ },
+ "setTextWidth": {
+  "id": "setTextWidth",
+  "name": "setTextWidth",
+  "category": "text",
+  "signature": "setTextWidth(tag:String, width:Float):Bool",
+  "description": "Changes a Text's max width per line (in pixels). Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "size",
+    "desc": "- New width, set to 0 to make it automatic."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextWidth('myText', 150)",
+    "note": "- Make the text's max width be 150 pixels."
+   }
+  ]
+ },
+ "setTextHeight": {
+  "id": "setTextHeight",
+  "name": "setTextHeight",
+  "category": "text",
+  "signature": "setTextHeight(tag:String, height:Float):Bool",
+  "description": "Changes a Text's max height (in pixels). Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "size",
+    "desc": "- New height, set to 0 to make it automatic."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextHeight('myText', 50)",
+    "note": "- Make the text's max height be 50 pixels."
+   }
+  ]
+ },
+ "setTextAutoSize": {
+  "id": "setTextAutoSize",
+  "name": "setTextAutoSize",
+  "category": "text",
+  "signature": "setTextAutoSize(tag:String, value:Bool):Bool",
+  "description": "Changes a Text's Auto Size property. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "value",
+    "desc": "- Value to set it to."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextAutoSize('myText', false)",
+    "note": "- Disable auto-size."
+   }
+  ]
+ },
+ "setTextBorder": {
+  "id": "setTextBorder",
+  "name": "setTextBorder",
+  "category": "text",
+  "signature": "setTextBorder(tag:String, size:Float, color:String, ?style:String = 'outline'):Bool",
+  "description": "Changes a Text's Border properties. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "size",
+    "desc": "- Border thickness."
+   },
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextBorder('myText', 3, 'black')",
+    "note": "- Sets a thick black outline to the text."
+   },
+   {
+    "code": "setTextBorder('myText', 1, 'FF0000', 'outline_fast')",
+    "note": "- Sets a Fast/Optimized thin red outline to the text."
+   }
+  ]
+ },
+ "setTextColor": {
+  "id": "setTextColor",
+  "name": "setTextColor",
+  "category": "text",
+  "signature": "setTextColor(tag:String, color:String):Bool",
+  "description": "Changes a Text's color. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextColor('myText', '7F7F7F')",
+    "note": "- Makes text gray."
+   },
+   {
+    "code": "setTextColor('myText', 'red')",
+    "note": "- Makes text red."
+   }
+  ]
+ },
+ "setTextFont": {
+  "id": "setTextFont",
+  "name": "setTextFont",
+  "category": "text",
+  "signature": "setTextFont(tag:String, font:String):Bool",
+  "description": "Changes a Text's font. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "font",
+    "desc": "- Text font path."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextFont('myText', 'comicSans.ttf')",
+    "note": "- Loads font from \"mods/My-Mod/fonts/comicSans.ttf\" into \"myText\" Lua Text."
+   }
+  ]
+ },
+ "setTextItalic": {
+  "id": "setTextFont",
+  "name": "setTextItalic",
+  "category": "text",
+  "signature": "setTextItalic(tag:String, italic:Bool):Bool",
+  "description": "Toggles Italic in a Text. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "italic",
+    "desc": "- Value to set it to."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextItalic('myText', true)",
+    "note": "- Toggle on Italic in a Lua Text."
+   }
+  ]
+ },
+ "setTextAlignment": {
+  "id": "setTextAlignment",
+  "name": "setTextAlignment",
+  "category": "text",
+  "signature": "setTextAlignment(tag:String, ?alignment:String = 'left'):Bool",
+  "description": "Changes a Text's Alignment. Returns true if the operation was successful, throws an error if text object is missing and returns false.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   },
+   {
+    "name": "alignment",
+    "desc": "- Can be: \"left\", \"right\", \"center\", \"justify\". Defaults to \"left\"."
+   }
+  ],
+  "examples": [
+   {
+    "code": "setTextAlignment('myText', 'center')",
+    "note": "- Makes a Lua Text centered."
+   }
+  ]
+ },
+ "getTextString": {
+  "id": "getTextString",
+  "name": "getTextString",
+  "category": "text",
+  "signature": "getTextString(tag:String):String",
+  "description": "Returns the Text's string. Throws an error if the text object is missing and returns null.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getTextString('myText')",
+    "note": "- Returns the Text string from a Lua Text named \"myText\"."
+   }
+  ]
+ },
+ "getTextSize": {
+  "id": "getTextSize",
+  "name": "getTextSize",
+  "category": "text",
+  "signature": "getTextSize(tag:String):Int",
+  "description": "Returns the Text's font size. Throws an error if the text object is missing and returns -1.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   }
+  ],
+  "examples": []
+ },
+ "getTextFont": {
+  "id": "getTextFont",
+  "name": "getTextFont",
+  "category": "text",
+  "signature": "getTextFont(tag:String):String",
+  "description": "Returns the Text's font path. Throws an error if the text object is missing and returns null.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   }
+  ],
+  "examples": []
+ },
+ "getTextWidth": {
+  "id": "getTextWidth",
+  "name": "getTextWidth",
+  "category": "text",
+  "signature": "getTextWidth(tag:String):Int",
+  "description": "Returns the Text's max width. Throws an error if the text object is missing and returns 0.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Text instance variable/Lua Text nametag."
+   }
+  ],
+  "examples": []
+ },
+ "luaTextExists": {
+  "id": "luaTextExists",
+  "name": "luaTextExists",
+  "category": "text",
+  "signature": "luaTextExists(tag:String):Bool",
+  "description": "Returns whether a Lua Text with a specific tag exists.",
+  "params": [
+   {
+    "name": "tag",
+    "desc": "- Lua Text nametag."
+   }
+  ],
+  "examples": []
+ },
+ "runTimer": {
+  "id": "runTimer",
+  "name": "runTimer",
+  "category": "timer",
+  "signature": "runTimer(tmrTag:String, ?time:Float = 1.0, ?loops:Int = 1):String",
+  "description": "Starts a timer that calls \"onTimerCompleted\" when it ends. Returns the formatted Timer tag.",
+  "params": [
+   {
+    "name": "tmrTag",
+    "desc": "- Timer tag for the \"onTimerCompleted\" function."
+   }
+  ],
+  "examples": [
+   {
+    "code": "runTimer('myTimer')",
+    "note": "- Creates a timer that lasts 1 second and calls onTimerCompleted('myTimer', 1, 0) when completed."
+   },
+   {
+    "code": "runTimer('myTimer', 0.5, 3)",
+    "note": "- Creates a timer that lasts a half second and repeats thrice."
+   }
+  ]
+ },
+ "cancelTimer": {
+  "id": "cancelTimer",
+  "name": "cancelTimer",
+  "category": "timer",
+  "signature": "cancelTimer(tmrTag:String):Void",
+  "description": "Cancels a Timer created with \"runTimer\".",
+  "params": [
+   {
+    "name": "tmrTag",
+    "desc": "- Timer's Lua name tag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "cancelTimer('myTimer')",
+    "note": "- Cancels the timer created with runTimer('myTimer', 5.0)."
+   }
+  ]
+ },
+ "getTranslationPhrase": {
+  "id": "getTranslationPhrase",
+  "name": "getTranslationPhrase",
+  "category": "translations",
+  "signature": "getTranslationPhrase(key:String, ?defaultPhrase:String, ?args:Array<Dynamic> = null):String",
+  "description": "Returns the translation key for phrases.",
+  "params": [
+   {
+    "name": "key",
+    "desc": "- Translation key name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getTranslationPhrase('This is a Test')",
+    "note": "- This will load translation phrase \"this_is_a_test\"."
+   },
+   {
+    "code": "getTranslationPhrase('test_phrase', 'This is a Test')",
+    "note": "- This will load translation phrase \"test_phrase\", if missing, it will use \"This is a Test\"."
+   },
+   {
+    "code": "getTranslationPhrase('test_phrase', 'Test: {1}', {someVariableHere})",
+    "note": "- This will load translation phrase \"this_is_a_test\", and replace \"{1}\", \"{2}\"... with the values inside the table in its order."
+   }
+  ]
+ },
+ "getFileTranslation": {
+  "id": "getFileTranslation",
+  "name": "getFileTranslation",
+  "category": "translations",
+  "signature": "getFileTranslation(key:String):String",
+  "description": "Returns the translation key for assets path.",
+  "params": [
+   {
+    "name": "key",
+    "desc": "- Original asset path for English (Default) language."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getFileTranslation('images/mainmenu/menu_story_mode')",
+    "note": "- If your game is in Portuguese, it should return \"images/pt-BR/mainmenu/menu_story_mode\"."
+   }
+  ]
+ },
+ "startTween": {
+  "id": "startTween",
+  "name": "startTween",
+  "category": "tween",
+  "signature": "startTween(twnTag:String, objTag:String, values:Any, duration:Float, ?options:Any = null):String",
+  "description": "Starts a complex tween and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "objTag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "values",
+    "desc": "- A table with the properties to change and its target values at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "startTween('someBFtween', 'boyfriend.scale', {x = 1.5, y = 1.5}, 0.5, {ease = 'sineOut'})",
+    "note": "- Starts a tween for Player's Scale."
+   },
+   {
+    "code": "startTween('mySpriteTween', 'mySprite', {x = 1000, y = 500}, 0.5, {ease = 'quadOut', onComplete = 'myTween'})",
+    "note": "- Starts a tween on the Position of \"mySprite\" Lua Sprite, calls function myTween('mySpriteTween', 'mySprite') on complete."
+   }
+  ]
+ },
+ "doTweenX": {
+  "id": "doTweenX",
+  "name": "doTweenX",
+  "category": "tween",
+  "signature": "doTweenX(twnTag:String, objTag:String, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change the Sprite's X and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "objTag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "doTweenX('mySpriteTween', 'mySprite', 1000, 0.5, 'quadOut')",
+    "note": "- Starts a tween on the X Position of \"mySprite\" Lua Sprite."
+   }
+  ]
+ },
+ "doTweenY": {
+  "id": "doTweenY",
+  "name": "doTweenY",
+  "category": "tween",
+  "signature": "doTweenY(twnTag:String, objTag:String, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change the Sprite's Y and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "objTag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "doTweenY('mySpriteTween', 'mySprite', 500, 0.5, 'quadOut')",
+    "note": "- Starts a tween on the Y Position of \"mySprite\" Lua Sprite."
+   }
+  ]
+ },
+ "doTweenAngle": {
+  "id": "doTweenAngle",
+  "name": "doTweenAngle",
+  "category": "tween",
+  "signature": "doTweenAngle(twnTag:String, objTag:String, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change the Sprite's Angle and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "objTag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "doTweenAngle('mySpriteTween', 'mySprite', 90, 0.5, 'quadOut')",
+    "note": "- Starts a tween on Angle of \"mySprite\" Lua Sprite to set it to 90°."
+   }
+  ]
+ },
+ "doTweenAlpha": {
+  "id": "doTweenAlpha",
+  "name": "doTweenAlpha",
+  "category": "tween",
+  "signature": "doTweenAlpha(twnTag:String, objTag:String, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change the Sprite's Alpha and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "objTag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween, ranges from 0 to 1."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "doTweenAlpha('mySpriteTween', 'mySprite', 0.25, 0.5, 'quadOut')",
+    "note": "- Starts a tween on the Alpha of \"mySprite\" Lua Sprite."
+   }
+  ]
+ },
+ "doTweenColor": {
+  "id": "doTweenColor",
+  "name": "doTweenColor",
+  "category": "tween",
+  "signature": "doTweenColor(twnTag:String, objTag:String, targetColor:String, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change the Sprite's Color and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "objTag",
+    "desc": "- Sprite variable name or Lua Sprite nametag."
+   },
+   {
+    "name": "targetColor",
+    "desc": "- Color hexadecimal string or color name."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "doTweenColor('mySpriteTween', 'mySprite', 'FF0000', 0.5, 'sineOut')",
+    "note": "- Starts a tween on \"mySprite\" Lua Sprite to make it red."
+   },
+   {
+    "code": "doTweenColor('mySpriteTween', 'mySprite', 'blue', 0.5, 'sineOut')",
+    "note": "- Starts a tween on \"mySprite\" Lua Sprite to make it blue."
+   }
+  ]
+ },
+ "doTweenZoom": {
+  "id": "doTweenZoom",
+  "name": "doTweenZoom",
+  "category": "tween",
+  "signature": "doTweenZoom(twnTag:String, camera:String, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change the Camera's Zoom and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "camera",
+    "desc": "- Can be \"game\", \"hud\" or \"other\"."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "doTweenZoom('testZoomTween', 'game', 1.5, 0.5, 'linear')",
+    "note": ""
+   }
+  ]
+ },
+ "noteTweenX": {
+  "id": "noteTweenX",
+  "name": "noteTweenX",
+  "category": "tween",
+  "signature": "noteTweenX(twnTag:String, note:Int, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change a Strum Note's X and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "note",
+    "desc": "- Strum Note ID (0-3 = Opponent, 4-7 = Player)."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "noteTweenX('mySpriteTween', 2, 600, 0.5, 'quadOut')",
+    "note": "- Moves the Opponent's Up note."
+   },
+   {
+    "code": "noteTweenX('mySpriteTween', 7, 600, 0.5, 'quadOut')",
+    "note": "- Moves the Player's Right note."
+   }
+  ]
+ },
+ "noteTweenY": {
+  "id": "noteTweenY",
+  "name": "noteTweenY",
+  "category": "tween",
+  "signature": "noteTweenY(twnTag:String, note:Int, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change a Strum Note's Y and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "note",
+    "desc": "- Strum Note ID (0-3 = Opponent, 4-7 = Player)."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "noteTweenY('mySpriteTween', 2, 300, 0.5, 'quadOut')",
+    "note": "- Moves the Opponent's Up note."
+   },
+   {
+    "code": "noteTweenY('mySpriteTween', 7, 300, 0.5, 'quadOut')",
+    "note": "- Moves the Player's Right note."
+   }
+  ]
+ },
+ "noteTweenAngle": {
+  "id": "noteTweenAngle",
+  "name": "noteTweenAngle",
+  "category": "tween",
+  "signature": "noteTweenAngle(twnTag:String, note:Int, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change a Strum Note's Angle and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "note",
+    "desc": "- Strum Note ID (0-3 = Opponent, 4-7 = Player)."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "noteTweenAngle('mySpriteTween', 2, 90, 0.5, 'quadOut')",
+    "note": "- Moves the Opponent's Up note."
+   },
+   {
+    "code": "noteTweenAngle('mySpriteTween', 7, 150, 0.5, 'quadOut')",
+    "note": "- Moves the Player's Right note."
+   }
+  ]
+ },
+ "noteTweenAlpha": {
+  "id": "noteTweenAlpha",
+  "name": "noteTweenAlpha",
+  "category": "tween",
+  "signature": "noteTweenAlpha(twnTag:String, note:Int, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change a Strum Note's Alpha and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "note",
+    "desc": "- Strum Note ID (0-3 = Opponent, 4-7 = Player)."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween, ranges from 0 to 1."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "noteTweenAlpha('mySpriteTween', 2, 0.25, 0.5, 'quadOut')",
+    "note": "- Lowers opacity of the Opponent's Up note."
+   },
+   {
+    "code": "noteTweenAlpha('mySpriteTween', 7, 0.25, 0.5, 'quadOut')",
+    "note": "- Lowers opacity of the Player's Right note."
+   }
+  ]
+ },
+ "noteTweenDirection": {
+  "id": "noteTweenDirection",
+  "name": "noteTweenDirection",
+  "category": "tween",
+  "signature": "noteTweenDirection(twnTag:String, note:Int, value:Dynamic, duration:Float, ?ease:String = 'linear'):String",
+  "description": "Starts a simple tween to change a Strum Note's Direction and call function \"onTweenCompleted\" when it ends. Returns the formatted Tween tag.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween tag for the \"onTweenCompleted\" function, it should be unique or it will overwrite the previous one with the same name."
+   },
+   {
+    "name": "note",
+    "desc": "- Strum Note ID (0-3 = Opponent, 4-7 = Player)."
+   },
+   {
+    "name": "value",
+    "desc": "- Target value at the end of the tween, in degrees."
+   },
+   {
+    "name": "duration",
+    "desc": "- Tween duration."
+   }
+  ],
+  "examples": [
+   {
+    "code": "noteTweenDirection('mySpriteTween', 2, 180, 0.5, 'quadOut')",
+    "note": "- Makes notes come sideways from the Opponent's Up note."
+   },
+   {
+    "code": "noteTweenDirection('mySpriteTween', 7, 0, 0.5, 'quadOut')",
+    "note": "- Makes notes come sideways from the Player's Right note."
+   }
+  ]
+ },
+ "cancelTween": {
+  "id": "cancelTween",
+  "name": "cancelTween",
+  "category": "tween",
+  "signature": "cancelTween(twnTag:String):Void",
+  "description": "Cancels a Tween created with any of the Tween functions.",
+  "params": [
+   {
+    "name": "twnTag",
+    "desc": "- Tween's tag."
+   }
+  ],
+  "examples": [
+   {
+    "code": "cancelTween('myTween')",
+    "note": "- Cancels the tween created with the Tween tag \"myTween\"."
+   }
+  ]
+ },
+ "FlxColor": {
+  "id": "FlxColor",
+  "name": "FlxColor",
+  "category": "uncategorized",
+  "signature": "FlxColor(color:String):Int",
+  "description": "Turns a color string/hexadecimal into an Integer value usable in \"setProperty\" and other functions.",
+  "params": [
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "FlxColor('BLUE')",
+    "note": "- Returns blue color."
+   },
+   {
+    "code": "FlxColor('#FFFF0000')",
+    "note": "- Returns Red color through hexadecimal in ARGB format, notice how it starts with \"#\"."
+   }
+  ]
+ },
+ "getColorFromName": {
+  "id": "getColorFromName",
+  "name": "getColorFromName",
+  "category": "uncategorized",
+  "signature": "getColorFromName(color:String):Int",
+  "description": "Identical function and usage to FlxColor.",
+  "params": [
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   }
+  ],
+  "examples": []
+ },
+ "getColorFromString": {
+  "id": "getColorFromString",
+  "name": "getColorFromString",
+  "category": "uncategorized",
+  "signature": "getColorFromString(color:String):Int",
+  "description": "Identical function and usage to FlxColor.",
+  "params": [
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   }
+  ],
+  "examples": []
+ },
+ "getColorFromHex": {
+  "id": "getColorFromHex",
+  "name": "getColorFromHex",
+  "category": "uncategorized",
+  "signature": "getColorFromHex(color:String):Int",
+  "description": "Turns a color hexadecimal into an Integer value usable in \"setProperty\" and other functions. This differs from FlxColor because it doesn't accept color names and doesn't require a \"#\" before the value.",
+  "params": [
+   {
+    "name": "color",
+    "desc": "- Color hexadecimal string or color name."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getColorFromHex('7F7F7F')",
+    "note": "- Returns gray color."
+   },
+   {
+    "code": "getColorFromHex('FF0000')",
+    "note": "- Returns red color."
+   }
+  ]
+ },
+ "stringStartsWith": {
+  "id": "stringStartsWith",
+  "name": "stringStartsWith",
+  "category": "uncategorized",
+  "signature": "stringStartsWith(str:String, start:String):Bool",
+  "description": "Shortcut for StringTools.startsWith in Lua.",
+  "params": [
+   {
+    "name": "str",
+    "desc": "- String being checked."
+   },
+   {
+    "name": "start",
+    "desc": "- String to check if the previous value starts with it."
+   }
+  ],
+  "examples": [
+   {
+    "code": "stringStartsWith('Test', 'Te')",
+    "note": "- \"Test\" starts with \"Te\", returns true."
+   },
+   {
+    "code": "stringStartsWith('Test', 'A')",
+    "note": "- \"Test\" doesn't start with \"A\", returns false."
+   }
+  ]
+ },
+ "stringEndsWith": {
+  "id": "stringEndsWith",
+  "name": "stringEndsWith",
+  "category": "uncategorized",
+  "signature": "stringEndsWith(str:String, end:String):Bool",
+  "description": "Shortcut for StringTools.endsWith in Lua.",
+  "params": [
+   {
+    "name": "str",
+    "desc": "- String being checked."
+   },
+   {
+    "name": "end",
+    "desc": "- String to check if the previous value ends with it."
+   }
+  ],
+  "examples": [
+   {
+    "code": "stringEndsWith('Test', 'st')",
+    "note": "- \"Test\" ends with \"st\", returns true."
+   },
+   {
+    "code": "stringEndsWith('Test', 'Z')",
+    "note": "- \"Test\" doesn't ends with \"Z\", returns false."
+   }
+  ]
+ },
+ "stringSplit": {
+  "id": "stringSplit",
+  "name": "stringSplit",
+  "category": "uncategorized",
+  "signature": "stringSplit(str:String, split:String):Array<String>",
+  "description": "Shortcut for String.split in Lua.",
+  "params": [
+   {
+    "name": "str",
+    "desc": "- String being checked."
+   },
+   {
+    "name": "split",
+    "desc": "- String delimiter."
+   }
+  ],
+  "examples": [
+   {
+    "code": "stringSplit('A,B,C,D,E', ',')",
+    "note": "- Separates the string through commas, returns the following table: {'A', 'B', 'C', 'D', 'E'}"
+   }
+  ]
+ },
+ "stringTrim": {
+  "id": "stringTrim",
+  "name": "stringTrim",
+  "category": "uncategorized",
+  "signature": "stringTrim(str:String):String",
+  "description": "Clears the spaces at the start and end of a string. Shortcut for StringTools.trim in Lua.",
+  "params": [
+   {
+    "name": "str",
+    "desc": "- String being checked."
+   }
+  ],
+  "examples": [
+   {
+    "code": "stringSplit('&nbsp;&nbsp;&nbsp;Hello World!&nbsp;&nbsp;&nbsp;')",
+    "note": "- Returns \"Hello World!\", notice how the space between words did not get removed."
+   }
+  ]
+ },
+ "getRandomBool": {
+  "id": "getRandomBool",
+  "name": "getRandomBool",
+  "category": "uncategorized",
+  "signature": "getRandomBool(?chance:Float = 50):Bool",
+  "description": "Randomizer that returns either \"true\" or \"false\".",
+  "params": [
+   {
+    "name": "chance",
+    "desc": "- Ranges from 0 to 100. Defaults to 50%"
+   }
+  ],
+  "examples": [
+   {
+    "code": "getRandomBool(75)",
+    "note": "- 75% chance of being true."
+   }
+  ]
+ },
+ "getRandomInt": {
+  "id": "getRandomInt",
+  "name": "getRandomInt",
+  "category": "uncategorized",
+  "signature": "getRandomInt(min:Int, ?max:Int = FlxMath.MAX_VALUE_INT, ?exclude:String = ''):Int",
+  "description": "Randomizer that returns an integer value.",
+  "params": [
+   {
+    "name": "min",
+    "desc": "- Minimal number to randomize."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getRandomInt(1, 5)",
+    "note": "- Chooses a random number between 1 and 5."
+   },
+   {
+    "code": "getRandomInt(1, 8, '3, 4'",
+    "note": ") - Chooses a random number between 1 and 8 that aren't 3 or 4."
+   }
+  ]
+ },
+ "getRandomFloat": {
+  "id": "getRandomFloat",
+  "name": "getRandomFloat",
+  "category": "uncategorized",
+  "signature": "getRandomFloat(min:Float, ?max:Float = 1, ?exclude:String = ''):Float",
+  "description": "Randomizer that returns a float value.",
+  "params": [
+   {
+    "name": "min",
+    "desc": "- Minimal number to randomize."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getRandomFloat(-45, 45)",
+    "note": "- Chooses a random number between -45 and 45."
+   },
+   {
+    "code": "getRandomFloat(-1.5, 1.5, '0'",
+    "note": ") - Chooses a random number between -1.5 and 1.5 that aren't 0."
+   }
+  ]
+ },
+ "debugPrint": {
+  "id": "debugPrint",
+  "name": "debugPrint",
+  "category": "uncategorized",
+  "signature": "debugPrint(text:Dynamic, ?color:String = 'WHITE'):Void",
+  "description": "Shows a colorable text at the top left corner of the screen that fades out after 5 seconds, used for quick debugging purposes.",
+  "params": [
+   {
+    "name": "text",
+    "desc": "- Text to display."
+   }
+  ],
+  "examples": [
+   {
+    "code": "debugPrint('Hello World!')",
+    "note": "- Shows \"Hello World!\" at the top left corner of the screen."
+   },
+   {
+    "code": "debugPrint('ERROR MESSAGE: Boo!', 'FF0000')",
+    "note": "- Shows a red text at the top left corner of the screen."
+   }
+  ]
+ },
+ "getModSetting": {
+  "id": "getModSetting",
+  "name": "getModSetting",
+  "category": "uncategorized",
+  "signature": "getModSetting(saveTag:String, ?modName:String = null):Dynamic",
+  "description": "Returns the value saved for a Mod Setting from a properly configured \"settings.json\".",
+  "params": [
+   {
+    "name": "saveTag",
+    "desc": "- In settings.json, this is the \"save\" key in your Custom Setting."
+   }
+  ],
+  "examples": [
+   {
+    "code": "getModSetting('testbool')",
+    "note": "- Returns the value from \"testbool\" setting, which is a boolean, returning either true or false."
+   },
+   {
+    "code": "getModSetting('testnumber')",
+    "note": "- Returns the value from \"testnumber\" setting, which is an integer, returning a number."
+   },
+   {
+    "code": "getModSetting('testkey')",
+    "note": "- Returns the keys from \"testkey\", which is a table value with Gamepad and Keyboard inputs, check this snippet for using it properly."
+   }
+  ]
+ }
+}

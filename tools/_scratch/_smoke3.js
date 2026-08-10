@@ -1,0 +1,24 @@
+
+const fs = require('fs');
+const vm = require('vm');
+const store = {};
+const sandbox = { console, localStorage: { getItem: (k) => store[k] || null, setItem: (k,v) => store[k]=v } };
+store['seiun-docs-ver'] = 'all';
+sandbox.window = sandbox;
+sandbox.window.addEventListener = () => {};
+sandbox.location = { hash: '#cat=script' };
+const els = {};
+const el = (id) => els[id] || (els[id] = { id, value: '', innerHTML: '', textContent: '', addEventListener(){}, scrollTop: 0 });
+els.langSel = el('langSel'); els.langSel.value = 'zh-CN';
+els.verSel = el('verSel'); els.verSel.value = 'all';
+sandbox.document = { getElementById: el, title: '' };
+vm.createContext(sandbox);
+const load = (p) => fs.readFileSync(p, 'utf8');
+vm.runInContext(load('data/api.js'), sandbox);
+vm.runInContext(load('data/i18n.js'), sandbox);
+vm.runInContext(load('js/app.js'), sandbox);
+const content = els.content.innerHTML;
+if (!content.includes('setVar')) throw new Error('script page missing setVar');
+if (!content.includes('runHaxeCode')) throw new Error('script page missing runHaxeCode');
+if (!content.includes('getModSetting')) throw new Error('script page missing getModSetting');
+console.log('zh script page OK, length', content.length);

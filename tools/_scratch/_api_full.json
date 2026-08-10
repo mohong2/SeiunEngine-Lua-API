@@ -1,0 +1,5100 @@
+{
+ "063": {
+  "fns": {
+   "changePresence": [
+    "Discord.hx",
+    "FunkinLua.hx"
+   ],
+   "openCustomSubstate": [
+    "FunkinLua.hx"
+   ],
+   "closeCustomSubstate": [
+    "FunkinLua.hx"
+   ],
+   "initLuaShader": [
+    "FunkinLua.hx"
+   ],
+   "setSpriteShader": [
+    "FunkinLua.hx"
+   ],
+   "removeSpriteShader": [
+    "FunkinLua.hx"
+   ],
+   "getShaderBool": [
+    "FunkinLua.hx"
+   ],
+   "getShaderBoolArray": [
+    "FunkinLua.hx"
+   ],
+   "getShaderInt": [
+    "FunkinLua.hx"
+   ],
+   "getShaderIntArray": [
+    "FunkinLua.hx"
+   ],
+   "getShaderFloat": [
+    "FunkinLua.hx"
+   ],
+   "getShaderFloatArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderBool": [
+    "FunkinLua.hx"
+   ],
+   "setShaderBoolArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderInt": [
+    "FunkinLua.hx"
+   ],
+   "setShaderIntArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderFloat": [
+    "FunkinLua.hx"
+   ],
+   "setShaderFloatArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderSampler2D": [
+    "FunkinLua.hx"
+   ],
+   "getRunningScripts": [
+    "FunkinLua.hx"
+   ],
+   "callOnLuas": [
+    "FunkinLua.hx"
+   ],
+   "callScript": [
+    "FunkinLua.hx"
+   ],
+   "getGlobalFromScript": [
+    "FunkinLua.hx"
+   ],
+   "setGlobalFromScript": [
+    "FunkinLua.hx"
+   ],
+   "getGlobals": [
+    "FunkinLua.hx"
+   ],
+   "isRunning": [
+    "FunkinLua.hx"
+   ],
+   "addLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "runHaxeCode": [
+    "FunkinLua.hx"
+   ],
+   "addHaxeLibrary": [
+    "FunkinLua.hx"
+   ],
+   "loadSong": [
+    "FunkinLua.hx"
+   ],
+   "loadGraphic": [
+    "FunkinLua.hx"
+   ],
+   "loadFrames": [
+    "FunkinLua.hx"
+   ],
+   "getProperty": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "setProperty": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "getPropertyFromGroup": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "setPropertyFromGroup": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "removeFromGroup": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "getPropertyFromClass": [
+    "FunkinLua.hx"
+   ],
+   "setPropertyFromClass": [
+    "FunkinLua.hx"
+   ],
+   "getObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "setObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "doTweenX": [
+    "FunkinLua.hx"
+   ],
+   "doTweenY": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "doTweenZoom": [
+    "FunkinLua.hx"
+   ],
+   "doTweenColor": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenX": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenY": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenDirection": [
+    "FunkinLua.hx"
+   ],
+   "mouseClicked": [
+    "FunkinLua.hx"
+   ],
+   "mousePressed": [
+    "FunkinLua.hx"
+   ],
+   "mouseReleased": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "cancelTween": [
+    "FunkinLua.hx"
+   ],
+   "runTimer": [
+    "FunkinLua.hx"
+   ],
+   "cancelTimer": [
+    "FunkinLua.hx"
+   ],
+   "getPropertyAdvanced": [
+    "FunkinLua.hx"
+   ],
+   "setPropertyAdvanced": [
+    "FunkinLua.hx"
+   ],
+   "addScore": [
+    "FunkinLua.hx"
+   ],
+   "addMisses": [
+    "FunkinLua.hx"
+   ],
+   "addHits": [
+    "FunkinLua.hx"
+   ],
+   "setScore": [
+    "FunkinLua.hx"
+   ],
+   "setMisses": [
+    "FunkinLua.hx"
+   ],
+   "setHits": [
+    "FunkinLua.hx"
+   ],
+   "getScore": [
+    "FunkinLua.hx"
+   ],
+   "getMisses": [
+    "FunkinLua.hx"
+   ],
+   "getHits": [
+    "FunkinLua.hx"
+   ],
+   "setHealth": [
+    "FunkinLua.hx"
+   ],
+   "addHealth": [
+    "FunkinLua.hx"
+   ],
+   "getHealth": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromHex": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "keyboardJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyboardPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyboardReleased": [
+    "FunkinLua.hx"
+   ],
+   "anyGamepadJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "anyGamepadPressed": [
+    "FunkinLua.hx"
+   ],
+   "anyGamepadReleased": [
+    "FunkinLua.hx"
+   ],
+   "gamepadAnalogX": [
+    "FunkinLua.hx"
+   ],
+   "gamepadAnalogY": [
+    "FunkinLua.hx"
+   ],
+   "gamepadJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "gamepadPressed": [
+    "FunkinLua.hx"
+   ],
+   "gamepadReleased": [
+    "FunkinLua.hx"
+   ],
+   "keyJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyReleased": [
+    "FunkinLua.hx"
+   ],
+   "addCharacterToList": [
+    "FunkinLua.hx"
+   ],
+   "precacheImage": [
+    "FunkinLua.hx"
+   ],
+   "precacheSound": [
+    "FunkinLua.hx"
+   ],
+   "precacheMusic": [
+    "FunkinLua.hx"
+   ],
+   "triggerEvent": [
+    "FunkinLua.hx"
+   ],
+   "startCountdown": [
+    "FunkinLua.hx"
+   ],
+   "endSong": [
+    "FunkinLua.hx"
+   ],
+   "restartSong": [
+    "FunkinLua.hx"
+   ],
+   "exitSong": [
+    "FunkinLua.hx"
+   ],
+   "getSongPosition": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "cameraSetTarget": [
+    "FunkinLua.hx"
+   ],
+   "cameraShake": [
+    "FunkinLua.hx"
+   ],
+   "cameraFlash": [
+    "FunkinLua.hx"
+   ],
+   "cameraFade": [
+    "FunkinLua.hx"
+   ],
+   "setRatingPercent": [
+    "FunkinLua.hx"
+   ],
+   "setRatingName": [
+    "FunkinLua.hx"
+   ],
+   "setRatingFC": [
+    "FunkinLua.hx"
+   ],
+   "getMouseX": [
+    "FunkinLua.hx"
+   ],
+   "getMouseY": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionX": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionY": [
+    "FunkinLua.hx"
+   ],
+   "characterDance": [
+    "FunkinLua.hx"
+   ],
+   "makeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeAnimatedLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeGraphic": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByPrefix": [
+    "FunkinLua.hx"
+   ],
+   "addAnimation": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByIndices": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByIndicesLoop": [
+    "FunkinLua.hx"
+   ],
+   "playAnim": [
+    "FunkinLua.hx"
+   ],
+   "addOffset": [
+    "FunkinLua.hx"
+   ],
+   "setScrollFactor": [
+    "FunkinLua.hx"
+   ],
+   "addLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "setGraphicSize": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "scaleObject": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "updateHitbox": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "updateHitboxFromGroup": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteExists": [
+    "FunkinLua.hx"
+   ],
+   "luaTextExists": [
+    "FunkinLua.hx"
+   ],
+   "luaSoundExists": [
+    "FunkinLua.hx"
+   ],
+   "setHealthBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setTimeBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setObjectCamera": [
+    "FunkinLua.hx"
+   ],
+   "setBlendMode": [
+    "FunkinLua.hx"
+   ],
+   "screenCenter": [
+    "FunkinLua.hx"
+   ],
+   "objectsOverlap": [
+    "FunkinLua.hx"
+   ],
+   "getPixelColor": [
+    "FunkinLua.hx"
+   ],
+   "getRandomInt": [
+    "FunkinLua.hx"
+   ],
+   "getRandomFloat": [
+    "FunkinLua.hx"
+   ],
+   "getRandomBool": [
+    "FunkinLua.hx"
+   ],
+   "startDialogue": [
+    "FunkinLua.hx"
+   ],
+   "startVideo": [
+    "FunkinLua.hx"
+   ],
+   "playMusic": [
+    "FunkinLua.hx"
+   ],
+   "playSound": [
+    "FunkinLua.hx"
+   ],
+   "stopSound": [
+    "FunkinLua.hx"
+   ],
+   "pauseSound": [
+    "FunkinLua.hx"
+   ],
+   "resumeSound": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeIn": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeOut": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeCancel": [
+    "FunkinLua.hx"
+   ],
+   "getSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "setSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "getSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "setSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "debugPrint": [
+    "FunkinLua.hx"
+   ],
+   "close": [
+    "FunkinLua.hx"
+   ],
+   "makeLuaText": [
+    "FunkinLua.hx"
+   ],
+   "setTextString": [
+    "FunkinLua.hx"
+   ],
+   "setTextSize": [
+    "FunkinLua.hx"
+   ],
+   "setTextWidth": [
+    "FunkinLua.hx"
+   ],
+   "setTextBorder": [
+    "FunkinLua.hx"
+   ],
+   "setTextColor": [
+    "FunkinLua.hx"
+   ],
+   "setTextFont": [
+    "FunkinLua.hx"
+   ],
+   "setTextItalic": [
+    "FunkinLua.hx"
+   ],
+   "setTextAlignment": [
+    "FunkinLua.hx"
+   ],
+   "getTextString": [
+    "FunkinLua.hx"
+   ],
+   "getTextSize": [
+    "FunkinLua.hx"
+   ],
+   "getTextFont": [
+    "FunkinLua.hx"
+   ],
+   "getTextWidth": [
+    "FunkinLua.hx"
+   ],
+   "addLuaText": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaText": [
+    "FunkinLua.hx"
+   ],
+   "initSaveData": [
+    "FunkinLua.hx"
+   ],
+   "flushSaveData": [
+    "FunkinLua.hx"
+   ],
+   "getDataFromSave": [
+    "FunkinLua.hx"
+   ],
+   "setDataFromSave": [
+    "FunkinLua.hx"
+   ],
+   "checkFileExists": [
+    "FunkinLua.hx"
+   ],
+   "saveFile": [
+    "FunkinLua.hx"
+   ],
+   "deleteFile": [
+    "FunkinLua.hx"
+   ],
+   "getTextFromFile": [
+    "FunkinLua.hx"
+   ],
+   "objectPlayAnimation": [
+    "FunkinLua.hx"
+   ],
+   "characterPlayAnim": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteMakeGraphic": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteAddAnimationByPrefix": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteAddAnimationByIndices": [
+    "FunkinLua.hx"
+   ],
+   "luaSpritePlayAnimation": [
+    "FunkinLua.hx"
+   ],
+   "setLuaSpriteCamera": [
+    "FunkinLua.hx"
+   ],
+   "setLuaSpriteScrollFactor": [
+    "FunkinLua.hx"
+   ],
+   "scaleLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "getPropertyLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "setPropertyLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "musicFadeIn": [
+    "FunkinLua.hx"
+   ],
+   "musicFadeOut": [
+    "FunkinLua.hx"
+   ],
+   "stringStartsWith": [
+    "FunkinLua.hx"
+   ],
+   "stringEndsWith": [
+    "FunkinLua.hx"
+   ],
+   "stringSplit": [
+    "FunkinLua.hx"
+   ],
+   "stringTrim": [
+    "FunkinLua.hx"
+   ],
+   "directoryFileList": [
+    "FunkinLua.hx"
+   ]
+  },
+  "vars": {
+   "Function_StopLua": [
+    "FunkinLua.hx"
+   ],
+   "Function_Stop": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "Function_Continue": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "luaDebugMode": [
+    "FunkinLua.hx"
+   ],
+   "luaDeprecatedWarnings": [
+    "FunkinLua.hx"
+   ],
+   "inChartEditor": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "curBpm": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "bpm": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "scrollSpeed": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "crochet": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "stepCrochet": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "songLength": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "songName": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "songPath": [
+    "FunkinLua.hx"
+   ],
+   "startedCountdown": [
+    "FunkinLua.hx"
+   ],
+   "curStage": [
+    "FunkinLua.hx"
+   ],
+   "isStoryMode": [
+    "FunkinLua.hx"
+   ],
+   "difficulty": [
+    "FunkinLua.hx"
+   ],
+   "difficultyName": [
+    "FunkinLua.hx"
+   ],
+   "difficultyPath": [
+    "FunkinLua.hx"
+   ],
+   "weekRaw": [
+    "FunkinLua.hx"
+   ],
+   "week": [
+    "FunkinLua.hx"
+   ],
+   "seenCutscene": [
+    "FunkinLua.hx"
+   ],
+   "cameraX": [
+    "FunkinLua.hx"
+   ],
+   "cameraY": [
+    "FunkinLua.hx"
+   ],
+   "screenWidth": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "screenHeight": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "curBeat": [
+    "FunkinLua.hx"
+   ],
+   "curStep": [
+    "FunkinLua.hx"
+   ],
+   "curDecBeat": [
+    "FunkinLua.hx"
+   ],
+   "curDecStep": [
+    "FunkinLua.hx"
+   ],
+   "score": [
+    "FunkinLua.hx"
+   ],
+   "misses": [
+    "FunkinLua.hx"
+   ],
+   "hits": [
+    "FunkinLua.hx"
+   ],
+   "rating": [
+    "FunkinLua.hx"
+   ],
+   "ratingName": [
+    "FunkinLua.hx"
+   ],
+   "ratingFC": [
+    "FunkinLua.hx"
+   ],
+   "version": [
+    "FunkinLua.hx"
+   ],
+   "inGameOver": [
+    "FunkinLua.hx"
+   ],
+   "mustHitSection": [
+    "FunkinLua.hx"
+   ],
+   "altAnim": [
+    "FunkinLua.hx"
+   ],
+   "gfSection": [
+    "FunkinLua.hx"
+   ],
+   "healthGainMult": [
+    "FunkinLua.hx"
+   ],
+   "healthLossMult": [
+    "FunkinLua.hx"
+   ],
+   "playbackRate": [
+    "FunkinLua.hx"
+   ],
+   "instakillOnMiss": [
+    "FunkinLua.hx"
+   ],
+   "botPlay": [
+    "FunkinLua.hx"
+   ],
+   "practice": [
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumX": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumY": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumX": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumY": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendY": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentX": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentY": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendY": [
+    "FunkinLua.hx"
+   ],
+   "boyfriendName": [
+    "FunkinLua.hx"
+   ],
+   "dadName": [
+    "FunkinLua.hx"
+   ],
+   "gfName": [
+    "FunkinLua.hx"
+   ],
+   "downscroll": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "middlescroll": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "framerate": [
+    "FunkinLua.hx"
+   ],
+   "ghostTapping": [
+    "FunkinLua.hx"
+   ],
+   "hideHud": [
+    "FunkinLua.hx"
+   ],
+   "timeBarType": [
+    "FunkinLua.hx"
+   ],
+   "scoreZoom": [
+    "FunkinLua.hx"
+   ],
+   "cameraZoomOnBeat": [
+    "FunkinLua.hx"
+   ],
+   "flashingLights": [
+    "FunkinLua.hx"
+   ],
+   "noteOffset": [
+    "FunkinLua.hx"
+   ],
+   "healthBarAlpha": [
+    "FunkinLua.hx"
+   ],
+   "noResetButton": [
+    "FunkinLua.hx"
+   ],
+   "lowQuality": [
+    "FunkinLua.hx"
+   ],
+   "shadersEnabled": [
+    "FunkinLua.hx"
+   ],
+   "scriptName": [
+    "FunkinLua.hx"
+   ],
+   "currentModDirectory": [
+    "FunkinLua.hx"
+   ],
+   "buildTarget": [
+    "FunkinLua.hx"
+   ],
+   "FlxG": [
+    "FunkinLua.hx"
+   ],
+   "FlxSprite": [
+    "FunkinLua.hx"
+   ],
+   "FlxCamera": [
+    "FunkinLua.hx"
+   ],
+   "FlxTimer": [
+    "FunkinLua.hx"
+   ],
+   "FlxTween": [
+    "FunkinLua.hx"
+   ],
+   "FlxEase": [
+    "FunkinLua.hx"
+   ],
+   "PlayState": [
+    "FunkinLua.hx"
+   ],
+   "game": [
+    "FunkinLua.hx"
+   ],
+   "Paths": [
+    "FunkinLua.hx"
+   ],
+   "Conductor": [
+    "FunkinLua.hx"
+   ],
+   "ClientPrefs": [
+    "FunkinLua.hx"
+   ],
+   "Character": [
+    "FunkinLua.hx"
+   ],
+   "Alphabet": [
+    "FunkinLua.hx"
+   ],
+   "CustomSubstate": [
+    "FunkinLua.hx"
+   ],
+   "FlxRuntimeShader": [
+    "FunkinLua.hx"
+   ],
+   "ShaderFilter": [
+    "FunkinLua.hx"
+   ],
+   "StringTools": [
+    "FunkinLua.hx"
+   ],
+   "setVar": [
+    "FunkinLua.hx"
+   ],
+   "getVar": [
+    "FunkinLua.hx"
+   ],
+   "removeVar": [
+    "FunkinLua.hx"
+   ],
+   "thunder_1": [
+    "PlayState.hx"
+   ],
+   "thunder_2": [
+    "PlayState.hx"
+   ],
+   "dancerdeath": [
+    "PlayState.hx"
+   ],
+   "Lights_Shut_off": [
+    "PlayState.hx"
+   ],
+   "hitsound": [
+    "PlayState.hx"
+   ],
+   "missnote1": [
+    "PlayState.hx"
+   ],
+   "missnote2": [
+    "PlayState.hx"
+   ],
+   "missnote3": [
+    "PlayState.hx"
+   ],
+   "alphabet": [
+    "PlayState.hx"
+   ],
+   "dialogue": [
+    "PlayState.hx"
+   ],
+   "dialogueClose": [
+    "PlayState.hx"
+   ],
+   "wellWellWell": [
+    "PlayState.hx"
+   ],
+   "killYou": [
+    "PlayState.hx"
+   ],
+   "bfBeep": [
+    "PlayState.hx"
+   ],
+   "tankSong2": [
+    "PlayState.hx"
+   ],
+   "stressCutscene": [
+    "PlayState.hx"
+   ],
+   "default": [
+    "PlayState.hx"
+   ],
+   "pixel": [
+    "PlayState.hx"
+   ]
+  }
+ },
+ "073": {
+  "fns": {
+   "getAchievementScore": [
+    "Achievements.hx"
+   ],
+   "setAchievementScore": [
+    "Achievements.hx"
+   ],
+   "addAchievementScore": [
+    "Achievements.hx"
+   ],
+   "unlockAchievement": [
+    "Achievements.hx"
+   ],
+   "isAchievementUnlocked": [
+    "Achievements.hx"
+   ],
+   "achievementExists": [
+    "Achievements.hx"
+   ],
+   "changeDiscordPresence": [
+    "Discord.hx"
+   ],
+   "changeDiscordClientID": [
+    "Discord.hx"
+   ],
+   "openCustomSubstate": [
+    "CustomSubstate.hx"
+   ],
+   "closeCustomSubstate": [
+    "CustomSubstate.hx"
+   ],
+   "insertToCustomSubstate": [
+    "CustomSubstate.hx"
+   ],
+   "addAnimationByIndicesLoop": [
+    "DeprecatedFunctions.hx"
+   ],
+   "objectPlayAnimation": [
+    "DeprecatedFunctions.hx"
+   ],
+   "characterPlayAnim": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpriteMakeGraphic": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpriteAddAnimationByPrefix": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpriteAddAnimationByIndices": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpritePlayAnimation": [
+    "DeprecatedFunctions.hx"
+   ],
+   "setLuaSpriteCamera": [
+    "DeprecatedFunctions.hx"
+   ],
+   "setLuaSpriteScrollFactor": [
+    "DeprecatedFunctions.hx"
+   ],
+   "scaleLuaSprite": [
+    "DeprecatedFunctions.hx"
+   ],
+   "getPropertyLuaSprite": [
+    "DeprecatedFunctions.hx"
+   ],
+   "setPropertyLuaSprite": [
+    "DeprecatedFunctions.hx"
+   ],
+   "musicFadeIn": [
+    "DeprecatedFunctions.hx"
+   ],
+   "musicFadeOut": [
+    "DeprecatedFunctions.hx"
+   ],
+   "keyboardJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyboardPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyboardReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "anyGamepadJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "anyGamepadPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "anyGamepadReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadAnalogX": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadAnalogY": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "keyJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "initSaveData": [
+    "ExtraFunctions.hx"
+   ],
+   "flushSaveData": [
+    "ExtraFunctions.hx"
+   ],
+   "getDataFromSave": [
+    "ExtraFunctions.hx"
+   ],
+   "setDataFromSave": [
+    "ExtraFunctions.hx"
+   ],
+   "eraseSaveData": [
+    "ExtraFunctions.hx"
+   ],
+   "checkFileExists": [
+    "ExtraFunctions.hx"
+   ],
+   "saveFile": [
+    "ExtraFunctions.hx"
+   ],
+   "deleteFile": [
+    "ExtraFunctions.hx"
+   ],
+   "getTextFromFile": [
+    "ExtraFunctions.hx"
+   ],
+   "directoryFileList": [
+    "ExtraFunctions.hx"
+   ],
+   "stringStartsWith": [
+    "ExtraFunctions.hx"
+   ],
+   "stringEndsWith": [
+    "ExtraFunctions.hx"
+   ],
+   "stringSplit": [
+    "ExtraFunctions.hx"
+   ],
+   "stringTrim": [
+    "ExtraFunctions.hx"
+   ],
+   "getRandomInt": [
+    "ExtraFunctions.hx"
+   ],
+   "getRandomFloat": [
+    "ExtraFunctions.hx"
+   ],
+   "getRandomBool": [
+    "ExtraFunctions.hx"
+   ],
+   "makeFlxAnimateSprite": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "loadAnimateAtlas": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "addAnimationBySymbol": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "addAnimationBySymbolIndices": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "getRunningScripts": [
+    "FunkinLua.hx"
+   ],
+   "setOnScripts": [
+    "FunkinLua.hx"
+   ],
+   "setOnHScript": [
+    "FunkinLua.hx"
+   ],
+   "setOnLuas": [
+    "FunkinLua.hx"
+   ],
+   "callOnScripts": [
+    "FunkinLua.hx"
+   ],
+   "callOnLuas": [
+    "FunkinLua.hx"
+   ],
+   "callOnHScript": [
+    "FunkinLua.hx"
+   ],
+   "callScript": [
+    "FunkinLua.hx"
+   ],
+   "getGlobalFromScript": [
+    "FunkinLua.hx"
+   ],
+   "setGlobalFromScript": [
+    "FunkinLua.hx"
+   ],
+   "getGlobals": [
+    "FunkinLua.hx"
+   ],
+   "isRunning": [
+    "FunkinLua.hx"
+   ],
+   "setVar": [
+    "FunkinLua.hx"
+   ],
+   "getVar": [
+    "FunkinLua.hx"
+   ],
+   "addLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "addHScript": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "removeHScript": [
+    "FunkinLua.hx"
+   ],
+   "loadSong": [
+    "FunkinLua.hx"
+   ],
+   "loadGraphic": [
+    "FunkinLua.hx"
+   ],
+   "loadFrames": [
+    "FunkinLua.hx"
+   ],
+   "getObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "setObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "startTween": [
+    "FunkinLua.hx"
+   ],
+   "doTweenX": [
+    "FunkinLua.hx"
+   ],
+   "doTweenY": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "doTweenZoom": [
+    "FunkinLua.hx"
+   ],
+   "doTweenColor": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenX": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenY": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenDirection": [
+    "FunkinLua.hx"
+   ],
+   "mouseClicked": [
+    "FunkinLua.hx"
+   ],
+   "mousePressed": [
+    "FunkinLua.hx"
+   ],
+   "mouseReleased": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "cancelTween": [
+    "FunkinLua.hx"
+   ],
+   "runTimer": [
+    "FunkinLua.hx"
+   ],
+   "cancelTimer": [
+    "FunkinLua.hx"
+   ],
+   "addScore": [
+    "FunkinLua.hx"
+   ],
+   "addMisses": [
+    "FunkinLua.hx"
+   ],
+   "addHits": [
+    "FunkinLua.hx"
+   ],
+   "setScore": [
+    "FunkinLua.hx"
+   ],
+   "setMisses": [
+    "FunkinLua.hx"
+   ],
+   "setHits": [
+    "FunkinLua.hx"
+   ],
+   "getScore": [
+    "FunkinLua.hx"
+   ],
+   "getMisses": [
+    "FunkinLua.hx"
+   ],
+   "getHits": [
+    "FunkinLua.hx"
+   ],
+   "setHealth": [
+    "FunkinLua.hx"
+   ],
+   "addHealth": [
+    "FunkinLua.hx"
+   ],
+   "getHealth": [
+    "FunkinLua.hx"
+   ],
+   "FlxColor": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromName": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromString": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromHex": [
+    "FunkinLua.hx"
+   ],
+   "addCharacterToList": [
+    "FunkinLua.hx"
+   ],
+   "precacheImage": [
+    "FunkinLua.hx"
+   ],
+   "precacheSound": [
+    "FunkinLua.hx"
+   ],
+   "precacheMusic": [
+    "FunkinLua.hx"
+   ],
+   "triggerEvent": [
+    "FunkinLua.hx"
+   ],
+   "startCountdown": [
+    "FunkinLua.hx"
+   ],
+   "endSong": [
+    "FunkinLua.hx"
+   ],
+   "restartSong": [
+    "FunkinLua.hx"
+   ],
+   "exitSong": [
+    "FunkinLua.hx"
+   ],
+   "getSongPosition": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "cameraSetTarget": [
+    "FunkinLua.hx"
+   ],
+   "cameraShake": [
+    "FunkinLua.hx"
+   ],
+   "cameraFlash": [
+    "FunkinLua.hx"
+   ],
+   "cameraFade": [
+    "FunkinLua.hx"
+   ],
+   "setRatingPercent": [
+    "FunkinLua.hx"
+   ],
+   "setRatingName": [
+    "FunkinLua.hx"
+   ],
+   "setRatingFC": [
+    "FunkinLua.hx"
+   ],
+   "getMouseX": [
+    "FunkinLua.hx"
+   ],
+   "getMouseY": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionX": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionY": [
+    "FunkinLua.hx"
+   ],
+   "characterDance": [
+    "FunkinLua.hx"
+   ],
+   "makeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeAnimatedLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeGraphic": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByPrefix": [
+    "FunkinLua.hx"
+   ],
+   "addAnimation": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByIndices": [
+    "FunkinLua.hx"
+   ],
+   "playAnim": [
+    "FunkinLua.hx"
+   ],
+   "addOffset": [
+    "FunkinLua.hx"
+   ],
+   "setScrollFactor": [
+    "FunkinLua.hx"
+   ],
+   "addLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "setGraphicSize": [
+    "FunkinLua.hx"
+   ],
+   "scaleObject": [
+    "FunkinLua.hx"
+   ],
+   "updateHitbox": [
+    "FunkinLua.hx"
+   ],
+   "updateHitboxFromGroup": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteExists": [
+    "FunkinLua.hx"
+   ],
+   "luaTextExists": [
+    "FunkinLua.hx"
+   ],
+   "luaSoundExists": [
+    "FunkinLua.hx"
+   ],
+   "setHealthBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setTimeBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setObjectCamera": [
+    "FunkinLua.hx"
+   ],
+   "setBlendMode": [
+    "FunkinLua.hx"
+   ],
+   "screenCenter": [
+    "FunkinLua.hx"
+   ],
+   "objectsOverlap": [
+    "FunkinLua.hx"
+   ],
+   "getPixelColor": [
+    "FunkinLua.hx"
+   ],
+   "startDialogue": [
+    "FunkinLua.hx"
+   ],
+   "startVideo": [
+    "FunkinLua.hx"
+   ],
+   "playMusic": [
+    "FunkinLua.hx"
+   ],
+   "playSound": [
+    "FunkinLua.hx"
+   ],
+   "stopSound": [
+    "FunkinLua.hx"
+   ],
+   "pauseSound": [
+    "FunkinLua.hx"
+   ],
+   "resumeSound": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeIn": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeOut": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeCancel": [
+    "FunkinLua.hx"
+   ],
+   "getSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "setSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "getSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "setSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "getSoundPitch": [
+    "FunkinLua.hx"
+   ],
+   "setSoundPitch": [
+    "FunkinLua.hx"
+   ],
+   "getModSetting": [
+    "FunkinLua.hx"
+   ],
+   "debugPrint": [
+    "FunkinLua.hx"
+   ],
+   "close": [
+    "FunkinLua.hx"
+   ],
+   "runHaxeCode": [
+    "HScript.hx"
+   ],
+   "runHaxeFunction": [
+    "HScript.hx"
+   ],
+   "addHaxeLibrary": [
+    "HScript.hx"
+   ],
+   "getProperty": [
+    "ReflectionFunctions.hx"
+   ],
+   "setProperty": [
+    "ReflectionFunctions.hx"
+   ],
+   "getPropertyFromClass": [
+    "ReflectionFunctions.hx"
+   ],
+   "setPropertyFromClass": [
+    "ReflectionFunctions.hx"
+   ],
+   "getPropertyFromGroup": [
+    "ReflectionFunctions.hx"
+   ],
+   "setPropertyFromGroup": [
+    "ReflectionFunctions.hx"
+   ],
+   "removeFromGroup": [
+    "ReflectionFunctions.hx"
+   ],
+   "callMethod": [
+    "ReflectionFunctions.hx"
+   ],
+   "callMethodFromClass": [
+    "ReflectionFunctions.hx"
+   ],
+   "createInstance": [
+    "ReflectionFunctions.hx"
+   ],
+   "addInstance": [
+    "ReflectionFunctions.hx"
+   ],
+   "instanceArg": [
+    "ReflectionFunctions.hx"
+   ],
+   "initLuaShader": [
+    "ShaderFunctions.hx"
+   ],
+   "setSpriteShader": [
+    "ShaderFunctions.hx"
+   ],
+   "removeSpriteShader": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderBool": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderBoolArray": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderInt": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderIntArray": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderFloat": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderFloatArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderBool": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderBoolArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderInt": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderIntArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderFloat": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderFloatArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderSampler2D": [
+    "ShaderFunctions.hx"
+   ],
+   "makeLuaText": [
+    "TextFunctions.hx"
+   ],
+   "setTextString": [
+    "TextFunctions.hx"
+   ],
+   "setTextSize": [
+    "TextFunctions.hx"
+   ],
+   "setTextWidth": [
+    "TextFunctions.hx"
+   ],
+   "setTextHeight": [
+    "TextFunctions.hx"
+   ],
+   "setTextAutoSize": [
+    "TextFunctions.hx"
+   ],
+   "setTextBorder": [
+    "TextFunctions.hx"
+   ],
+   "setTextColor": [
+    "TextFunctions.hx"
+   ],
+   "setTextFont": [
+    "TextFunctions.hx"
+   ],
+   "setTextItalic": [
+    "TextFunctions.hx"
+   ],
+   "setTextAlignment": [
+    "TextFunctions.hx"
+   ],
+   "getTextString": [
+    "TextFunctions.hx"
+   ],
+   "getTextSize": [
+    "TextFunctions.hx"
+   ],
+   "getTextFont": [
+    "TextFunctions.hx"
+   ],
+   "getTextWidth": [
+    "TextFunctions.hx"
+   ],
+   "addLuaText": [
+    "TextFunctions.hx"
+   ],
+   "removeLuaText": [
+    "TextFunctions.hx"
+   ]
+  },
+  "vars": {
+   "Function_StopLua": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_StopHScript": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_StopAll": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_Stop": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_Continue": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "luaDebugMode": [
+    "FunkinLua.hx"
+   ],
+   "luaDeprecatedWarnings": [
+    "FunkinLua.hx"
+   ],
+   "inChartEditor": [
+    "FunkinLua.hx"
+   ],
+   "curBpm": [
+    "FunkinLua.hx"
+   ],
+   "bpm": [
+    "FunkinLua.hx"
+   ],
+   "scrollSpeed": [
+    "FunkinLua.hx"
+   ],
+   "crochet": [
+    "FunkinLua.hx"
+   ],
+   "stepCrochet": [
+    "FunkinLua.hx"
+   ],
+   "songLength": [
+    "FunkinLua.hx"
+   ],
+   "songName": [
+    "FunkinLua.hx"
+   ],
+   "songPath": [
+    "FunkinLua.hx"
+   ],
+   "startedCountdown": [
+    "FunkinLua.hx"
+   ],
+   "curStage": [
+    "FunkinLua.hx"
+   ],
+   "isStoryMode": [
+    "FunkinLua.hx"
+   ],
+   "difficulty": [
+    "FunkinLua.hx"
+   ],
+   "difficultyName": [
+    "FunkinLua.hx"
+   ],
+   "difficultyPath": [
+    "FunkinLua.hx"
+   ],
+   "weekRaw": [
+    "FunkinLua.hx"
+   ],
+   "week": [
+    "FunkinLua.hx"
+   ],
+   "seenCutscene": [
+    "FunkinLua.hx"
+   ],
+   "hasVocals": [
+    "FunkinLua.hx"
+   ],
+   "cameraX": [
+    "FunkinLua.hx"
+   ],
+   "cameraY": [
+    "FunkinLua.hx"
+   ],
+   "screenWidth": [
+    "FunkinLua.hx"
+   ],
+   "screenHeight": [
+    "FunkinLua.hx"
+   ],
+   "curSection": [
+    "FunkinLua.hx"
+   ],
+   "curBeat": [
+    "FunkinLua.hx"
+   ],
+   "curStep": [
+    "FunkinLua.hx"
+   ],
+   "curDecBeat": [
+    "FunkinLua.hx"
+   ],
+   "curDecStep": [
+    "FunkinLua.hx"
+   ],
+   "score": [
+    "FunkinLua.hx"
+   ],
+   "misses": [
+    "FunkinLua.hx"
+   ],
+   "hits": [
+    "FunkinLua.hx"
+   ],
+   "combo": [
+    "FunkinLua.hx"
+   ],
+   "rating": [
+    "FunkinLua.hx"
+   ],
+   "ratingName": [
+    "FunkinLua.hx"
+   ],
+   "ratingFC": [
+    "FunkinLua.hx"
+   ],
+   "version": [
+    "FunkinLua.hx"
+   ],
+   "inGameOver": [
+    "FunkinLua.hx"
+   ],
+   "mustHitSection": [
+    "FunkinLua.hx"
+   ],
+   "altAnim": [
+    "FunkinLua.hx"
+   ],
+   "gfSection": [
+    "FunkinLua.hx"
+   ],
+   "healthGainMult": [
+    "FunkinLua.hx"
+   ],
+   "healthLossMult": [
+    "FunkinLua.hx"
+   ],
+   "playbackRate": [
+    "FunkinLua.hx"
+   ],
+   "guitarHeroSustains": [
+    "FunkinLua.hx"
+   ],
+   "instakillOnMiss": [
+    "FunkinLua.hx"
+   ],
+   "botPlay": [
+    "FunkinLua.hx"
+   ],
+   "practice": [
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumX": [
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumY": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumX": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumY": [
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendY": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentX": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentY": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendY": [
+    "FunkinLua.hx"
+   ],
+   "boyfriendName": [
+    "FunkinLua.hx"
+   ],
+   "dadName": [
+    "FunkinLua.hx"
+   ],
+   "gfName": [
+    "FunkinLua.hx"
+   ],
+   "downscroll": [
+    "FunkinLua.hx"
+   ],
+   "middlescroll": [
+    "FunkinLua.hx"
+   ],
+   "framerate": [
+    "FunkinLua.hx"
+   ],
+   "ghostTapping": [
+    "FunkinLua.hx"
+   ],
+   "hideHud": [
+    "FunkinLua.hx"
+   ],
+   "timeBarType": [
+    "FunkinLua.hx"
+   ],
+   "scoreZoom": [
+    "FunkinLua.hx"
+   ],
+   "cameraZoomOnBeat": [
+    "FunkinLua.hx"
+   ],
+   "flashingLights": [
+    "FunkinLua.hx"
+   ],
+   "noteOffset": [
+    "FunkinLua.hx"
+   ],
+   "healthBarAlpha": [
+    "FunkinLua.hx"
+   ],
+   "noResetButton": [
+    "FunkinLua.hx"
+   ],
+   "lowQuality": [
+    "FunkinLua.hx"
+   ],
+   "shadersEnabled": [
+    "FunkinLua.hx"
+   ],
+   "scriptName": [
+    "FunkinLua.hx"
+   ],
+   "currentModDirectory": [
+    "FunkinLua.hx"
+   ],
+   "noteSkin": [
+    "FunkinLua.hx"
+   ],
+   "noteSkinPostfix": [
+    "FunkinLua.hx"
+   ],
+   "splashSkin": [
+    "FunkinLua.hx"
+   ],
+   "splashSkinPostfix": [
+    "FunkinLua.hx"
+   ],
+   "splashAlpha": [
+    "FunkinLua.hx"
+   ],
+   "buildTarget": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "FlxG": [
+    "HScript.hx"
+   ],
+   "FlxMath": [
+    "HScript.hx"
+   ],
+   "FlxSprite": [
+    "HScript.hx"
+   ],
+   "FlxCamera": [
+    "HScript.hx"
+   ],
+   "PsychCamera": [
+    "HScript.hx"
+   ],
+   "FlxTimer": [
+    "HScript.hx"
+   ],
+   "FlxTween": [
+    "HScript.hx"
+   ],
+   "FlxEase": [
+    "HScript.hx"
+   ],
+   "FlxColor": [
+    "HScript.hx"
+   ],
+   "Countdown": [
+    "HScript.hx"
+   ],
+   "PlayState": [
+    "HScript.hx"
+   ],
+   "Paths": [
+    "HScript.hx"
+   ],
+   "Conductor": [
+    "HScript.hx"
+   ],
+   "ClientPrefs": [
+    "HScript.hx"
+   ],
+   "Achievements": [
+    "HScript.hx"
+   ],
+   "Character": [
+    "HScript.hx"
+   ],
+   "Alphabet": [
+    "HScript.hx"
+   ],
+   "Note": [
+    "HScript.hx"
+   ],
+   "CustomSubstate": [
+    "HScript.hx"
+   ],
+   "FlxRuntimeShader": [
+    "HScript.hx"
+   ],
+   "ShaderFilter": [
+    "HScript.hx"
+   ],
+   "StringTools": [
+    "HScript.hx"
+   ],
+   "FlxAnimate": [
+    "HScript.hx"
+   ],
+   "setVar": [
+    "HScript.hx"
+   ],
+   "getVar": [
+    "HScript.hx"
+   ],
+   "removeVar": [
+    "HScript.hx"
+   ],
+   "debugPrint": [
+    "HScript.hx"
+   ],
+   "getModSetting": [
+    "HScript.hx"
+   ],
+   "keyboardJustPressed": [
+    "HScript.hx"
+   ],
+   "keyboardPressed": [
+    "HScript.hx"
+   ],
+   "keyboardReleased": [
+    "HScript.hx"
+   ],
+   "anyGamepadJustPressed": [
+    "HScript.hx"
+   ],
+   "anyGamepadPressed": [
+    "HScript.hx"
+   ],
+   "anyGamepadReleased": [
+    "HScript.hx"
+   ],
+   "gamepadAnalogX": [
+    "HScript.hx"
+   ],
+   "gamepadAnalogY": [
+    "HScript.hx"
+   ],
+   "gamepadJustPressed": [
+    "HScript.hx"
+   ],
+   "gamepadPressed": [
+    "HScript.hx"
+   ],
+   "gamepadReleased": [
+    "HScript.hx"
+   ],
+   "keyJustPressed": [
+    "HScript.hx"
+   ],
+   "keyPressed": [
+    "HScript.hx"
+   ],
+   "keyReleased": [
+    "HScript.hx"
+   ],
+   "createGlobalCallback": [
+    "HScript.hx"
+   ],
+   "createCallback": [
+    "HScript.hx"
+   ],
+   "addHaxeLibrary": [
+    "HScript.hx"
+   ],
+   "parentLua": [
+    "HScript.hx"
+   ],
+   "this": [
+    "HScript.hx"
+   ],
+   "game": [
+    "HScript.hx"
+   ],
+   "customSubstate": [
+    "HScript.hx"
+   ],
+   "customSubstateName": [
+    "HScript.hx"
+   ],
+   "add": [
+    "HScript.hx"
+   ],
+   "insert": [
+    "HScript.hx"
+   ],
+   "remove": [
+    "HScript.hx"
+   ],
+   "addBehindGF": [
+    "HScript.hx"
+   ],
+   "addBehindDad": [
+    "HScript.hx"
+   ],
+   "addBehindBF": [
+    "HScript.hx"
+   ]
+  }
+ },
+ "104": {
+  "fns": {
+   "getAchievementScore": [
+    "Achievements.hx"
+   ],
+   "setAchievementScore": [
+    "Achievements.hx"
+   ],
+   "addAchievementScore": [
+    "Achievements.hx"
+   ],
+   "unlockAchievement": [
+    "Achievements.hx"
+   ],
+   "isAchievementUnlocked": [
+    "Achievements.hx"
+   ],
+   "achievementExists": [
+    "Achievements.hx"
+   ],
+   "changeDiscordPresence": [
+    "Discord.hx"
+   ],
+   "changeDiscordClientID": [
+    "Discord.hx"
+   ],
+   "getTranslationPhrase": [
+    "Language.hx"
+   ],
+   "getFileTranslation": [
+    "Language.hx"
+   ],
+   "openCustomSubstate": [
+    "CustomSubstate.hx"
+   ],
+   "closeCustomSubstate": [
+    "CustomSubstate.hx"
+   ],
+   "insertToCustomSubstate": [
+    "CustomSubstate.hx"
+   ],
+   "addAnimationByIndicesLoop": [
+    "DeprecatedFunctions.hx"
+   ],
+   "objectPlayAnimation": [
+    "DeprecatedFunctions.hx"
+   ],
+   "characterPlayAnim": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpriteMakeGraphic": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpriteAddAnimationByPrefix": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpriteAddAnimationByIndices": [
+    "DeprecatedFunctions.hx"
+   ],
+   "luaSpritePlayAnimation": [
+    "DeprecatedFunctions.hx"
+   ],
+   "setLuaSpriteCamera": [
+    "DeprecatedFunctions.hx"
+   ],
+   "setLuaSpriteScrollFactor": [
+    "DeprecatedFunctions.hx"
+   ],
+   "scaleLuaSprite": [
+    "DeprecatedFunctions.hx"
+   ],
+   "getPropertyLuaSprite": [
+    "DeprecatedFunctions.hx"
+   ],
+   "setPropertyLuaSprite": [
+    "DeprecatedFunctions.hx"
+   ],
+   "musicFadeIn": [
+    "DeprecatedFunctions.hx"
+   ],
+   "musicFadeOut": [
+    "DeprecatedFunctions.hx"
+   ],
+   "updateHitboxFromGroup": [
+    "DeprecatedFunctions.hx"
+   ],
+   "keyboardJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyboardPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyboardReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "anyGamepadJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "anyGamepadPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "anyGamepadReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadAnalogX": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadAnalogY": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "gamepadReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "keyJustPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyPressed": [
+    "ExtraFunctions.hx"
+   ],
+   "keyReleased": [
+    "ExtraFunctions.hx"
+   ],
+   "initSaveData": [
+    "ExtraFunctions.hx"
+   ],
+   "flushSaveData": [
+    "ExtraFunctions.hx"
+   ],
+   "getDataFromSave": [
+    "ExtraFunctions.hx"
+   ],
+   "setDataFromSave": [
+    "ExtraFunctions.hx"
+   ],
+   "eraseSaveData": [
+    "ExtraFunctions.hx"
+   ],
+   "checkFileExists": [
+    "ExtraFunctions.hx"
+   ],
+   "saveFile": [
+    "ExtraFunctions.hx"
+   ],
+   "deleteFile": [
+    "ExtraFunctions.hx"
+   ],
+   "getTextFromFile": [
+    "ExtraFunctions.hx"
+   ],
+   "directoryFileList": [
+    "ExtraFunctions.hx"
+   ],
+   "stringStartsWith": [
+    "ExtraFunctions.hx"
+   ],
+   "stringEndsWith": [
+    "ExtraFunctions.hx"
+   ],
+   "stringSplit": [
+    "ExtraFunctions.hx"
+   ],
+   "stringTrim": [
+    "ExtraFunctions.hx"
+   ],
+   "getRandomInt": [
+    "ExtraFunctions.hx"
+   ],
+   "getRandomFloat": [
+    "ExtraFunctions.hx"
+   ],
+   "getRandomBool": [
+    "ExtraFunctions.hx"
+   ],
+   "makeFlxAnimateSprite": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "loadAnimateAtlas": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "addAnimationBySymbol": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "addAnimationBySymbolIndices": [
+    "FlxAnimateFunctions.hx"
+   ],
+   "getRunningScripts": [
+    "FunkinLua.hx"
+   ],
+   "setOnScripts": [
+    "FunkinLua.hx"
+   ],
+   "setOnHScript": [
+    "FunkinLua.hx"
+   ],
+   "setOnLuas": [
+    "FunkinLua.hx"
+   ],
+   "callOnScripts": [
+    "FunkinLua.hx"
+   ],
+   "callOnLuas": [
+    "FunkinLua.hx"
+   ],
+   "callOnHScript": [
+    "FunkinLua.hx"
+   ],
+   "callScript": [
+    "FunkinLua.hx"
+   ],
+   "isRunning": [
+    "FunkinLua.hx"
+   ],
+   "setVar": [
+    "FunkinLua.hx"
+   ],
+   "getVar": [
+    "FunkinLua.hx"
+   ],
+   "addLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "addHScript": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "removeHScript": [
+    "FunkinLua.hx"
+   ],
+   "loadSong": [
+    "FunkinLua.hx"
+   ],
+   "loadGraphic": [
+    "FunkinLua.hx"
+   ],
+   "loadFrames": [
+    "FunkinLua.hx"
+   ],
+   "loadMultipleFrames": [
+    "FunkinLua.hx"
+   ],
+   "getObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "setObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "startTween": [
+    "FunkinLua.hx"
+   ],
+   "doTweenX": [
+    "FunkinLua.hx"
+   ],
+   "doTweenY": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "doTweenZoom": [
+    "FunkinLua.hx"
+   ],
+   "doTweenColor": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenX": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenY": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenDirection": [
+    "FunkinLua.hx"
+   ],
+   "mouseClicked": [
+    "FunkinLua.hx"
+   ],
+   "mousePressed": [
+    "FunkinLua.hx"
+   ],
+   "mouseReleased": [
+    "FunkinLua.hx"
+   ],
+   "cancelTween": [
+    "FunkinLua.hx"
+   ],
+   "runTimer": [
+    "FunkinLua.hx"
+   ],
+   "cancelTimer": [
+    "FunkinLua.hx"
+   ],
+   "addScore": [
+    "FunkinLua.hx"
+   ],
+   "addMisses": [
+    "FunkinLua.hx"
+   ],
+   "addHits": [
+    "FunkinLua.hx"
+   ],
+   "setScore": [
+    "FunkinLua.hx"
+   ],
+   "setMisses": [
+    "FunkinLua.hx"
+   ],
+   "setHits": [
+    "FunkinLua.hx"
+   ],
+   "setHealth": [
+    "FunkinLua.hx"
+   ],
+   "addHealth": [
+    "FunkinLua.hx"
+   ],
+   "getHealth": [
+    "FunkinLua.hx"
+   ],
+   "FlxColor": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromName": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromString": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromHex": [
+    "FunkinLua.hx"
+   ],
+   "addCharacterToList": [
+    "FunkinLua.hx"
+   ],
+   "precacheImage": [
+    "FunkinLua.hx"
+   ],
+   "precacheSound": [
+    "FunkinLua.hx"
+   ],
+   "precacheMusic": [
+    "FunkinLua.hx"
+   ],
+   "triggerEvent": [
+    "FunkinLua.hx"
+   ],
+   "startCountdown": [
+    "FunkinLua.hx"
+   ],
+   "endSong": [
+    "FunkinLua.hx"
+   ],
+   "restartSong": [
+    "FunkinLua.hx"
+   ],
+   "exitSong": [
+    "FunkinLua.hx"
+   ],
+   "getSongPosition": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "cameraSetTarget": [
+    "FunkinLua.hx"
+   ],
+   "setCameraScroll": [
+    "FunkinLua.hx"
+   ],
+   "setCameraFollowPoint": [
+    "FunkinLua.hx"
+   ],
+   "addCameraScroll": [
+    "FunkinLua.hx"
+   ],
+   "addCameraFollowPoint": [
+    "FunkinLua.hx"
+   ],
+   "getCameraScrollX": [
+    "FunkinLua.hx"
+   ],
+   "getCameraScrollY": [
+    "FunkinLua.hx"
+   ],
+   "getCameraFollowX": [
+    "FunkinLua.hx"
+   ],
+   "getCameraFollowY": [
+    "FunkinLua.hx"
+   ],
+   "cameraShake": [
+    "FunkinLua.hx"
+   ],
+   "cameraFlash": [
+    "FunkinLua.hx"
+   ],
+   "cameraFade": [
+    "FunkinLua.hx"
+   ],
+   "setRatingPercent": [
+    "FunkinLua.hx"
+   ],
+   "setRatingName": [
+    "FunkinLua.hx"
+   ],
+   "setRatingFC": [
+    "FunkinLua.hx"
+   ],
+   "updateScoreText": [
+    "FunkinLua.hx"
+   ],
+   "getMouseX": [
+    "FunkinLua.hx"
+   ],
+   "getMouseY": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionX": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionY": [
+    "FunkinLua.hx"
+   ],
+   "characterDance": [
+    "FunkinLua.hx"
+   ],
+   "makeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeAnimatedLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeGraphic": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByPrefix": [
+    "FunkinLua.hx"
+   ],
+   "addAnimation": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByIndices": [
+    "FunkinLua.hx"
+   ],
+   "playAnim": [
+    "FunkinLua.hx"
+   ],
+   "addOffset": [
+    "FunkinLua.hx"
+   ],
+   "setScrollFactor": [
+    "FunkinLua.hx"
+   ],
+   "addLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "setGraphicSize": [
+    "FunkinLua.hx"
+   ],
+   "scaleObject": [
+    "FunkinLua.hx"
+   ],
+   "updateHitbox": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteExists": [
+    "FunkinLua.hx"
+   ],
+   "luaTextExists": [
+    "FunkinLua.hx"
+   ],
+   "luaSoundExists": [
+    "FunkinLua.hx"
+   ],
+   "setHealthBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setTimeBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setObjectCamera": [
+    "FunkinLua.hx"
+   ],
+   "setBlendMode": [
+    "FunkinLua.hx"
+   ],
+   "screenCenter": [
+    "FunkinLua.hx"
+   ],
+   "objectsOverlap": [
+    "FunkinLua.hx"
+   ],
+   "getPixelColor": [
+    "FunkinLua.hx"
+   ],
+   "startDialogue": [
+    "FunkinLua.hx"
+   ],
+   "startVideo": [
+    "FunkinLua.hx"
+   ],
+   "playMusic": [
+    "FunkinLua.hx"
+   ],
+   "playSound": [
+    "FunkinLua.hx"
+   ],
+   "stopSound": [
+    "FunkinLua.hx"
+   ],
+   "pauseSound": [
+    "FunkinLua.hx"
+   ],
+   "resumeSound": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeIn": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeOut": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeCancel": [
+    "FunkinLua.hx"
+   ],
+   "getSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "setSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "getSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "setSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "getSoundPitch": [
+    "FunkinLua.hx"
+   ],
+   "setSoundPitch": [
+    "FunkinLua.hx"
+   ],
+   "getModSetting": [
+    "FunkinLua.hx"
+   ],
+   "debugPrint": [
+    "FunkinLua.hx"
+   ],
+   "close": [
+    "FunkinLua.hx"
+   ],
+   "runHaxeCode": [
+    "HScript.hx"
+   ],
+   "runHaxeFunction": [
+    "HScript.hx"
+   ],
+   "addHaxeLibrary": [
+    "HScript.hx"
+   ],
+   "getProperty": [
+    "ReflectionFunctions.hx"
+   ],
+   "setProperty": [
+    "ReflectionFunctions.hx"
+   ],
+   "getPropertyFromClass": [
+    "ReflectionFunctions.hx"
+   ],
+   "setPropertyFromClass": [
+    "ReflectionFunctions.hx"
+   ],
+   "getPropertyFromGroup": [
+    "ReflectionFunctions.hx"
+   ],
+   "setPropertyFromGroup": [
+    "ReflectionFunctions.hx"
+   ],
+   "addToGroup": [
+    "ReflectionFunctions.hx"
+   ],
+   "removeFromGroup": [
+    "ReflectionFunctions.hx"
+   ],
+   "callMethod": [
+    "ReflectionFunctions.hx"
+   ],
+   "callMethodFromClass": [
+    "ReflectionFunctions.hx"
+   ],
+   "createInstance": [
+    "ReflectionFunctions.hx"
+   ],
+   "addInstance": [
+    "ReflectionFunctions.hx"
+   ],
+   "instanceArg": [
+    "ReflectionFunctions.hx"
+   ],
+   "initLuaShader": [
+    "ShaderFunctions.hx"
+   ],
+   "setSpriteShader": [
+    "ShaderFunctions.hx"
+   ],
+   "removeSpriteShader": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderBool": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderBoolArray": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderInt": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderIntArray": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderFloat": [
+    "ShaderFunctions.hx"
+   ],
+   "getShaderFloatArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderBool": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderBoolArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderInt": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderIntArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderFloat": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderFloatArray": [
+    "ShaderFunctions.hx"
+   ],
+   "setShaderSampler2D": [
+    "ShaderFunctions.hx"
+   ],
+   "makeLuaText": [
+    "TextFunctions.hx"
+   ],
+   "setTextString": [
+    "TextFunctions.hx"
+   ],
+   "setTextSize": [
+    "TextFunctions.hx"
+   ],
+   "setTextWidth": [
+    "TextFunctions.hx"
+   ],
+   "setTextHeight": [
+    "TextFunctions.hx"
+   ],
+   "setTextAutoSize": [
+    "TextFunctions.hx"
+   ],
+   "setTextBorder": [
+    "TextFunctions.hx"
+   ],
+   "setTextColor": [
+    "TextFunctions.hx"
+   ],
+   "setTextFont": [
+    "TextFunctions.hx"
+   ],
+   "setTextItalic": [
+    "TextFunctions.hx"
+   ],
+   "setTextAlignment": [
+    "TextFunctions.hx"
+   ],
+   "getTextString": [
+    "TextFunctions.hx"
+   ],
+   "getTextSize": [
+    "TextFunctions.hx"
+   ],
+   "getTextFont": [
+    "TextFunctions.hx"
+   ],
+   "getTextWidth": [
+    "TextFunctions.hx"
+   ],
+   "addLuaText": [
+    "TextFunctions.hx"
+   ],
+   "removeLuaText": [
+    "TextFunctions.hx"
+   ]
+  },
+  "vars": {
+   "language_name": [
+    "Language.hx"
+   ],
+   "gf": [
+    "StageData.hx"
+   ],
+   "dad": [
+    "StageData.hx"
+   ],
+   "boyfriend": [
+    "StageData.hx"
+   ],
+   "Function_StopLua": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_StopHScript": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_StopAll": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_Stop": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_Continue": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "luaDebugMode": [
+    "FunkinLua.hx"
+   ],
+   "luaDeprecatedWarnings": [
+    "FunkinLua.hx"
+   ],
+   "version": [
+    "FunkinLua.hx"
+   ],
+   "modFolder": [
+    "FunkinLua.hx"
+   ],
+   "curBpm": [
+    "FunkinLua.hx"
+   ],
+   "bpm": [
+    "FunkinLua.hx"
+   ],
+   "scrollSpeed": [
+    "FunkinLua.hx"
+   ],
+   "crochet": [
+    "FunkinLua.hx"
+   ],
+   "stepCrochet": [
+    "FunkinLua.hx"
+   ],
+   "songLength": [
+    "FunkinLua.hx"
+   ],
+   "songName": [
+    "FunkinLua.hx"
+   ],
+   "songPath": [
+    "FunkinLua.hx"
+   ],
+   "loadedSongName": [
+    "FunkinLua.hx"
+   ],
+   "loadedSongPath": [
+    "FunkinLua.hx"
+   ],
+   "chartPath": [
+    "FunkinLua.hx"
+   ],
+   "startedCountdown": [
+    "FunkinLua.hx"
+   ],
+   "curStage": [
+    "FunkinLua.hx"
+   ],
+   "isStoryMode": [
+    "FunkinLua.hx"
+   ],
+   "difficulty": [
+    "FunkinLua.hx"
+   ],
+   "difficultyName": [
+    "FunkinLua.hx"
+   ],
+   "difficultyPath": [
+    "FunkinLua.hx"
+   ],
+   "difficultyNameTranslation": [
+    "FunkinLua.hx"
+   ],
+   "weekRaw": [
+    "FunkinLua.hx"
+   ],
+   "week": [
+    "FunkinLua.hx"
+   ],
+   "seenCutscene": [
+    "FunkinLua.hx"
+   ],
+   "hasVocals": [
+    "FunkinLua.hx"
+   ],
+   "screenWidth": [
+    "FunkinLua.hx"
+   ],
+   "screenHeight": [
+    "FunkinLua.hx"
+   ],
+   "curSection": [
+    "FunkinLua.hx"
+   ],
+   "curBeat": [
+    "FunkinLua.hx"
+   ],
+   "curStep": [
+    "FunkinLua.hx"
+   ],
+   "curDecBeat": [
+    "FunkinLua.hx"
+   ],
+   "curDecStep": [
+    "FunkinLua.hx"
+   ],
+   "score": [
+    "FunkinLua.hx"
+   ],
+   "misses": [
+    "FunkinLua.hx"
+   ],
+   "hits": [
+    "FunkinLua.hx"
+   ],
+   "combo": [
+    "FunkinLua.hx"
+   ],
+   "deaths": [
+    "FunkinLua.hx"
+   ],
+   "rating": [
+    "FunkinLua.hx"
+   ],
+   "ratingName": [
+    "FunkinLua.hx"
+   ],
+   "ratingFC": [
+    "FunkinLua.hx"
+   ],
+   "totalPlayed": [
+    "FunkinLua.hx"
+   ],
+   "totalNotesHit": [
+    "FunkinLua.hx"
+   ],
+   "inGameOver": [
+    "FunkinLua.hx"
+   ],
+   "mustHitSection": [
+    "FunkinLua.hx"
+   ],
+   "altAnim": [
+    "FunkinLua.hx"
+   ],
+   "gfSection": [
+    "FunkinLua.hx"
+   ],
+   "healthGainMult": [
+    "FunkinLua.hx"
+   ],
+   "healthLossMult": [
+    "FunkinLua.hx"
+   ],
+   "playbackRate": [
+    "FunkinLua.hx"
+   ],
+   "guitarHeroSustains": [
+    "FunkinLua.hx"
+   ],
+   "instakillOnMiss": [
+    "FunkinLua.hx"
+   ],
+   "botPlay": [
+    "FunkinLua.hx"
+   ],
+   "practice": [
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumX": [
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumY": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumX": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumY": [
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendY": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentX": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentY": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendY": [
+    "FunkinLua.hx"
+   ],
+   "boyfriendName": [
+    "FunkinLua.hx"
+   ],
+   "dadName": [
+    "FunkinLua.hx"
+   ],
+   "gfName": [
+    "FunkinLua.hx"
+   ],
+   "downscroll": [
+    "FunkinLua.hx"
+   ],
+   "middlescroll": [
+    "FunkinLua.hx"
+   ],
+   "framerate": [
+    "FunkinLua.hx"
+   ],
+   "ghostTapping": [
+    "FunkinLua.hx"
+   ],
+   "hideHud": [
+    "FunkinLua.hx"
+   ],
+   "timeBarType": [
+    "FunkinLua.hx"
+   ],
+   "scoreZoom": [
+    "FunkinLua.hx"
+   ],
+   "cameraZoomOnBeat": [
+    "FunkinLua.hx"
+   ],
+   "flashingLights": [
+    "FunkinLua.hx"
+   ],
+   "noteOffset": [
+    "FunkinLua.hx"
+   ],
+   "healthBarAlpha": [
+    "FunkinLua.hx"
+   ],
+   "noResetButton": [
+    "FunkinLua.hx"
+   ],
+   "lowQuality": [
+    "FunkinLua.hx"
+   ],
+   "shadersEnabled": [
+    "FunkinLua.hx"
+   ],
+   "scriptName": [
+    "FunkinLua.hx"
+   ],
+   "currentModDirectory": [
+    "FunkinLua.hx"
+   ],
+   "noteSkin": [
+    "FunkinLua.hx"
+   ],
+   "noteSkinPostfix": [
+    "FunkinLua.hx"
+   ],
+   "splashSkin": [
+    "FunkinLua.hx"
+   ],
+   "splashSkinPostfix": [
+    "FunkinLua.hx"
+   ],
+   "splashAlpha": [
+    "FunkinLua.hx"
+   ],
+   "buildTarget": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Type": [
+    "HScript.hx"
+   ],
+   "File": [
+    "HScript.hx"
+   ],
+   "FileSystem": [
+    "HScript.hx"
+   ],
+   "FlxG": [
+    "HScript.hx"
+   ],
+   "FlxMath": [
+    "HScript.hx"
+   ],
+   "FlxSprite": [
+    "HScript.hx"
+   ],
+   "FlxText": [
+    "HScript.hx"
+   ],
+   "FlxCamera": [
+    "HScript.hx"
+   ],
+   "PsychCamera": [
+    "HScript.hx"
+   ],
+   "FlxTimer": [
+    "HScript.hx"
+   ],
+   "FlxTween": [
+    "HScript.hx"
+   ],
+   "FlxEase": [
+    "HScript.hx"
+   ],
+   "FlxColor": [
+    "HScript.hx"
+   ],
+   "Countdown": [
+    "HScript.hx"
+   ],
+   "PlayState": [
+    "HScript.hx"
+   ],
+   "Paths": [
+    "HScript.hx"
+   ],
+   "Conductor": [
+    "HScript.hx"
+   ],
+   "ClientPrefs": [
+    "HScript.hx"
+   ],
+   "Achievements": [
+    "HScript.hx"
+   ],
+   "Character": [
+    "HScript.hx"
+   ],
+   "Alphabet": [
+    "HScript.hx"
+   ],
+   "Note": [
+    "HScript.hx"
+   ],
+   "CustomSubstate": [
+    "HScript.hx"
+   ],
+   "FlxRuntimeShader": [
+    "HScript.hx"
+   ],
+   "ErrorHandledRuntimeShader": [
+    "HScript.hx"
+   ],
+   "ShaderFilter": [
+    "HScript.hx"
+   ],
+   "StringTools": [
+    "HScript.hx"
+   ],
+   "FlxAnimate": [
+    "HScript.hx"
+   ],
+   "setVar": [
+    "HScript.hx"
+   ],
+   "getVar": [
+    "HScript.hx"
+   ],
+   "removeVar": [
+    "HScript.hx"
+   ],
+   "debugPrint": [
+    "HScript.hx"
+   ],
+   "getModSetting": [
+    "HScript.hx"
+   ],
+   "keyboardJustPressed": [
+    "HScript.hx"
+   ],
+   "keyboardPressed": [
+    "HScript.hx"
+   ],
+   "keyboardReleased": [
+    "HScript.hx"
+   ],
+   "anyGamepadJustPressed": [
+    "HScript.hx"
+   ],
+   "anyGamepadPressed": [
+    "HScript.hx"
+   ],
+   "anyGamepadReleased": [
+    "HScript.hx"
+   ],
+   "gamepadAnalogX": [
+    "HScript.hx"
+   ],
+   "gamepadAnalogY": [
+    "HScript.hx"
+   ],
+   "gamepadJustPressed": [
+    "HScript.hx"
+   ],
+   "gamepadPressed": [
+    "HScript.hx"
+   ],
+   "gamepadReleased": [
+    "HScript.hx"
+   ],
+   "keyJustPressed": [
+    "HScript.hx"
+   ],
+   "keyPressed": [
+    "HScript.hx"
+   ],
+   "keyReleased": [
+    "HScript.hx"
+   ],
+   "createGlobalCallback": [
+    "HScript.hx"
+   ],
+   "createCallback": [
+    "HScript.hx"
+   ],
+   "addHaxeLibrary": [
+    "HScript.hx"
+   ],
+   "parentLua": [
+    "HScript.hx"
+   ],
+   "this": [
+    "HScript.hx"
+   ],
+   "game": [
+    "HScript.hx"
+   ],
+   "controls": [
+    "HScript.hx"
+   ],
+   "customSubstate": [
+    "HScript.hx"
+   ],
+   "customSubstateName": [
+    "HScript.hx"
+   ],
+   "getLoaded": [
+    "LoadingState.hx"
+   ],
+   "getLoadMax": [
+    "LoadingState.hx"
+   ],
+   "barBack": [
+    "LoadingState.hx"
+   ],
+   "bar": [
+    "LoadingState.hx"
+   ]
+  }
+ },
+ "seiun": {
+  "fns": {
+   "changePresence": [
+    "Discord.hx",
+    "FunkinLua.hx"
+   ],
+   "getProperty": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "setProperty": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "getPropertyFromGroup": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "setPropertyFromGroup": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "removeFromGroup": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "getColorFromHex": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "setGraphicSize": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "scaleObject": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "updateHitbox": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "openCustomSubstate": [
+    "FunkinLua.hx"
+   ],
+   "closeCustomSubstate": [
+    "FunkinLua.hx"
+   ],
+   "insertToCustomSubstate": [
+    "FunkinLua.hx"
+   ],
+   "switchToModState": [
+    "FunkinLua.hx"
+   ],
+   "openModSubState": [
+    "FunkinLua.hx"
+   ],
+   "closeModSubState": [
+    "FunkinLua.hx"
+   ],
+   "getStateName": [
+    "FunkinLua.hx"
+   ],
+   "getSubStateName": [
+    "FunkinLua.hx"
+   ],
+   "switchToState": [
+    "FunkinLua.hx"
+   ],
+   "initLuaShader": [
+    "FunkinLua.hx"
+   ],
+   "setSpriteShader": [
+    "FunkinLua.hx"
+   ],
+   "removeSpriteShader": [
+    "FunkinLua.hx"
+   ],
+   "getShaderBool": [
+    "FunkinLua.hx"
+   ],
+   "getShaderBoolArray": [
+    "FunkinLua.hx"
+   ],
+   "getShaderInt": [
+    "FunkinLua.hx"
+   ],
+   "getShaderIntArray": [
+    "FunkinLua.hx"
+   ],
+   "getShaderFloat": [
+    "FunkinLua.hx"
+   ],
+   "getShaderFloatArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderBool": [
+    "FunkinLua.hx"
+   ],
+   "setShaderBoolArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderInt": [
+    "FunkinLua.hx"
+   ],
+   "setShaderIntArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderFloat": [
+    "FunkinLua.hx"
+   ],
+   "setShaderFloatArray": [
+    "FunkinLua.hx"
+   ],
+   "setShaderSampler2D": [
+    "FunkinLua.hx"
+   ],
+   "getRunningScripts": [
+    "FunkinLua.hx"
+   ],
+   "getMania": [
+    "FunkinLua.hx"
+   ],
+   "setNoteTexture": [
+    "FunkinLua.hx"
+   ],
+   "setNoteCharAnim": [
+    "FunkinLua.hx"
+   ],
+   "setNoteColor": [
+    "FunkinLua.hx"
+   ],
+   "setMania": [
+    "FunkinLua.hx"
+   ],
+   "changeMania": [
+    "FunkinLua.hx"
+   ],
+   "callOnScripts": [
+    "FunkinLua.hx"
+   ],
+   "callScript": [
+    "FunkinLua.hx"
+   ],
+   "getGlobalFromScript": [
+    "FunkinLua.hx"
+   ],
+   "setGlobalFromScript": [
+    "FunkinLua.hx"
+   ],
+   "getGlobals": [
+    "FunkinLua.hx"
+   ],
+   "isRunning": [
+    "FunkinLua.hx"
+   ],
+   "addLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaScript": [
+    "FunkinLua.hx"
+   ],
+   "addHScript": [
+    "FunkinLua.hx"
+   ],
+   "removeHScript": [
+    "FunkinLua.hx"
+   ],
+   "runHaxeCode": [
+    "FunkinLua.hx"
+   ],
+   "runHaxeFunction": [
+    "FunkinLua.hx"
+   ],
+   "setHaxeVar": [
+    "FunkinLua.hx"
+   ],
+   "getHaxeVar": [
+    "FunkinLua.hx"
+   ],
+   "addHaxeLibrary": [
+    "FunkinLua.hx"
+   ],
+   "loadSong": [
+    "FunkinLua.hx"
+   ],
+   "loadLanguage": [
+    "FunkinLua.hx"
+   ],
+   "getLanguage": [
+    "FunkinLua.hx"
+   ],
+   "loadGraphic": [
+    "FunkinLua.hx"
+   ],
+   "loadFrames": [
+    "FunkinLua.hx"
+   ],
+   "loadMultipleFrames": [
+    "FunkinLua.hx"
+   ],
+   "makeFlxAnimateSprite": [
+    "FunkinLua.hx"
+   ],
+   "loadAnimateAtlas": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationBySymbol": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationBySymbolIndices": [
+    "FunkinLua.hx"
+   ],
+   "addToGroup": [
+    "FunkinLua.hx"
+   ],
+   "callMethod": [
+    "FunkinLua.hx"
+   ],
+   "callMethodFromClass": [
+    "FunkinLua.hx"
+   ],
+   "createInstance": [
+    "FunkinLua.hx"
+   ],
+   "addInstance": [
+    "FunkinLua.hx"
+   ],
+   "instanceArg": [
+    "FunkinLua.hx"
+   ],
+   "getPropertyFromClass": [
+    "FunkinLua.hx"
+   ],
+   "setPropertyFromClass": [
+    "FunkinLua.hx"
+   ],
+   "getObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "setObjectOrder": [
+    "FunkinLua.hx"
+   ],
+   "doTweenX": [
+    "FunkinLua.hx"
+   ],
+   "doTweenY": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "doTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "doTweenZoom": [
+    "FunkinLua.hx"
+   ],
+   "doTweenColor": [
+    "FunkinLua.hx"
+   ],
+   "startTween": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenX": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenY": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAngle": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenDirection": [
+    "FunkinLua.hx"
+   ],
+   "mouseClicked": [
+    "FunkinLua.hx"
+   ],
+   "mousePressed": [
+    "FunkinLua.hx"
+   ],
+   "mouseReleased": [
+    "FunkinLua.hx"
+   ],
+   "noteTweenAlpha": [
+    "FunkinLua.hx"
+   ],
+   "cancelTween": [
+    "FunkinLua.hx"
+   ],
+   "runTimer": [
+    "FunkinLua.hx"
+   ],
+   "cancelTimer": [
+    "FunkinLua.hx"
+   ],
+   "getPropertyAdvanced": [
+    "FunkinLua.hx"
+   ],
+   "setPropertyAdvanced": [
+    "FunkinLua.hx"
+   ],
+   "addScore": [
+    "FunkinLua.hx"
+   ],
+   "addMisses": [
+    "FunkinLua.hx"
+   ],
+   "addHits": [
+    "FunkinLua.hx"
+   ],
+   "setScore": [
+    "FunkinLua.hx"
+   ],
+   "setMisses": [
+    "FunkinLua.hx"
+   ],
+   "setHits": [
+    "FunkinLua.hx"
+   ],
+   "getScore": [
+    "FunkinLua.hx"
+   ],
+   "getMisses": [
+    "FunkinLua.hx"
+   ],
+   "getHits": [
+    "FunkinLua.hx"
+   ],
+   "setHealth": [
+    "FunkinLua.hx"
+   ],
+   "addHealth": [
+    "FunkinLua.hx"
+   ],
+   "getHealth": [
+    "FunkinLua.hx"
+   ],
+   "FlxColor": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromName": [
+    "FunkinLua.hx"
+   ],
+   "getColorFromString": [
+    "FunkinLua.hx"
+   ],
+   "keyboardJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyboardPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyboardReleased": [
+    "FunkinLua.hx"
+   ],
+   "anyGamepadJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "anyGamepadPressed": [
+    "FunkinLua.hx"
+   ],
+   "anyGamepadReleased": [
+    "FunkinLua.hx"
+   ],
+   "gamepadAnalogX": [
+    "FunkinLua.hx"
+   ],
+   "gamepadAnalogY": [
+    "FunkinLua.hx"
+   ],
+   "gamepadJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "gamepadPressed": [
+    "FunkinLua.hx"
+   ],
+   "gamepadReleased": [
+    "FunkinLua.hx"
+   ],
+   "keyJustPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyPressed": [
+    "FunkinLua.hx"
+   ],
+   "keyReleased": [
+    "FunkinLua.hx"
+   ],
+   "getModSetting": [
+    "FunkinLua.hx"
+   ],
+   "setOnScripts": [
+    "FunkinLua.hx"
+   ],
+   "setOnHScript": [
+    "FunkinLua.hx"
+   ],
+   "setOnLuas": [
+    "FunkinLua.hx"
+   ],
+   "callOnLuas": [
+    "FunkinLua.hx"
+   ],
+   "callOnHScript": [
+    "FunkinLua.hx"
+   ],
+   "setVar": [
+    "FunkinLua.hx"
+   ],
+   "getVar": [
+    "FunkinLua.hx"
+   ],
+   "removeVar": [
+    "FunkinLua.hx"
+   ],
+   "addCharacterToList": [
+    "FunkinLua.hx"
+   ],
+   "precacheImage": [
+    "FunkinLua.hx"
+   ],
+   "precacheSound": [
+    "FunkinLua.hx"
+   ],
+   "precacheMusic": [
+    "FunkinLua.hx"
+   ],
+   "triggerEvent": [
+    "FunkinLua.hx"
+   ],
+   "startCountdown": [
+    "FunkinLua.hx"
+   ],
+   "endSong": [
+    "FunkinLua.hx"
+   ],
+   "restartSong": [
+    "FunkinLua.hx"
+   ],
+   "exitSong": [
+    "FunkinLua.hx"
+   ],
+   "getSongPosition": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterX": [
+    "FunkinLua.hx"
+   ],
+   "getCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "setCharacterY": [
+    "FunkinLua.hx"
+   ],
+   "cameraSetTarget": [
+    "FunkinLua.hx"
+   ],
+   "setCameraScroll": [
+    "FunkinLua.hx"
+   ],
+   "setCameraFollowPoint": [
+    "FunkinLua.hx"
+   ],
+   "addCameraScroll": [
+    "FunkinLua.hx"
+   ],
+   "addCameraFollowPoint": [
+    "FunkinLua.hx"
+   ],
+   "getCameraScrollX": [
+    "FunkinLua.hx"
+   ],
+   "getCameraScrollY": [
+    "FunkinLua.hx"
+   ],
+   "getCameraFollowX": [
+    "FunkinLua.hx"
+   ],
+   "getCameraFollowY": [
+    "FunkinLua.hx"
+   ],
+   "cameraShake": [
+    "FunkinLua.hx"
+   ],
+   "cameraFlash": [
+    "FunkinLua.hx"
+   ],
+   "cameraFade": [
+    "FunkinLua.hx"
+   ],
+   "setRatingPercent": [
+    "FunkinLua.hx"
+   ],
+   "setRatingName": [
+    "FunkinLua.hx"
+   ],
+   "setRatingFC": [
+    "FunkinLua.hx"
+   ],
+   "updateScoreText": [
+    "FunkinLua.hx"
+   ],
+   "getMouseX": [
+    "FunkinLua.hx"
+   ],
+   "getMouseY": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointX": [
+    "FunkinLua.hx"
+   ],
+   "getGraphicMidpointY": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionX": [
+    "FunkinLua.hx"
+   ],
+   "getScreenPositionY": [
+    "FunkinLua.hx"
+   ],
+   "characterDance": [
+    "FunkinLua.hx"
+   ],
+   "makeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeAnimatedLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "makeGraphic": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByPrefix": [
+    "FunkinLua.hx"
+   ],
+   "addAnimation": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByIndices": [
+    "FunkinLua.hx"
+   ],
+   "addAnimationByIndicesLoop": [
+    "FunkinLua.hx"
+   ],
+   "playAnim": [
+    "FunkinLua.hx"
+   ],
+   "addOffset": [
+    "FunkinLua.hx"
+   ],
+   "setScrollFactor": [
+    "FunkinLua.hx"
+   ],
+   "addLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "updateHitboxFromGroup": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteExists": [
+    "FunkinLua.hx"
+   ],
+   "luaTextExists": [
+    "FunkinLua.hx"
+   ],
+   "luaSoundExists": [
+    "FunkinLua.hx"
+   ],
+   "setHealthBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setTimeBarColors": [
+    "FunkinLua.hx"
+   ],
+   "setObjectCamera": [
+    "FunkinLua.hx"
+   ],
+   "setBlendMode": [
+    "FunkinLua.hx"
+   ],
+   "screenCenter": [
+    "FunkinLua.hx"
+   ],
+   "objectsOverlap": [
+    "FunkinLua.hx"
+   ],
+   "getPixelColor": [
+    "FunkinLua.hx"
+   ],
+   "getRandomInt": [
+    "FunkinLua.hx"
+   ],
+   "getRandomFloat": [
+    "FunkinLua.hx"
+   ],
+   "getRandomBool": [
+    "FunkinLua.hx"
+   ],
+   "startDialogue": [
+    "FunkinLua.hx"
+   ],
+   "startVideo": [
+    "FunkinLua.hx"
+   ],
+   "playMusic": [
+    "FunkinLua.hx"
+   ],
+   "playSound": [
+    "FunkinLua.hx"
+   ],
+   "stopSound": [
+    "FunkinLua.hx"
+   ],
+   "pauseSound": [
+    "FunkinLua.hx"
+   ],
+   "resumeSound": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeIn": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeOut": [
+    "FunkinLua.hx"
+   ],
+   "soundFadeCancel": [
+    "FunkinLua.hx"
+   ],
+   "getSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "setSoundVolume": [
+    "FunkinLua.hx"
+   ],
+   "getSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "setSoundTime": [
+    "FunkinLua.hx"
+   ],
+   "getSoundPitch": [
+    "FunkinLua.hx"
+   ],
+   "setSoundPitch": [
+    "FunkinLua.hx"
+   ],
+   "debugPrint": [
+    "FunkinLua.hx"
+   ],
+   "close": [
+    "FunkinLua.hx"
+   ],
+   "makeLuaText": [
+    "FunkinLua.hx"
+   ],
+   "setTextString": [
+    "FunkinLua.hx"
+   ],
+   "setTextSize": [
+    "FunkinLua.hx"
+   ],
+   "setTextWidth": [
+    "FunkinLua.hx"
+   ],
+   "setTextHeight": [
+    "FunkinLua.hx"
+   ],
+   "setTextBorder": [
+    "FunkinLua.hx"
+   ],
+   "setTextColor": [
+    "FunkinLua.hx"
+   ],
+   "setTextFont": [
+    "FunkinLua.hx"
+   ],
+   "setTextItalic": [
+    "FunkinLua.hx"
+   ],
+   "setTextAlignment": [
+    "FunkinLua.hx"
+   ],
+   "setTextAutoSize": [
+    "FunkinLua.hx"
+   ],
+   "getTextString": [
+    "FunkinLua.hx"
+   ],
+   "getTextSize": [
+    "FunkinLua.hx"
+   ],
+   "getTextFont": [
+    "FunkinLua.hx"
+   ],
+   "getTextWidth": [
+    "FunkinLua.hx"
+   ],
+   "addLuaText": [
+    "FunkinLua.hx"
+   ],
+   "removeLuaText": [
+    "FunkinLua.hx"
+   ],
+   "initSaveData": [
+    "FunkinLua.hx"
+   ],
+   "flushSaveData": [
+    "FunkinLua.hx"
+   ],
+   "getDataFromSave": [
+    "FunkinLua.hx"
+   ],
+   "setDataFromSave": [
+    "FunkinLua.hx"
+   ],
+   "eraseSaveData": [
+    "FunkinLua.hx"
+   ],
+   "checkFileExists": [
+    "FunkinLua.hx"
+   ],
+   "saveFile": [
+    "FunkinLua.hx"
+   ],
+   "deleteFile": [
+    "FunkinLua.hx"
+   ],
+   "getTextFromFile": [
+    "FunkinLua.hx"
+   ],
+   "objectPlayAnimation": [
+    "FunkinLua.hx"
+   ],
+   "characterPlayAnim": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteMakeGraphic": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteAddAnimationByPrefix": [
+    "FunkinLua.hx"
+   ],
+   "luaSpriteAddAnimationByIndices": [
+    "FunkinLua.hx"
+   ],
+   "luaSpritePlayAnimation": [
+    "FunkinLua.hx"
+   ],
+   "setLuaSpriteCamera": [
+    "FunkinLua.hx"
+   ],
+   "setLuaSpriteScrollFactor": [
+    "FunkinLua.hx"
+   ],
+   "scaleLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "getPropertyLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "setPropertyLuaSprite": [
+    "FunkinLua.hx"
+   ],
+   "musicFadeIn": [
+    "FunkinLua.hx"
+   ],
+   "musicFadeOut": [
+    "FunkinLua.hx"
+   ],
+   "stringStartsWith": [
+    "FunkinLua.hx"
+   ],
+   "stringEndsWith": [
+    "FunkinLua.hx"
+   ],
+   "stringSplit": [
+    "FunkinLua.hx"
+   ],
+   "stringTrim": [
+    "FunkinLua.hx"
+   ],
+   "directoryFileList": [
+    "FunkinLua.hx"
+   ],
+   "setModWindowIcon": [
+    "FunkinLua.hx"
+   ]
+  },
+  "vars": {
+   "volume_mute": [
+    "ClientPrefs.hx"
+   ],
+   "volume_up": [
+    "ClientPrefs.hx"
+   ],
+   "volume_down": [
+    "ClientPrefs.hx"
+   ],
+   "Function_Stop": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "Function_Continue": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "inChartEditor": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "curBpm": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "bpm": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "scrollSpeed": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "crochet": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "stepCrochet": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "songLength": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "songName": [
+    "EditorLua.hx",
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "screenWidth": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "screenHeight": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumX": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultPlayerStrumY": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumX": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentStrumY": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "downscroll": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "middlescroll": [
+    "EditorLua.hx",
+    "FunkinLua.hx"
+   ],
+   "optionVariable": [
+    "OptionLoader.hx"
+   ],
+   "optionValue": [
+    "OptionLoader.hx"
+   ],
+   "buildTarget": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "FlxObject": [
+    "HScript.hx"
+   ],
+   "FlxBasic": [
+    "HScript.hx"
+   ],
+   "FlxAxes": [
+    "HScript.hx"
+   ],
+   "FlxPoint": [
+    "HScript.hx"
+   ],
+   "FlxButton": [
+    "HScript.hx"
+   ],
+   "FlxBar": [
+    "HScript.hx"
+   ],
+   "FlxRect": [
+    "HScript.hx"
+   ],
+   "FlxRandom": [
+    "HScript.hx"
+   ],
+   "FlxTextBorderStyle": [
+    "HScript.hx"
+   ],
+   "Application": [
+    "HScript.hx"
+   ],
+   "Assets": [
+    "HScript.hx"
+   ],
+   "CoolUtil": [
+    "HScript.hx"
+   ],
+   "WeekData": [
+    "HScript.hx"
+   ],
+   "Language": [
+    "HScript.hx"
+   ],
+   "LoadingState": [
+    "HScript.hx"
+   ],
+   "Highscore": [
+    "HScript.hx"
+   ],
+   "ClientPrefs": [
+    "HScript.hx"
+   ],
+   "ModConfig": [
+    "HScript.hx"
+   ],
+   "getMania": [
+    "HScript.hx"
+   ],
+   "setMania": [
+    "HScript.hx"
+   ],
+   "changeMania": [
+    "HScript.hx"
+   ],
+   "setNoteTexture": [
+    "HScript.hx"
+   ],
+   "setNoteCharAnim": [
+    "HScript.hx"
+   ],
+   "setNoteColor": [
+    "HScript.hx"
+   ],
+   "setModWindowIcon": [
+    "HScript.hx"
+   ],
+   "X": [
+    "HScript.hx"
+   ],
+   "Y": [
+    "HScript.hx"
+   ],
+   "XY": [
+    "HScript.hx"
+   ],
+   "LEFT": [
+    "HScript.hx"
+   ],
+   "CENTER": [
+    "HScript.hx"
+   ],
+   "RIGHT": [
+    "HScript.hx"
+   ],
+   "OUTLINE": [
+    "HScript.hx"
+   ],
+   "OUTLINE_FAST": [
+    "HScript.hx"
+   ],
+   "SHADOW": [
+    "HScript.hx"
+   ],
+   "NONE": [
+    "HScript.hx"
+   ],
+   "IntMap": [
+    "HScript.hx"
+   ],
+   "StringMap": [
+    "HScript.hx"
+   ],
+   "ObjectMap": [
+    "HScript.hx"
+   ],
+   "EnumValueMap": [
+    "HScript.hx"
+   ],
+   "HaxeList": [
+    "HScript.hx"
+   ],
+   "GenericStack": [
+    "HScript.hx"
+   ],
+   "SortedList": [
+    "HScript.hx"
+   ],
+   "Bytes": [
+    "HScript.hx"
+   ],
+   "Input": [
+    "HScript.hx"
+   ],
+   "Output": [
+    "HScript.hx"
+   ],
+   "HaxePath": [
+    "HScript.hx"
+   ],
+   "Eof": [
+    "HScript.hx"
+   ],
+   "Base64": [
+    "HScript.hx"
+   ],
+   "Md5": [
+    "HScript.hx"
+   ],
+   "Sha1": [
+    "HScript.hx"
+   ],
+   "Sha256": [
+    "HScript.hx"
+   ],
+   "Adler32": [
+    "HScript.hx"
+   ],
+   "CrC32": [
+    "HScript.hx"
+   ],
+   "File": [
+    "HScript.hx"
+   ],
+   "FileSystem": [
+    "HScript.hx"
+   ],
+   "FileInput": [
+    "HScript.hx"
+   ],
+   "FileOutput": [
+    "HScript.hx"
+   ],
+   "Process": [
+    "HScript.hx"
+   ],
+   "Matrix": [
+    "HScript.hx"
+   ],
+   "Point": [
+    "HScript.hx"
+   ],
+   "Rectangle": [
+    "HScript.hx"
+   ],
+   "ColorTransform": [
+    "HScript.hx"
+   ],
+   "Transform": [
+    "HScript.hx"
+   ],
+   "DisplayObject": [
+    "HScript.hx"
+   ],
+   "DisplayObjectContainer": [
+    "HScript.hx"
+   ],
+   "Sprite": [
+    "HScript.hx"
+   ],
+   "Stage": [
+    "HScript.hx"
+   ],
+   "Bitmap": [
+    "HScript.hx"
+   ],
+   "BitmapData": [
+    "HScript.hx"
+   ],
+   "Graphics": [
+    "HScript.hx"
+   ],
+   "MovieClip": [
+    "HScript.hx"
+   ],
+   "Shader": [
+    "HScript.hx"
+   ],
+   "ShaderParameter": [
+    "HScript.hx"
+   ],
+   "MouseEvent": [
+    "HScript.hx"
+   ],
+   "KeyboardEvent": [
+    "HScript.hx"
+   ],
+   "TouchEvent": [
+    "HScript.hx"
+   ],
+   "FocusEvent": [
+    "HScript.hx"
+   ],
+   "IOErrorEvent": [
+    "HScript.hx"
+   ],
+   "SecurityErrorEvent": [
+    "HScript.hx"
+   ],
+   "ProgressEvent": [
+    "HScript.hx"
+   ],
+   "HTTPStatusEvent": [
+    "HScript.hx"
+   ],
+   "DataEvent": [
+    "HScript.hx"
+   ],
+   "SampleDataEvent": [
+    "HScript.hx"
+   ],
+   "ShaderInput": [
+    "HScript.hx"
+   ],
+   "FPS": [
+    "HScript.hx"
+   ],
+   "OldFPS": [
+    "HScript.hx"
+   ],
+   "fpsVar": [
+    "HScript.hx"
+   ],
+   "oldFpsVar": [
+    "HScript.hx"
+   ],
+   "useOldFPS": [
+    "HScript.hx"
+   ],
+   "setOldFPS": [
+    "HScript.hx"
+   ],
+   "setFpsOverride": [
+    "HScript.hx"
+   ],
+   "fpsGlitch": [
+    "HScript.hx"
+   ],
+   "loadModTextFile": [
+    "HScript.hx"
+   ],
+   "parseTextConfig": [
+    "HScript.hx"
+   ],
+   "getFpsStyle": [
+    "HScript.hx"
+   ],
+   "OldPauseSubState": [
+    "HScript.hx"
+   ],
+   "useOldPause": [
+    "HScript.hx"
+   ],
+   "setOldPause": [
+    "HScript.hx"
+   ],
+   "resetOldPause": [
+    "HScript.hx"
+   ],
+   "language": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "customSubstate": [
+    "HScript.hx"
+   ],
+   "customSubstateName": [
+    "HScript.hx"
+   ],
+   "android": [
+    "HScript.hx"
+   ],
+   "ios": [
+    "HScript.hx"
+   ],
+   "mac": [
+    "HScript.hx"
+   ],
+   "linux": [
+    "HScript.hx"
+   ],
+   "windows": [
+    "HScript.hx"
+   ],
+   "web": [
+    "HScript.hx"
+   ],
+   "html5": [
+    "HScript.hx"
+   ],
+   "desktop": [
+    "HScript.hx"
+   ],
+   "mobile": [
+    "HScript.hx"
+   ],
+   "switch": [
+    "HScript.hx"
+   ],
+   "sys": [
+    "HScript.hx"
+   ],
+   "this": [
+    "HScript.hx"
+   ],
+   "parentLua": [
+    "HScript.hx"
+   ],
+   "controls": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "setVar": [
+    "HScript.hx"
+   ],
+   "getVar": [
+    "HScript.hx"
+   ],
+   "removeVar": [
+    "HScript.hx"
+   ],
+   "createGlobalCallback": [
+    "HScript.hx"
+   ],
+   "createCallback": [
+    "HScript.hx"
+   ],
+   "MP4Handler": [
+    "HScript.hx"
+   ],
+   "MP4Sprite": [
+    "HScript.hx"
+   ],
+   "VideoHandler": [
+    "HScript.hx"
+   ],
+   "VideoSprite": [
+    "HScript.hx"
+   ],
+   "FlxVideo": [
+    "HScript.hx"
+   ],
+   "FlxVideoSprite": [
+    "HScript.hx"
+   ],
+   "importScript": [
+    "HScript.hx"
+   ],
+   "state": [
+    "HScript.hx"
+   ],
+   "getState": [
+    "HScript.hx"
+   ],
+   "runLuaCode": [
+    "HScript.hx"
+   ],
+   "FunkinLua": [
+    "HScript.hx"
+   ],
+   "LuaUtils": [
+    "HScript.hx"
+   ],
+   "LuaApi": [
+    "HScript.hx"
+   ],
+   "overrideFunction": [
+    "HScript.hx"
+   ],
+   "renameFunction": [
+    "HScript.hx"
+   ],
+   "restoreFunction": [
+    "HScript.hx"
+   ],
+   "getFunction": [
+    "HScript.hx"
+   ],
+   "functionNames": [
+    "HScript.hx"
+   ],
+   "callLuaFunction": [
+    "HScript.hx"
+   ],
+   "setLuaVariable": [
+    "HScript.hx"
+   ],
+   "getLuaVariable": [
+    "HScript.hx"
+   ],
+   "renameLuaFunction": [
+    "HScript.hx"
+   ],
+   "addLuaFunction": [
+    "HScript.hx"
+   ],
+   "overrideLuaFunction": [
+    "HScript.hx"
+   ],
+   "restoreLuaFunction": [
+    "HScript.hx"
+   ],
+   "removeLuaFunction": [
+    "HScript.hx"
+   ],
+   "luaFunctionExists": [
+    "HScript.hx"
+   ],
+   "keyJustPressed": [
+    "HScript.hx"
+   ],
+   "keyPressed": [
+    "HScript.hx"
+   ],
+   "keyReleased": [
+    "HScript.hx"
+   ],
+   "keyboardJustPressed": [
+    "HScript.hx"
+   ],
+   "keyboardPressed": [
+    "HScript.hx"
+   ],
+   "keyboardReleased": [
+    "HScript.hx"
+   ],
+   "anyGamepadJustPressed": [
+    "HScript.hx"
+   ],
+   "anyGamepadPressed": [
+    "HScript.hx"
+   ],
+   "anyGamepadReleased": [
+    "HScript.hx"
+   ],
+   "gamepadAnalogX": [
+    "HScript.hx"
+   ],
+   "gamepadAnalogY": [
+    "HScript.hx"
+   ],
+   "gamepadJustPressed": [
+    "HScript.hx"
+   ],
+   "gamepadPressed": [
+    "HScript.hx"
+   ],
+   "gamepadReleased": [
+    "HScript.hx"
+   ],
+   "game": [
+    "HScript.hx"
+   ],
+   "songPath": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "startedCountdown": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "curStage": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "compatibility_mode": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "compatEngine": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "isStoryMode": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "difficulty": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "difficultyName": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "difficultyPath": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "weekRaw": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "week": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "seenCutscene": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "healthGainMult": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "healthLossMult": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "playbackRate": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "instakillOnMiss": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "botPlay": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "practice": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "luattf": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "addBehindGF": [
+    "HScript.hx"
+   ],
+   "addBehindDad": [
+    "HScript.hx"
+   ],
+   "addBehindBF": [
+    "HScript.hx"
+   ],
+   "luaDebugMode": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "luaDeprecatedWarnings": [
+    "FunkinLua.hx",
+    "HScript.hx"
+   ],
+   "Function_StopHScript": [
+    "FunkinLua.hx"
+   ],
+   "Function_StopAll": [
+    "FunkinLua.hx"
+   ],
+   "Function_StopLua": [
+    "FunkinLua.hx"
+   ],
+   "luaVersion": [
+    "FunkinLua.hx"
+   ],
+   "hscriptVersion": [
+    "FunkinLua.hx"
+   ],
+   "score": [
+    "FunkinLua.hx"
+   ],
+   "misses": [
+    "FunkinLua.hx"
+   ],
+   "hits": [
+    "FunkinLua.hx"
+   ],
+   "rating": [
+    "FunkinLua.hx"
+   ],
+   "ratingName": [
+    "FunkinLua.hx"
+   ],
+   "ratingFC": [
+    "FunkinLua.hx"
+   ],
+   "inGameOver": [
+    "FunkinLua.hx"
+   ],
+   "mustHitSection": [
+    "FunkinLua.hx"
+   ],
+   "altAnim": [
+    "FunkinLua.hx"
+   ],
+   "gfSection": [
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultBoyfriendY": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentX": [
+    "FunkinLua.hx"
+   ],
+   "defaultOpponentY": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendX": [
+    "FunkinLua.hx"
+   ],
+   "defaultGirlfriendY": [
+    "FunkinLua.hx"
+   ],
+   "boyfriendName": [
+    "FunkinLua.hx"
+   ],
+   "dadName": [
+    "FunkinLua.hx"
+   ],
+   "gfName": [
+    "FunkinLua.hx"
+   ],
+   "hasVocals": [
+    "FunkinLua.hx"
+   ],
+   "curSection": [
+    "FunkinLua.hx"
+   ],
+   "combo": [
+    "FunkinLua.hx"
+   ],
+   "deaths": [
+    "FunkinLua.hx"
+   ],
+   "totalPlayed": [
+    "FunkinLua.hx"
+   ],
+   "totalNotesHit": [
+    "FunkinLua.hx"
+   ],
+   "loadedSongName": [
+    "FunkinLua.hx"
+   ],
+   "loadedSongPath": [
+    "FunkinLua.hx"
+   ],
+   "chartPath": [
+    "FunkinLua.hx"
+   ],
+   "difficultyNameTranslation": [
+    "FunkinLua.hx"
+   ],
+   "cameraX": [
+    "FunkinLua.hx"
+   ],
+   "cameraY": [
+    "FunkinLua.hx"
+   ],
+   "curBeat": [
+    "FunkinLua.hx"
+   ],
+   "curStep": [
+    "FunkinLua.hx"
+   ],
+   "curDecBeat": [
+    "FunkinLua.hx"
+   ],
+   "curDecStep": [
+    "FunkinLua.hx"
+   ],
+   "version": [
+    "FunkinLua.hx"
+   ],
+   "framerate": [
+    "FunkinLua.hx"
+   ],
+   "ghostTapping": [
+    "FunkinLua.hx"
+   ],
+   "hideHud": [
+    "FunkinLua.hx"
+   ],
+   "timeBarType": [
+    "FunkinLua.hx"
+   ],
+   "scoreZoom": [
+    "FunkinLua.hx"
+   ],
+   "cameraZoomOnBeat": [
+    "FunkinLua.hx"
+   ],
+   "flashingLights": [
+    "FunkinLua.hx"
+   ],
+   "noteOffset": [
+    "FunkinLua.hx"
+   ],
+   "healthBarAlpha": [
+    "FunkinLua.hx"
+   ],
+   "noResetButton": [
+    "FunkinLua.hx"
+   ],
+   "lowQuality": [
+    "FunkinLua.hx"
+   ],
+   "shadersEnabled": [
+    "FunkinLua.hx"
+   ],
+   "scriptName": [
+    "FunkinLua.hx"
+   ],
+   "currentModDirectory": [
+    "FunkinLua.hx"
+   ],
+   "modFolder": [
+    "FunkinLua.hx"
+   ],
+   "guitarHeroSustains": [
+    "FunkinLua.hx"
+   ],
+   "noteSkin": [
+    "FunkinLua.hx"
+   ],
+   "splashSkin": [
+    "FunkinLua.hx"
+   ],
+   "splashAlpha": [
+    "FunkinLua.hx"
+   ],
+   "noteSkinPostfix": [
+    "FunkinLua.hx"
+   ],
+   "splashSkinPostfix": [
+    "FunkinLua.hx"
+   ],
+   "hitsound": [
+    "PlayState.hx"
+   ],
+   "missnote1": [
+    "PlayState.hx"
+   ],
+   "missnote2": [
+    "PlayState.hx"
+   ],
+   "missnote3": [
+    "PlayState.hx"
+   ],
+   "alphabet": [
+    "PlayState.hx"
+   ],
+   "dialogue": [
+    "PlayState.hx"
+   ],
+   "dialogueClose": [
+    "PlayState.hx"
+   ],
+   "wellWellWell": [
+    "PlayState.hx"
+   ],
+   "killYou": [
+    "PlayState.hx"
+   ],
+   "bfBeep": [
+    "PlayState.hx"
+   ],
+   "tankSong2": [
+    "PlayState.hx"
+   ],
+   "stressCutscene": [
+    "PlayState.hx"
+   ],
+   "default": [
+    "PlayState.hx"
+   ],
+   "pixel": [
+    "PlayState.hx"
+   ]
+  }
+ }
+}
