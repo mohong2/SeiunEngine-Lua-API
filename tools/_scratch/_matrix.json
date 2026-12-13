@@ -15,7 +15,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -24,7 +24,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -217,6 +217,15 @@
    }
   },
   {
+   "name": "addWiggleEffect",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "anyGamepadJustPressed",
    "versions": {
     "063": true,
@@ -357,7 +366,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -366,7 +375,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -532,6 +541,24 @@
    }
   },
   {
+   "name": "doesLuaSpriteExist",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "doesLuaTextExist",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "endSong",
    "versions": {
     "063": true,
@@ -564,6 +591,15 @@
     "063": true,
     "073": true,
     "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "fpsGlitch",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
     "seiun": true
    }
   },
@@ -618,7 +654,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -717,7 +753,16 @@
     "063": false,
     "073": false,
     "104": true,
-    "seiun": false
+    "seiun": true
+   }
+  },
+  {
+   "name": "getFpsStyle",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
    }
   },
   {
@@ -735,7 +780,7 @@
     "063": true,
     "073": true,
     "104": false,
-    "seiun": true
+    "seiun": false
    }
   },
   {
@@ -874,6 +919,51 @@
    }
   },
   {
+   "name": "getPlayer",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPlayerAccuracy",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPlayerRating",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPlayerSelf",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getPlayerSelfSID",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "getProperty",
    "versions": {
     "063": true,
@@ -888,7 +978,7 @@
     "063": true,
     "073": false,
     "104": false,
-    "seiun": true
+    "seiun": false
    }
   },
   {
@@ -942,6 +1032,15 @@
     "063": true,
     "073": true,
     "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getRoomState",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
     "seiun": true
    }
   },
@@ -1072,7 +1171,70 @@
    }
   },
   {
+   "name": "getStateDiff",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getStateFolder",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getStateIsPrivate",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getStateIsStarted",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getStateModDir",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getStateModURL",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "getStateName",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "getStateSong",
    "versions": {
     "063": false,
     "073": false,
@@ -1140,7 +1302,7 @@
     "063": false,
     "073": false,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -1149,6 +1311,15 @@
     "063": false,
     "073": true,
     "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "hasRoomPerms",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
     "seiun": true
    }
   },
@@ -1194,7 +1365,34 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
+   }
+  },
+  {
+   "name": "isAnarchyMode",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "isRoomConnected",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "isRoomOwner",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
    }
   },
   {
@@ -1203,6 +1401,15 @@
     "063": true,
     "073": true,
     "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "isSwapSides",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
     "seiun": true
    }
   },
@@ -1261,6 +1468,24 @@
    }
   },
   {
+   "name": "listPlayers",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "listPlayersBySide",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "loadAnimateAtlas",
    "versions": {
     "063": false,
@@ -1289,6 +1514,15 @@
   },
   {
    "name": "loadLanguage",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "loadModTextFile",
    "versions": {
     "063": false,
     "073": false,
@@ -1549,6 +1783,15 @@
    }
   },
   {
+   "name": "parseTextConfig",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "pauseSound",
    "versions": {
     "063": true,
@@ -1581,6 +1824,15 @@
     "063": true,
     "073": true,
     "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "playsAsBF",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
     "seiun": true
    }
   },
@@ -1675,6 +1927,24 @@
    }
   },
   {
+   "name": "removeWiggleEffect",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "resetOldPause",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "restartSong",
    "versions": {
     "063": true,
@@ -1756,12 +2026,39 @@
    }
   },
   {
+   "name": "send",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "sendMessage",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "sendMessageTo",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "setAchievementScore",
    "versions": {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -1815,6 +2112,15 @@
     "063": true,
     "073": true,
     "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setFpsOverride",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
     "seiun": true
    }
   },
@@ -1963,6 +2269,24 @@
    }
   },
   {
+   "name": "setOldFPS",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "setOldPause",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "setOnHScript",
    "versions": {
     "063": false,
@@ -2004,7 +2328,7 @@
     "063": true,
     "073": false,
     "104": false,
-    "seiun": true
+    "seiun": false
    }
   },
   {
@@ -2427,7 +2751,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -4046,6 +4370,15 @@
    }
   },
   {
+   "name": "onCustomMessage",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "onCustomSubstateCreate",
    "versions": {
     "063": false,
@@ -4123,7 +4456,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -4177,7 +4510,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   },
   {
@@ -4195,7 +4528,61 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
+   }
+  },
+  {
+   "name": "onMessageCharPlay",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onMessageEndSong",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onMessageNoteHit",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onMessageNoteMiss",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onMessageStartSong",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onMessageStrumPlay",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
    }
   },
   {
@@ -4226,11 +4613,47 @@
    }
   },
   {
+   "name": "onPlayerBotplay",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onPlayerNoteHold",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onPlayerPing",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "onRecalculateRating",
    "versions": {
     "063": true,
     "073": true,
     "104": true,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onRecalculateRatingPlayer",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
     "seiun": true
    }
   },
@@ -4352,6 +4775,24 @@
    }
   },
   {
+   "name": "onUpdateScorePlayer",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
+   "name": "onUpdateScoreTeam",
+   "versions": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   }
+  },
+  {
    "name": "opponentNoteHit",
    "versions": {
     "063": true,
@@ -4384,7 +4825,7 @@
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    }
   }
  ]

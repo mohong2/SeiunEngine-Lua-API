@@ -1,5 +1,5 @@
 window.API_DATA = {
- "generated": "2026-08-10",
+ "generated": "2026-12-13",
  "engine": "SeiunEngine",
  "versions": {
   "063": "Psych 0.6.3",
@@ -119,6 +119,11 @@ window.API_DATA = {
    "zh": "Seiun 扩展"
   },
   {
+   "id": "online",
+   "en": "Online",
+   "zh": "在线多人"
+  },
+  {
    "id": "discord",
    "en": "Discord",
    "zh": "Discord"
@@ -180,7 +185,7 @@ window.API_DATA = {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Checks whether an achievement exists.",
@@ -204,7 +209,7 @@ window.API_DATA = {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Adds to an achievement's score.",
@@ -1138,6 +1143,21 @@ window.API_DATA = {
    "cat": "reflection"
   },
   {
+   "name": "addWiggleEffect",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Attaches a WiggleEffect shader to a Lua sprite or animated sprite, keyed by its tag. Returns false when no sprite has that tag.",
+    "zh": "给指定 tag 的 Lua 精灵或动画精灵挂上 WiggleEffect 着色器。没有该 tag 的精灵时返回 false。"
+   },
+   "sig": "addWiggleEffect(tag:String, ?spd:Float = 2.25, ?freq:Float = 5, ?amp:Float = 0.1, ?type:String = 'FLAG'):Bool",
+   "cat": "seiun"
+  },
+  {
    "name": "anyGamepadJustPressed",
    "v": {
     "063": true,
@@ -1756,7 +1776,7 @@ window.API_DATA = {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Changes Discord Rich Presence's Application ID, necessary to change the \"Psych Engine\" Logo from the RPC.",
@@ -1795,7 +1815,7 @@ window.API_DATA = {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Updates the Discord rich presence.",
@@ -2517,6 +2537,36 @@ window.API_DATA = {
    "cat": "tween"
   },
   {
+   "name": "doesLuaSpriteExist",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "SeiunEngine alias of luaSpriteExists(): whether a Lua sprite with this tag exists.",
+    "zh": "luaSpriteExists() 的 SeiunEngine 别名：该 tag 的 Lua 精灵是否存在。"
+   },
+   "sig": "doesLuaSpriteExist(tag:String):Bool",
+   "cat": "seiun"
+  },
+  {
+   "name": "doesLuaTextExist",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "SeiunEngine alias of luaTextExists(): whether a Lua text with this tag exists.",
+    "zh": "luaTextExists() 的 SeiunEngine 别名：该 tag 的 Lua 文本是否存在。"
+   },
+   "sig": "doesLuaTextExist(tag:String):Bool",
+   "cat": "seiun"
+  },
+  {
    "name": "endSong",
    "v": {
     "063": true,
@@ -2627,6 +2677,21 @@ window.API_DATA = {
     "zh": "Flushes (Saves) the Save Data, recommended to call this on \"function onDestroy\" in your Lua Script to avoid any changes from being lost."
    },
    "cat": "savedata"
+  },
+  {
+   "name": "fpsGlitch",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Shows text on the old FPS counter for duration seconds, then restores the normal reading.",
+    "zh": "在旧版 FPS 计数器上显示指定文字，持续 duration 秒后恢复正常显示。"
+   },
+   "sig": "fpsGlitch(text:String, color:Int, duration:Float):Void",
+   "cat": "seiun"
   },
   {
    "name": "gamepadAnalogX",
@@ -2841,7 +2906,7 @@ window.API_DATA = {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Returns an achievement's score.",
@@ -3154,7 +3219,7 @@ window.API_DATA = {
     "063": false,
     "073": false,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Returns a translated asset path.",
@@ -3184,6 +3249,21 @@ window.API_DATA = {
     "zh": "Returns the translation key for assets path."
    },
    "cat": "translations"
+  },
+  {
+   "name": "getFpsStyle",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns \"old\" or \"new\" for the FPS counter style currently in use.",
+    "zh": "返回当前 FPS 计数器样式：\"old\" 或 \"new\"。"
+   },
+   "sig": "getFpsStyle():String",
+   "cat": "seiun"
   },
   {
    "name": "getGlobalFromScript",
@@ -3603,6 +3683,81 @@ window.API_DATA = {
    "cat": "reflection"
   },
   {
+   "name": "getPlayer",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns a player's entry in the room state by session id.",
+    "zh": "按会话 ID 返回某玩家在房间状态中的条目。"
+   },
+   "sig": "getPlayer(playerSID:String):Dynamic",
+   "cat": "online"
+  },
+  {
+   "name": "getPlayerAccuracy",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns a player's accuracy as a percentage.",
+    "zh": "返回某玩家的准确率（百分比）。"
+   },
+   "sig": "getPlayerAccuracy(playerSID:String):Float",
+   "cat": "online"
+  },
+  {
+   "name": "getPlayerRating",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns a player's rating letter (for example \"S\").",
+    "zh": "返回某玩家的评级字母（例如 \"S\"）。"
+   },
+   "sig": "getPlayerRating(playerSID:String):String",
+   "cat": "online"
+  },
+  {
+   "name": "getPlayerSelf",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns the local player's entry in the room state.",
+    "zh": "返回本地玩家在房间状态中的条目。"
+   },
+   "sig": "getPlayerSelf():Dynamic",
+   "cat": "online"
+  },
+  {
+   "name": "getPlayerSelfSID",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns the local player's session id.",
+    "zh": "返回本地玩家的会话 ID。"
+   },
+   "sig": "getPlayerSelfSID():String",
+   "cat": "online"
+  },
+  {
    "name": "getProperty",
    "v": {
     "063": true,
@@ -3914,6 +4069,21 @@ window.API_DATA = {
     "zh": "Randomizer that returns an integer value."
    },
    "cat": "uncategorized"
+  },
+  {
+   "name": "getRoomState",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns the live room state: players, song, folder, diff, modDir, modURL, isPrivate, isStarted and anarchyMode. Prefer this over the deprecated getState* getters.",
+    "zh": "返回当前房间状态对象：players、song、folder、diff、modDir、modURL、isPrivate、isStarted、anarchyMode。优先用它代替已弃用的 getState* 系列。"
+   },
+   "sig": "getRoomState():Dynamic",
+   "cat": "online"
   },
   {
    "name": "getRunningScripts",
@@ -4351,6 +4521,96 @@ window.API_DATA = {
    "cat": "sound"
   },
   {
+   "name": "getStateDiff",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Deprecated: the room's difficulty. Use getRoomState().diff.",
+    "zh": "已弃用：房间的难度。请用 getRoomState().diff。"
+   },
+   "sig": "getStateDiff():String",
+   "cat": "online"
+  },
+  {
+   "name": "getStateFolder",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Deprecated: the room's song folder. Use getRoomState().folder.",
+    "zh": "已弃用：房间的歌曲文件夹。请用 getRoomState().folder。"
+   },
+   "sig": "getStateFolder():String",
+   "cat": "online"
+  },
+  {
+   "name": "getStateIsPrivate",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Deprecated: whether the room is private. Use getRoomState().isPrivate.",
+    "zh": "已弃用：房间是否为私有。请用 getRoomState().isPrivate。"
+   },
+   "sig": "getStateIsPrivate():Bool",
+   "cat": "online"
+  },
+  {
+   "name": "getStateIsStarted",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Deprecated: whether the room has started. Use getRoomState().isStarted.",
+    "zh": "已弃用：房间是否已开始。请用 getRoomState().isStarted。"
+   },
+   "sig": "getStateIsStarted():Bool",
+   "cat": "online"
+  },
+  {
+   "name": "getStateModDir",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Deprecated: the room's mod directory. Use getRoomState().modDir.",
+    "zh": "已弃用：房间的模组目录。请用 getRoomState().modDir。"
+   },
+   "sig": "getStateModDir():String",
+   "cat": "online"
+  },
+  {
+   "name": "getStateModURL",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Deprecated: the room's mod download URL. Use getRoomState().modURL.",
+    "zh": "已弃用：房间的模组下载地址。请用 getRoomState().modURL。"
+   },
+   "sig": "getStateModURL():String",
+   "cat": "online"
+  },
+  {
    "name": "getStateName",
    "v": {
     "063": false,
@@ -4364,6 +4624,21 @@ window.API_DATA = {
    },
    "sig": "getStateName():String",
    "cat": "substate"
+  },
+  {
+   "name": "getStateSong",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Deprecated: the room's song name. Use getRoomState().song.",
+    "zh": "已弃用：房间的歌曲名。请用 getRoomState().song。"
+   },
+   "sig": "getStateSong():String",
+   "cat": "online"
   },
   {
    "name": "getSubStateName",
@@ -4544,7 +4819,7 @@ window.API_DATA = {
     "063": false,
     "073": false,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Returns a translated phrase by key.",
@@ -4625,6 +4900,21 @@ window.API_DATA = {
     "zh": "Returns the named stored variable."
    },
    "cat": "script"
+  },
+  {
+   "name": "hasRoomPerms",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Whether the local player may change room settings (owner or granted permission).",
+    "zh": "本地玩家是否有权修改房间设置（房主或被授予权限）。"
+   },
+   "sig": "hasRoomPerms():Bool",
+   "cat": "online"
   },
   {
    "name": "initLuaShader",
@@ -4794,7 +5084,7 @@ window.API_DATA = {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Checks whether an achievement is unlocked.",
@@ -4815,6 +5105,51 @@ window.API_DATA = {
     "zh": "Checks if achievement is unlocked and returns true/false for it. Returns null and throws an error if achievement doesn't exist."
    },
    "cat": "achievements"
+  },
+  {
+   "name": "isAnarchyMode",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Whether the room runs in anarchy mode (players act without host authority).",
+    "zh": "房间是否处于无政府模式（玩家不受房主权威约束）。"
+   },
+   "sig": "isAnarchyMode():Bool",
+   "cat": "online"
+  },
+  {
+   "name": "isRoomConnected",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Whether the client is currently connected to a room.",
+    "zh": "客户端当前是否已连上房间。"
+   },
+   "sig": "isRoomConnected():Bool",
+   "cat": "online"
+  },
+  {
+   "name": "isRoomOwner",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Whether the local player owns the room.",
+    "zh": "本地玩家是否为房主。"
+   },
+   "sig": "isRoomOwner():Bool",
+   "cat": "online"
   },
   {
    "name": "isRunning",
@@ -4866,6 +5201,21 @@ window.API_DATA = {
     "zh": "Checks if a specific Lua Script/HScript is running."
    },
    "cat": "script"
+  },
+  {
+   "name": "isSwapSides",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "The inverse of playsAsBF(): true when the local player is on the opponent side.",
+    "zh": "playsAsBF() 的反面：本地玩家在对手侧时为 true。"
+   },
+   "sig": "isSwapSides():Bool",
+   "cat": "online"
   },
   {
    "name": "keyJustPressed",
@@ -5068,6 +5418,36 @@ window.API_DATA = {
    "cat": "input"
   },
   {
+   "name": "listPlayers",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns the session id of every player in the room.",
+    "zh": "返回房间里所有玩家的会话 ID。"
+   },
+   "sig": "listPlayers():Array<String>",
+   "cat": "online"
+  },
+  {
+   "name": "listPlayersBySide",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Returns the session ids of the players on one side: true = BF side, false = opponent side.",
+    "zh": "返回某一侧玩家的会话 ID：true = BF 侧，false = 对手侧。"
+   },
+   "sig": "listPlayersBySide(isBf:Bool):Array<String>",
+   "cat": "online"
+  },
+  {
    "name": "loadAnimateAtlas",
    "v": {
     "063": false,
@@ -5234,6 +5614,21 @@ window.API_DATA = {
    },
    "sig": "loadLanguage(?lang:String):Dynamic",
    "cat": "translations"
+  },
+  {
+   "name": "loadModTextFile",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Reads a text file through the mod search path (current mod first, then global mods) and returns its contents, or null when not found.",
+    "zh": "沿模组搜索路径读取文本文件（先当前模组，再全局模组），返回内容；找不到时返回 null。"
+   },
+   "sig": "loadModTextFile(path:String):String",
+   "cat": "file"
   },
   {
    "name": "loadMultipleFrames",
@@ -6239,6 +6634,21 @@ window.API_DATA = {
    "cat": "substate"
   },
   {
+   "name": "parseTextConfig",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Parses key=value text into a map. Blank lines and lines starting with # are skipped; an optional prefix is prepended to every key.",
+    "zh": "把 key=value 文本解析成映射表。空行和以 # 开头的行会跳过；可给所有键加统一前缀。"
+   },
+   "sig": "parseTextConfig(content:String, ?prefix:String = null):Dynamic",
+   "cat": "file"
+  },
+  {
    "name": "pauseSound",
    "v": {
     "063": true,
@@ -6390,6 +6800,21 @@ window.API_DATA = {
     "zh": "Plays a sound, set a Tag to be able to use any functions on it. Calls function \"onSoundFinished(tag)\" when it finishes if \"tag\" isn't null. Returns the Sound's formatted Tag if tag isn't null, otherwise returns null."
    },
    "cat": "sound"
+  },
+  {
+   "name": "playsAsBF",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Whether the local player is playing the BF (right) side.",
+    "zh": "本地玩家是否在打 BF（右侧）。"
+   },
+   "sig": "playsAsBF():Bool",
+   "cat": "online"
   },
   {
    "name": "precacheImage",
@@ -6766,6 +7191,36 @@ window.API_DATA = {
    "cat": "script"
   },
   {
+   "name": "removeWiggleEffect",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Removes the wiggle shader from a tagged sprite and forgets the tag.",
+    "zh": "移除该 tag 精灵上的抖动着色器并注销这个 tag。"
+   },
+   "sig": "removeWiggleEffect(tag:String):Bool",
+   "cat": "seiun"
+  },
+  {
+   "name": "resetOldPause",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Drops the script override and goes back to the pause-menu setting from ClientPrefs.",
+    "zh": "取消脚本覆盖，恢复 ClientPrefs 里的暂停菜单设置。"
+   },
+   "sig": "resetOldPause():Void",
+   "cat": "seiun"
+  },
+  {
    "name": "restartSong",
    "v": {
     "063": true,
@@ -7097,12 +7552,57 @@ window.API_DATA = {
    "cat": "reflection"
   },
   {
+   "name": "send",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Legacy broadcast helper: sends a custom message carrying a title and a message. Kept for old scripts; use sendMessage instead.",
+    "zh": "旧版广播助手：发送带标题和正文的自定义消息。为兼容老脚本保留，建议改用 sendMessage。"
+   },
+   "sig": "send(message:String, title:String):Void",
+   "cat": "online"
+  },
+  {
+   "name": "sendMessage",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Broadcasts a custom message to every player; it arrives in their onCustomMessage(type, message).",
+    "zh": "向所有玩家广播自定义消息，对方在 onCustomMessage(type, message) 里收到。"
+   },
+   "sig": "sendMessage(type:String, message:Dynamic):Void",
+   "cat": "online"
+  },
+  {
+   "name": "sendMessageTo",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Sends a custom message to one player by session id.",
+    "zh": "按会话 ID 向单个玩家发送自定义消息。"
+   },
+   "sig": "sendMessageTo(toSID:String, type:String, message:Dynamic):Void",
+   "cat": "online"
+  },
+  {
    "name": "setAchievementScore",
    "v": {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Sets an achievement's score.",
@@ -7367,6 +7867,21 @@ window.API_DATA = {
     "zh": "Sets a field data to the Save file specified."
    },
    "cat": "savedata"
+  },
+  {
+   "name": "setFpsOverride",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Pins the old FPS counter to fixed text and colour; call with no arguments to clear the pin.",
+    "zh": "把旧版 FPS 计数器固定显示成指定文字和颜色；不带参数调用可解除固定。"
+   },
+   "sig": "setFpsOverride(?text:String = null, ?color:Int = null):Void",
+   "cat": "seiun"
   },
   {
    "name": "setGlobalFromScript",
@@ -7761,6 +8276,36 @@ window.API_DATA = {
     }
    ],
    "cat": "reflection"
+  },
+  {
+   "name": "setOldFPS",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Switches the FPS counter to the old (0.6.3-style) one, or back.",
+    "zh": "切换 FPS 计数器到旧版（0.6.3 风格）或切回新版。"
+   },
+   "sig": "setOldFPS(useOld:Bool):Void",
+   "cat": "seiun"
+  },
+  {
+   "name": "setOldPause",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Switches the pause menu to the old (0.6.3-style) one, or back.",
+    "zh": "切换暂停菜单到旧版（0.6.3 风格）或切回新版。"
+   },
+   "sig": "setOldPause(useOld:Bool):Void",
+   "cat": "seiun"
   },
   {
    "name": "setOnHScript",
@@ -9829,7 +10374,7 @@ window.API_DATA = {
     "063": false,
     "073": true,
     "104": true,
-    "seiun": false
+    "seiun": true
    },
    "d": {
     "en": "Unlocks an achievement.",
@@ -13498,6 +14043,19 @@ window.API_DATA = {
    }
   },
   {
+   "name": "onCustomMessage",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when another player broadcasts a custom message (sendMessage). Args: type, message.",
+    "zh": "其他玩家广播自定义消息（sendMessage）时执行。参数：type、message。"
+   }
+  },
+  {
    "name": "onCustomSubstateCreate",
    "v": {
     "063": false,
@@ -13719,6 +14277,84 @@ window.API_DATA = {
    }
   },
   {
+   "name": "onMessageCharPlay",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player broadcasts a character animation message. Args: sid, message.",
+    "zh": "某玩家广播角色动画消息时执行。参数：sid、message。"
+   }
+  },
+  {
+   "name": "onMessageEndSong",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when the host's end-song message arrives. Return Function_Stop to ignore it.",
+    "zh": "收到房主的结束歌曲消息时执行，返回 Function_Stop 可忽略。"
+   }
+  },
+  {
+   "name": "onMessageNoteHit",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player broadcasts a note-hit message. Args: sid, message.",
+    "zh": "某玩家广播击中音符消息时执行。参数：sid、message。"
+   }
+  },
+  {
+   "name": "onMessageNoteMiss",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player broadcasts a note-miss message. Args: sid, message.",
+    "zh": "某玩家广播漏掉音符消息时执行。参数：sid、message。"
+   }
+  },
+  {
+   "name": "onMessageStartSong",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when the host's start-song message arrives. Return Function_Stop to ignore it.",
+    "zh": "收到房主的开始歌曲消息时执行，返回 Function_Stop 可忽略。"
+   }
+  },
+  {
+   "name": "onMessageStrumPlay",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player broadcasts a strum animation message. Args: sid, message.",
+    "zh": "某玩家广播轨道动画消息时执行。参数：sid、message。"
+   }
+  },
+  {
    "name": "onMoveCamera",
    "v": {
     "063": true,
@@ -13758,6 +14394,45 @@ window.API_DATA = {
    }
   },
   {
+   "name": "onPlayerBotplay",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player toggles botplay. Args: sid, value.",
+    "zh": "某玩家切换自动游玩（botplay）时执行。参数：sid、value。"
+   }
+  },
+  {
+   "name": "onPlayerNoteHold",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player's note-hold state changes. Args: sid, value.",
+    "zh": "某玩家的长按（hold）状态变化时执行。参数：sid、value。"
+   }
+  },
+  {
+   "name": "onPlayerPing",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player's ping is updated. Args: sid, ping.",
+    "zh": "某玩家的延迟（ping）更新时执行。参数：sid、ping。"
+   }
+  },
+  {
    "name": "onRecalculateRating",
    "v": {
     "063": true,
@@ -13768,6 +14443,19 @@ window.API_DATA = {
    "d": {
     "en": "Runs when the rating is recalculated.",
     "zh": "重新计算评级时执行。"
+   }
+  },
+  {
+   "name": "onRecalculateRatingPlayer",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs before a player's rating is recalculated; return a value to override the result. Args: sid.",
+    "zh": "重新计算某玩家评级前执行，返回值可覆盖结果。参数：sid。"
    }
   },
   {
@@ -13937,6 +14625,32 @@ window.API_DATA = {
    "d": {
     "en": "Runs when the score text is updated.",
     "zh": "分数文本刷新后执行。"
+   }
+  },
+  {
+   "name": "onUpdateScorePlayer",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a player's score is updated. Args: sid, miss.",
+    "zh": "某玩家分数刷新时执行。参数：sid、miss。"
+   }
+  },
+  {
+   "name": "onUpdateScoreTeam",
+   "v": {
+    "063": false,
+    "073": false,
+    "104": false,
+    "seiun": true
+   },
+   "d": {
+    "en": "Runs when a team's score is updated. Args: isRight, miss.",
+    "zh": "某一方队伍分数刷新时执行。参数：isRight、miss。"
    }
   },
   {

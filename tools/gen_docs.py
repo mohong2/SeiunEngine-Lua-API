@@ -12,7 +12,7 @@ Outputs (relative to the site root, one level up):
     pages/*.html  - redirect stubs so old links still work
 """
 
-import json, os, re, sys
+import datetime, json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.insert(0, os.path.dirname(__file__))
@@ -23,10 +23,14 @@ from desc_funcs_a import FUNC_DESC_A
 from desc_funcs_b import FUNC_DESC_B
 from desc_i18n import PARAM_ZH, NOTE_ZH, CLASS_ZH, CATEGORY_ZH, EXTRA_D_ZH
 from desc_seiun import SIG_OVERRIDES, SEIUN_FUNCS, SEIUN_CALLBACKS, SEIUN_CLASSES, CLASS_VERSIONS, SEIUN_ONLY, LUAAPI_METHODS
+from desc_online import ONLINE_FUNCS, ONLINE_CALLBACKS
 
 FUNC_DESC = {}
 FUNC_DESC.update(FUNC_DESC_A)
 FUNC_DESC.update(FUNC_DESC_B)
+for _n, _spec in ONLINE_FUNCS.items():
+    FUNC_DESC[_n] = _spec['d']
+CALLBACK_DESC.update(ONLINE_CALLBACKS)
 
 VERSIONS = ['063', '073', '104', 'seiun']
 VER_LABELS = {
@@ -154,6 +158,14 @@ def build_functions():
         if spec.get('ex'):
             entry['ex'] = spec['ex']
         out.append(entry)
+    # Online multiplayer + later SeiunEngine additions: signatures and categories
+    # come from desc_online.py, the names themselves from the extracted matrix.
+    for e in out:
+        spec = ONLINE_FUNCS.get(e['name'])
+        if spec:
+            e['sig'] = spec['sig']
+            e['d'] = dict(spec['d'])
+            e['cat'] = spec.get('cat', 'online')
     # Signature overrides / additions for existing entries
     for e in out:
         if e['name'] in SIG_OVERRIDES:
@@ -262,6 +274,7 @@ CATEGORIES = [
     ('script', 'Script', CATEGORY_ZH['script']),
     ('luaapi', 'LuaApi', CATEGORY_ZH['luaapi']),
     ('seiun', 'Seiun Extensions', CATEGORY_ZH['seiun']),
+    ('online', 'Online', CATEGORY_ZH['online']),
     ('discord', 'Discord', CATEGORY_ZH['discord']),
     ('uncategorized', 'Uncategorized', CATEGORY_ZH['uncategorized']),
 ]
@@ -293,7 +306,7 @@ def main():
     callbacks = build_callbacks()
 
     data = {
-        'generated': '2026-08-10',
+        'generated': datetime.date.today().isoformat(),
         'engine': 'SeiunEngine',
         'versions': {k: VER_LABELS[k] for k in VERSIONS},
         'categories': [{'id': c[0], 'en': c[1], 'zh': c[2]} for c in CATEGORIES],

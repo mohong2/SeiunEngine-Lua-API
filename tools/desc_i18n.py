@@ -473,6 +473,7 @@ CATEGORY_ZH = {
     "script": "脚本",
     "luaapi": "LuaApi",
     "seiun": "Seiun 扩展",
+    "online": "在线多人",
     "discord": "Discord",
     "uncategorized": "未分类",
 }
